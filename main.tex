@@ -1,0 +1,100 @@
+% OHBM 2027 poster abstract (Toronto, June 26-30, 2027)
+% Deadline: Monday, December 14, 2026, 11:59 p.m. EST
+%
+% The abstract is submitted as plain text in the Oxford Abstracts form; this file
+% is our working draft. It follows the form's fields and limits
+% (OHBM 2027 Abstract Submission Guidelines):
+%   - Title: at most 150 characters, plain text, no all caps, no special
+%     characters, no sub/superscript, bold or italics.
+%   - Introduction, Methods, Results, Conclusion + figure captions:
+%     650 words COMBINED. References, acknowledgements, authors not counted.
+%     Describe completed work, not planned work.
+%   - Figures: optional, at most 2, each with its own caption; JPEG/PNG/GIF/WEBP,
+%     at most 2 MB and at most 1000 px in width and height.
+%   - References: at most 5, AMA style, numbered in citation order,
+%     superscript numbers in the text.
+%   - Up to 40 authors, up to 4 affiliations each, one presenting author.
+%   - Separately in the form: 1 primary + 1 secondary category (with
+%     subcategory), up to 10 keywords, ethics, financial disclosure of the
+%     first author.
+%
+% `make count` checks the word limit and the title length.
+
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage[super]{cite}   % superscript citation numbers, as OHBM asks
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+%TC:ignore
+% Keep the title on ONE line: `make count` reads it from here.
+\newcommand{\abstracttitle}{A benchmark of real requests for comparing search engines for open neuroimaging data}
+%TC:endignore
+
+\begin{document}
+%TC:ignore
+{\Large\bfseries \abstracttitle\par}
+\vspace{0.6em}
+% Authors in publication order; mark the presenting author with an asterisk.
+First Author$^{1*}$, Yaroslav O. Halchenko$^{2}$\par
+\vspace{0.3em}
+{\small
+$^{1}$Affiliation, City, Country\\
+$^{2}$Center for Open Neuroscience, Dartmouth College, Hanover, NH, USA\par}
+\vspace{0.3em}
+% Up to 10 keywords, picked from the form's list ("Other" for terms not listed).
+{\small\textbf{Keywords:} Informatics; Open Data; Other: dataset search; benchmark; BIDS\par}
+%TC:endignore
+
+% ---------------------------------------------------------------- counted ---
+\section*{Introduction}
+% Why searching open neuroimaging archives is hard, what is missing
+% (no shared set of real requests with checked answers), what we built.
+Introduction text. BIDS\cite{gorgolewski2016} example citation.
+
+\section*{Methods}
+% Where the requests come from, how answers were checked, which archives and
+% search engines were compared, how results are scored.
+Methods text.
+
+\begin{figure}[h]
+  \centering
+  % \includegraphics[width=0.8\linewidth]{figures/fig1.png}
+  \fbox{\parbox[c][4cm][c]{0.6\linewidth}{\centering Figure 1 placeholder}}
+  \caption{Figure 1 caption (counts toward the 650 words).}
+  \label{fig:1}
+\end{figure}
+
+\section*{Results}
+% Completed results only, with numbers and the statistics behind them.
+Results text.
+
+\begin{figure}[h]
+  \centering
+  % \includegraphics[width=0.8\linewidth]{figures/fig2.png}
+  \fbox{\parbox[c][4cm][c]{0.6\linewidth}{\centering Figure 2 placeholder}}
+  \caption{Figure 2 caption (counts toward the 650 words).}
+  \label{fig:2}
+\end{figure}
+
+\section*{Conclusion}
+Conclusion text.
+% ------------------------------------------------------------ not counted ---
+
+%TC:ignore
+\section*{Acknowledgements}
+Funding and other contributions.
+
+% At most 5 references, AMA style, numbered in the order they are cited.
+\begin{thebibliography}{9}
+\bibitem{gorgolewski2016}
+Gorgolewski KJ, Auer T, Calhoun VD, et al. The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments. \textit{Sci Data}. 2016;3:160044. doi:10.1038/sdata.2016.44
+\end{thebibliography}
+%TC:endignore
+\end{document}
