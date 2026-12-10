@@ -1,0 +1,83 @@
+# Build the two abstracts (main.pdf, survey.pdf) for co-authors to review, and check their word and title limits.
+# Each PDF is attached to the workflow run as an unzipped artifact (Actions tab -> run -> Artifacts).
+# On pull requests, a comment links to both PDFs and shows the output of `make count`
+# (one comment per PR, updated on each push).
+
+name: Review PDF
+
+on:
+  push:
+    branches: [main]
+    paths: ["*.tex", "figures/**", "Makefile", ".github/workflows/review-pdf.yml"]
+  pull_request:
+    paths: ["*.tex", "figures/**", "Makefile", ".github/workflows/review-pdf.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: review-pdf-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pdf:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      # texlive-extra-utils: texcount, for `make count`
+      - name: Install LaTeX
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q --no-install-recommends latexmk texlive-latex-recommended \
+            texlive-latex-extra texlive-fonts-recommended lmodern texlive-extra-utils
+
+      - name: Build PDFs
+        run: make pdf
+
+      - id: upload-main
+        uses: actions/upload-artifact@v7
+        with:
+          path: main.pdf
+          archive: false
+
+      - id: upload-survey
+        uses: actions/upload-artifact@v7
+        with:
+          path: survey.pdf
+          archive: false
+
+      # Fails the job if an abstract is over 650 words or its title over 150 characters;
+      # the comment below is posted all the same.
+      - name: Check word and title limits
+        shell: bash  # with pipefail, so that tee does not hide a failure
+        run: make count | tee count.txt
+
+      # Pull requests from forks get a read-only token, so they skip the comment.
+      - name: Comment with links to the PDFs
+        if: >-
+          ${{ !cancelled() && steps.upload-survey.outcome == 'success' && github.event_name == 'pull_request'
+          && github.event.pull_request.head.repo.full_name == github.repository }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          MAIN_URL: ${{ steps.upload-main.outputs.artifact-url }}
+          SURVEY_URL: ${{ steps.upload-survey.outputs.artifact-url }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          marker='<!-- review-pdf -->'
+          body="$marker
+          **Review PDFs** for ${SHA::7}: [main.pdf]($MAIN_URL) (benchmark) · [survey.pdf]($SURVEY_URL) (survey) (sign in to GitHub to download). Updated on each push.
+
+          \`\`\`
+          $(cat count.txt)
+          \`\`\`"
+          id=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
+            --jq ".[] | select(.body | startswith(\"$marker\")) | .id" | head -1)
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$id" -f body="$body" > /dev/null
+          else
+            gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" -f body="$body" > /dev/null
+          fi
