@@ -78,18 +78,18 @@
 \multicolumn{4}{@{}l}{\textbf{Search method}} \\
 \key{keyword}     & word matching (e.g.\ BM25)     & \key{rerank} & a model reorders the top results \\
 \key{embedding}   & similarity of text embeddings  & \key{facets} & filters set by the user \\
-\key{LLM filters} & an LLM turns the request       & \key{agent}  & an LLM calls other search tools \\
+\key{LLM filters} & an LLM turns the query         & \key{agent}  & an LLM calls other search tools \\
                   & into database filters          & & \\
 \end{tabular}} \\
 \addlinespace[3pt]
 \midrule
 \addlinespace[1pt]
-\note{\fn{a}Embeddings only map words of the request to a vocabulary and do not rank datasets.}
+\note{\fn{a}Embeddings only map words of the query to a vocabulary and do not rank datasets.}
 \note{\fn{b}The MCP server's semantic search uses an older index (329 dandisets) and failed when tested.}
 \note{\fn{c}From our targeted searches. README: words found only there returned the dataset in 28 of 30 searches. File names: so did identifiers found only there (e.g.\ ``rlbaseline''). BIDS sidecars are not searched: ``siemensseq'' and ``dcm2niix'', common in sidecars, returned 0 and 21 datasets in total.}
 \addlinespace[2pt]
 \note{Public datasets: OpenNeuro 1,977; DANDI 693; NEMAR 1,072, of which 609 are from OpenNeuro. An engine that lists one of these covers at least 96\% of it.}
 \addlinespace[2pt]
-\note{LLM, large language model. ?, not public. As of 10 Dec 2026.}
+\note{?, not public. As of 10 Dec 2026.}
 \end{tabular}
 \end{document}
