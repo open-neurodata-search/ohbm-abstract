@@ -14,6 +14,7 @@
 \definecolor{sub}{HTML}{666666}
 \newcommand{\url}[1]{{\color{sub}\scriptsize #1}}
 \renewcommand{\arraystretch}{1.25}
+\newcommand{\sep}{\arrayrulecolor{black!25}\specialrule{0.4pt}{1pt}{1pt}\arrayrulecolor{black}}
 
 \begin{document}
 \small
@@ -26,25 +27,25 @@
  & M, R, S, P
  & LLM writes SQL filters; LLM reranking
  & Web, HTTP
- & Apache-2.0 \\
+ & Apache-2.0 \\ \sep
 \textbf{NEMAR search}\newline\url{nemar.org}
  & NEMAR (1,072)
  & M, R
  & BM25 + embeddings, fused and reranked; facets
  & Web, REST, CLI, MCP
- & Source-available \\
+ & Source-available \\ \sep
 \textbf{OSA assistant}\newline\url{OpenScience Collective}
  & NEMAR, live
  & NEMAR results; D
  & LLM agent calls NEMAR search
  & Web, REST, CLI
- & MIT \\
+ & MIT \\ \sep
 \textbf{DANDI semantic}\newline\url{neurosift.app}
  & DANDI ($\approx$690)
  & M
  & Embeddings, similarity ranking
  & Web, HTTP, MCP$^{a}$
- & Apache-2.0 \\
+ & Apache-2.0 \\ \sep
 \textbf{Scigantic}\newline\url{scigantic.com}
  & Multi-archive; 3,351 neuro\-science
  & M, R, S, H, D$^{b}$

@@ -37,3 +37,11 @@ Needs Python 3 with `matplotlib` and `pytest`.
 | `data/growth/*.csv` | counts per archive and year, every query sent, sensitivity check |
 | `data/growth/README.md` | the full method |
 | `figures/fig2.png` | the figure |
+
+## License
+
+Code (`scripts/`, `tests/`, `figures/table1.tex`): MIT, see `LICENSE`.
+Data, figures and text (`data/`, `figures/*.png`, `figures/table1-sources.md`,
+the READMEs): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The raw API responses in `data/growth/raw/` hold metadata from OpenNeuro, DANDI
+and Europe PMC; their own terms apply to it.
