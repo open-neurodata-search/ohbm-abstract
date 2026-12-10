@@ -1,0 +1,4 @@
+# snapper, the pre-commit hook that puts each sentence of a .tex file on its own line.
+# The bibliography keeps one reference per line.
+[latex]
+structure_envs = ["thebibliography"]

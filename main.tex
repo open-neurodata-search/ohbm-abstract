@@ -40,6 +40,8 @@
 
 \begin{document}
 %TC:ignore
+% Title, authors and keywords are kept as written: no reflow by snapper.
+% snapper:off
 {\Large\bfseries \abstracttitle\par}
 \vspace{0.6em}
 % Authors in publication order; mark the presenting author with an asterisk.
@@ -54,26 +56,40 @@ $^{2}$Center for Open Neuroscience, Dartmouth College, Hanover, NH, USA\par}
 % Category: primary Neuroinformatics and Data Sharing > Databasing and Data Sharing;
 % secondary Informatics Other (or Modeling and Analysis Methods > Methods Development).
 {\small\textbf{Keywords:} Informatics; Open Data; Other: dataset search; information retrieval; data reuse; benchmark\par}
+% snapper:on
 %TC:endignore
 
 % ---------------------------------------------------------------- counted ---
 \section*{Introduction}
-Many hypotheses can be tested on open datasets, provided a suitable one can be identified. OpenNeuro alone now holds over 1,900 datasets, and over 4,000 open-access papers mention it. Several search engines now accept requests for such data in plain language, but no shared set of real requests with checked answers exists to compare them. We built a benchmark whose requests come from papers that reused open data, with a protocol that keeps its builders, who maintain one of the engines, from tuning to it.
+Many hypotheses can be tested on open datasets, provided a suitable one can be identified.
+OpenNeuro alone now holds over 1,900 datasets, and over 4,000 open-access papers mention it.
+Several search engines now accept requests for such data in plain language, but no shared set of real requests with checked answers exists to compare them.
+We built a benchmark whose requests come from papers that reused open data, with a protocol that keeps its builders, who maintain one of the engines, from tuning to it.
 
 \section*{Methods}
 % Following PROTOCOL.md in the bench repo.
-\textit{Benchmark.} We searched Europe PMC for open-access papers that mention OpenNeuro or OpenfMRI, an OpenNeuro DOI or a dataset accession number, and took every hit. Code removes everything in a paper that names its dataset, such as accession numbers, links and authors. Two language models from different vendors then try to identify the dataset from what is left, and every passage they use is removed too, so the question writer cannot tell which dataset was used. A third model reads the blanked paper and writes, for each data need, a short request as a searcher would type it.
+\textit{Benchmark.} We searched Europe PMC for open-access papers that mention OpenNeuro or OpenfMRI, an OpenNeuro DOI or a dataset accession number, and took every hit.
+Code removes everything in a paper that names its dataset, such as accession numbers, links and authors.
+Two language models from different vendors then try to identify the dataset from what is left, and every passage they use is removed too, so the question writer cannot tell which dataset was used.
+A third model reads the blanked paper and writes, for each data need, a short request as a searcher would type it.
 
-\textit{Labels and scoring.} For a random sample of requests, models compare each request against every dataset's metadata and files, with no search engine picking the candidates; datasets the authors analysed must come out relevant, and the first author checks a sample by hand. BIDS-Eye, the engine maintained by the first author, was frozen before any request was written, and requests and labels are committed by digest before any engine is scored. Each engine receives each request once; unlabelled datasets in its top 100 are judged blind and can only add labels. Engines are scored on the archives they cover, with recall@100 and nDCG@10, against BM25 and off-the-shelf embedding baselines.
+\textit{Labels and scoring.} For a random sample of requests, models compare each request against every dataset's metadata and files, with no search engine picking the candidates; datasets the authors analysed must come out relevant, and the first author checks a sample by hand.
+BIDS-Eye, the engine maintained by the first author, was frozen before any request was written, and requests and labels are committed by digest before any engine is scored.
+Each engine receives each request once; unlabelled datasets in its top 100 are judged blind and can only add labels.
+Engines are scored on the archives they cover, with recall@100 and nDCG@10, against BM25 and off-the-shelf embedding baselines.
 
 % Figures: none yet; up to 2 (engine scores, if there is a pilot).
 
 \section*{Results}
-\textit{Pool.} The search returned 4,241 papers, 4,115 with full text. Code found an OpenNeuro dataset in 1,836 of them; the others stop after blanking. Nearly a third of these (542) named its data only by link or accession number.
+\textit{Pool.} The search returned 4,241 papers, 4,115 with full text.
+Code found an OpenNeuro dataset in 1,836 of them; the others stop after blanking.
+Nearly a third of these (542) named its data only by link or accession number.
 
-\textit{Blanking.} On 1,773 papers, code made 15,912 replacements (TODO: recompute for all 4,115). In a check on 10 papers with every identifying passage marked by hand, code alone blanked TODO\% and code with the attacking models TODO\%.
+\textit{Blanking.} On 1,773 papers, code made 15,912 replacements (TODO: recompute for all 4,115).
+In a check on 10 papers with every identifying passage marked by hand, code alone blanked TODO\% and code with the attacking models TODO\%.
 
-\textit{Engines.} TODO. % pilot scores (option a) or drop this paragraph (option b)
+% Engines: pilot scores (option a) or drop this paragraph (option b)
+\textit{Engines.} TODO.
 
 \section*{Conclusion}
 % What the benchmark gives that the existing sets do not.
