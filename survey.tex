@@ -41,6 +41,8 @@
 
 \begin{document}
 %TC:ignore
+% Title, authors and keywords are kept as written: no reflow by snapper.
+% snapper:off
 {\Large\bfseries \abstracttitle\par}
 \vspace{0.6em}
 % Authors in publication order; mark the presenting author with an asterisk.
@@ -57,6 +59,7 @@ $^{3}$Center for Medical Data Usability and Translation (ZMDT), University of Bo
 % Category: primary Neuroinformatics and Data Sharing > Databasing and Data Sharing;
 % secondary Informatics Other (or Modeling and Analysis Methods > Methods Development).
 {\small\textbf{Keywords:} Informatics; Open Data; Other: dataset search; semantic search; information retrieval; data reuse\par}
+% snapper:on
 %TC:endignore
 
 % ---------------------------------------------------------------- counted ---
@@ -68,12 +71,15 @@ Open neuroscience archives such as OpenNeuro\cite{markiewicz2021} and DANDI\cite
 \begin{figure}[H]
   \centering
   \includegraphics[width=\linewidth]{figures/fig1-growth.png}
-  \caption{Growth of open neuroscience archives, 2012--2025. (a) Datasets added per year, from the OpenNeuro and DANDI APIs; NEMAR is left out: its API dates every dataset to its 2026 import. (b) Papers in Europe PMC mentioning the archive (log scale); a mention can be a deposit, a reuse or an acknowledgement. AI-assisted estimate; method, code and data at \url{github.com/open-neurodata-search/ohbm-abstract}.}
+  \caption{Growth of open neuroscience archives, 2012--2025.
+(a) Datasets added per year, from the OpenNeuro and DANDI APIs; NEMAR is left out: its API dates every dataset to its 2026 import.
+(b) Papers in Europe PMC mentioning the archive (log scale); a mention can be a deposit, a reuse or an acknowledgement. AI-assisted estimate; method, code and data at \url{github.com/open-neurodata-search/ohbm-abstract}.}
   \label{fig:growth}
 \end{figure}
 
 \section*{Methods}
-We included public engines that take free-text requests and interpret or match them with a language model; keyword-only or filter-only search (e.g.\ EEGDash, Neurobagel) was excluded. We found five. Four keep an index of their own: BIDS-Eye, DANDI semantic search\cite{magland2024}, NEMAR search\cite{delorme2022} and Scigantic. The fifth, the OSA NEMAR assistant, has none and searches through NEMAR search. For each we recorded the properties in Fig.~2 from its documentation, public interface and code, read with an AI assistant and checked independently by an author. What Scigantic searches is not public, so we searched it for words found in only one part of a dataset, such as its README or a BIDS sidecar, and checked whether the dataset was returned. % TODO: each engine's developers confirm their row of Fig. 2 (figures/table1-sources.md)
+We included public engines that take free-text requests and interpret or match them with a language model; keyword-only or filter-only search (e.g.\ EEGDash, Neurobagel) was excluded. We found five. Four keep an index of their own: BIDS-Eye, DANDI semantic search\cite{magland2024}, NEMAR search\cite{delorme2022} and Scigantic. The fifth, the OSA NEMAR assistant, has none and searches through NEMAR search. For each we recorded the properties in Fig.~2 from its documentation, public interface and code, read with an AI assistant and checked independently by an author. What Scigantic searches is not public, so we searched it for words found in only one part of a dataset, such as its README or a BIDS sidecar, and checked whether the dataset was returned.
+% TODO: each engine's developers confirm their row of Fig. 2 (figures/table1-sources.md)
 
 % Growth method: in the Fig. 1 caption; full method in data/growth/README.md
 

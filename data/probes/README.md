@@ -43,7 +43,8 @@ identifier. The third hit, "finalized", is an ordinary word and proves little.
 
 BIDS sidecars: not searched. "siemensseq" returned 0 datasets in three searches,
 and "dcm2niix", searched by hand on the same day (not in `scigantic.csv`),
-returned 21. dcm2niix writes both strings into the sidecars it creates, so they
+returned 21.
+dcm2niix writes both strings into the sidecars it creates, so they
 should be in a large share of OpenNeuro's MRI datasets; we did not count that
 share. The 3 sidecar hits are ordinary topic words ("photographs",
 "investigational", "reinforcement", 38 to 66 hits each) that can match by

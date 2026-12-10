@@ -1,0 +1,51 @@
+# Install once with `pre-commit install` (or `uvx pre-commit install`); then the hooks run on every commit.
+# Run on all files with `pre-commit run --all-files`.
+ci:
+  autoupdate_schedule: quarterly
+
+# data/growth/raw/ holds the API responses as scripts/growth.py wrote them (no final newline); the hooks leave them alone.
+exclude: ^data/growth/raw/
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-yaml
+      - id: check-json
+      - id: check-toml
+      - id: check-added-large-files
+      - id: check-case-conflict
+      - id: check-merge-conflict
+      - id: check-symlinks
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+        args: [--markdown-linebreak-ext=md]
+
+  # One sentence per line in Markdown (see AGENTS.md). Needs Python 3.11 or newer.
+  - repo: https://github.com/con/sentence-lines-pre-commit
+    rev: v1.1.0
+    hooks:
+      - id: sentence-lines
+        args: [--split-lists]
+
+  # One sentence per line in LaTeX, which sentence-lines does not read; settings in .snapperrc.toml.
+  # Lines between `% snapper:off` and `% snapper:on` are left as they are.
+  # snapper's own hook (TurtleTech-ehf/snapper) compiles it with Rust, which takes minutes;
+  # its wheel from PyPI installs in seconds. `pre-commit autoupdate` does not update this version.
+  - repo: local
+    hooks:
+      - id: snapper
+        name: snapper (one sentence per line in LaTeX)
+        entry: snapper --in-place
+        language: python
+        additional_dependencies: [snapper-fmt==0.12.0]
+        files: \.tex$
+
+  - repo: https://github.com/codespell-project/codespell
+    rev: v2.4.3
+    hooks:
+      - id: codespell
+        # Youn: an author's surname (survey.tex references)
+        args: [--ignore-words-list, youn]
+        # probe words, taken as found in the datasets' metadata, misspellings included
+        exclude: ^data/probes/.*\.csv$

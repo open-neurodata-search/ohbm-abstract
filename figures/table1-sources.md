@@ -15,8 +15,8 @@ Code: github.com/paul188/BIDS-Eye, origin/main 4372468 (2026-12-10); BIDS-SQL.
 - Indexed: title, OpenNeuro study fields (dxStatus, studyDomain, studyDesign),
   description, README, LLM-written README profiles
   (`backend/vocabulary/text_search/text_sources.py` L80-89); title, abstract and
-  keywords of linked papers (`search_tsv_papers`); all `.json`/`.tsv` files, i.e.
-  BIDS sidecars and participants.tsv (`remote/openneuro.py` L9, L97). Imaging
+  keywords of linked papers (`search_tsv_papers`); all `.json`/`.tsv` files,
+  i.e. BIDS sidecars and participants.tsv (`remote/openneuro.py` L9, L97). Imaging
   files are empty stubs: no file headers or data.
 - Search method: an LLM writes SQL (`search_pipeline/compile/text_to_sql.py`);
   the SQL also uses Postgres full-text search (`search_tsv`); an LLM reranks the
