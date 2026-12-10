@@ -113,7 +113,7 @@ Only OSA builds on another engine, and only Scigantic indexes several archives d
 \textit{Indexed.} All four indexes hold dataset-level text: title and description and, except for DANDI semantic search, the README.
 At participant level, BIDS-Eye indexes participants.tsv as structured fields, whereas NEMAR search derives only subject and session counts.
 At file level, BIDS-Eye indexes BIDS sidecars likewise, NEMAR search derives filters from them, and Scigantic searches a sample of file names.
-None is known to index the recorded data, though OSA reads it on request.
+No engine is known to index the recorded data, though OSA reads it on request.
 The three engines with public code search their own copy of the metadata, refreshed every 30 minutes (NEMAR search) to daily (BIDS-Eye).
 Scigantic's schedule is not public.
 
@@ -130,8 +130,8 @@ At the same time, there is large variation in which parts of a dataset are index
 This could be better resolved by establishing public, architecture-agnostic benchmarks and training datasets that make architecture choices comparable\cite{thakur2021}.
 As a first step, we published two sets of search queries collected from public forums and papers, with answers labelled by rules on recorded metadata or by LLM judges (\url{github.com/open-neurodata-search/open-neurodata-semantic-search-bench}).
 
-% Closing statement: sources, and the use of AI. Kept last; it counts toward the 650 words.
-Sources for every entry of Fig.~2, and the targeted searches, are at \url{github.com/open-neurodata-search/ohbm-abstract}.
+% Closing statement. Kept last; it counts toward the 650 words.
+% Sources of Fig. 2 and the tests: named in the note under the table (figures/table1.tex).
 Competing interests: P.J. develops BIDS-Eye and Y.O.H. co-leads DANDI.
 % ------------------------------------------------------------ not counted ---
 
