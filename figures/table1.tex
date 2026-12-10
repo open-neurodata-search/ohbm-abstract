@@ -20,40 +20,54 @@
 \small
 \begin{tabular}{@{}P{2.5cm}P{2.4cm}P{1.9cm}P{3.4cm}P{2.0cm}P{1.9cm}@{}}
 \toprule
-\textbf{Engine} & \textbf{Datasets} & \textbf{Searched} & \textbf{Request handling} & \textbf{Access} & \textbf{Code} \\
+\textbf{Engine} & \textbf{Datasets} & \textbf{Indexed}$^{*}$ & \textbf{Search method}$^{\dagger}$ & \textbf{Access} & \textbf{License} \\
 \midrule
 \textbf{BIDS-Eye}\newline\url{bidseye.xyz}
  & OpenNeuro (1,916)
  & M, R, S, P
- & LLM writes SQL filters; LLM reranking
+ & LLM filters, rerank
  & Web, HTTP
  & Apache-2.0 \\ \sep
 \textbf{NEMAR search}\newline\url{nemar.org}
  & NEMAR (1,072)
  & M, R
- & BM25 + embeddings, fused and reranked; facets
+ & keyword, embedding, rerank; facets
  & Web, REST, CLI, MCP
- & Source-available \\ \sep
+ & CC BY-NC-ND \\ \sep
 \textbf{OSA assistant}\newline\url{OpenScience Collective}
  & NEMAR, live
- & NEMAR results; D
- & LLM agent calls NEMAR search
+ & none (uses NEMAR)
+ & agent over NEMAR search; reads D
  & Web, REST, CLI
  & MIT \\ \sep
 \textbf{DANDI semantic}\newline\url{neurosift.app}
  & DANDI ($\approx$690)
  & M
- & Embeddings, similarity ranking
+ & embedding
  & Web, HTTP, MCP$^{a}$
  & Apache-2.0 \\ \sep
 \textbf{Scigantic}\newline\url{scigantic.com}
  & Multi-archive; 3,351 neuro\-science
  & M, R, S, H, D$^{b}$
- & Keyword + semantic; details ?
+ & keyword, embedding?
  & Web, REST, MCP
  & Closed; MCP client MIT-0 \\
 \bottomrule
-\multicolumn{6}{@{}l}{\scriptsize As of 10 Dec 2026. LLM: large language model. $^{a}$MCP uses an older index. $^{b}$Indexed; use in ranking not public. ?: not public.}\\
-\multicolumn{6}{@{}l}{\scriptsize Searched: M metadata (title, description, keywords), R README, S BIDS sidecars, P participant tables, H file headers, D data files.}
+\multicolumn{6}{@{}l}{\footnotesize
+\begin{tabular}[t]{@{}l@{\hspace{3pt}}l@{\hspace{12pt}}l@{\hspace{3pt}}l@{}}
+\multicolumn{4}{@{}l}{\rule{0pt}{11pt}\textbf{Indexed}$^{*}$} \\
+M: & metadata (title, & P: & participant tables \\
+   & description, keywords) & H: & file headers \\
+R: & README & D: & data files \\
+S: & BIDS sidecars & & \\
+\end{tabular}\hspace{22pt}
+\begin{tabular}[t]{@{}l@{\hspace{3pt}}l@{\hspace{12pt}}l@{\hspace{3pt}}l@{}}
+\multicolumn{4}{@{}l}{\rule{0pt}{11pt}\textbf{Search method}$^{\dagger}$} \\
+keyword: & word matching (e.g.\ BM25) & rerank: & a model reorders the top results \\
+embedding: & similarity of text embeddings & facets: & filters set by the user \\
+LLM filters: & LLM turns the request & agent: & LLM calls other search tools \\
+ & into database filters & & \\
+\end{tabular}} \\[3pt]
+\multicolumn{6}{@{}l}{\scriptsize As of 10 Dec 2026. LLM: large language model. $^{a}$MCP uses an older index. $^{b}$Use in ranking not public. ?: not public.} \\
 \end{tabular}
 \end{document}
