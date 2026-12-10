@@ -45,7 +45,7 @@ repos:
     rev: v2.4.3
     hooks:
       - id: codespell
-        # Youn: an author's surname (survey.tex references)
-        args: [--ignore-words-list, youn]
+        # Youn: an author's surname; heterogenous: as spelled in the title of the BEIR paper (survey.tex references)
+        args: [--ignore-words-list, "youn,heterogenous"]
         # probe words, taken as found in the datasets' metadata, misspellings included
         exclude: ^data/probes/.*\.csv$
