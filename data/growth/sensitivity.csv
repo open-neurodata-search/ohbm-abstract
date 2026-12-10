@@ -1,0 +1,10 @@
+archive,denominator,per_10k_2020,per_10k_2025,ratio_2025_to_2020
+OpenNeuro,brain,6.622,21.223,3.20
+OpenNeuro,neuro,4.821,14.432,2.99
+OpenNeuro,all,1.204,4.229,3.51
+DANDI,brain,0.184,3.156,17.16
+DANDI,neuro,0.134,2.146,16.03
+DANDI,all,0.033,0.629,18.81
+NEMAR,brain,0.092,0.272,2.96
+NEMAR,neuro,0.067,0.185,2.76
+NEMAR,all,0.017,0.054,3.24

@@ -4,4 +4,10 @@
 *.fls
 *.fdb_latexmk
 *.synctex.gz
-main.pdf
+*.pdf
+
+# Private material (e-mail threads etc.) never goes into this repo.
+*email*
+*e-mail*
+*.eml
+*.msg

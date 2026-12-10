@@ -1,0 +1,85 @@
+kind,name,year,query,hit_count,retrieved
+archive,OpenNeuro,2012,"(""OpenNeuro"" OR ""OpenfMRI"") AND OPEN_ACCESS:y AND PUB_YEAR:2012",3,2026-12-10 (time not recorded)
+archive,DANDI,2012,"(""DANDI Archive"" OR ""dandiarchive"" OR ""10.48324"" OR (""DANDI"" AND (""NWB"" OR ""Neurodata Without Borders"" OR ""BRAIN Initiative"" OR ""electrophysiology"" OR ""neurophysiology"" OR ""spike sorting"" OR ""calcium imaging""))) AND OPEN_ACCESS:y AND PUB_YEAR:2012",0,2026-12-10 (time not recorded)
+archive,NEMAR,2012,"(""nemar.org"" OR (""NEMAR"" AND (""OpenNeuro"" OR ""neuroelectromagnetic"" OR ""Neuroscience Gateway"" OR ""EEGLAB""))) AND OPEN_ACCESS:y AND PUB_YEAR:2012",0,2026-12-10 (time not recorded)
+denominator,brain,2012,"""brain"" AND OPEN_ACCESS:y AND PUB_YEAR:2012",28119,2026-12-10 (time not recorded)
+denominator,neuro,2012,"(""brain"" OR ""neuron"" OR ""neurons"" OR ""neural"" OR ""cortex"" OR ""cortical"") AND OPEN_ACCESS:y AND PUB_YEAR:2012",38693,2026-12-10T17:31:53+00:00
+denominator,all,2012,OPEN_ACCESS:y AND PUB_YEAR:2012,150484,2026-12-10T17:33:10+00:00
+archive,OpenNeuro,2013,"(""OpenNeuro"" OR ""OpenfMRI"") AND OPEN_ACCESS:y AND PUB_YEAR:2013",4,2026-12-10 (time not recorded)
+archive,DANDI,2013,"(""DANDI Archive"" OR ""dandiarchive"" OR ""10.48324"" OR (""DANDI"" AND (""NWB"" OR ""Neurodata Without Borders"" OR ""BRAIN Initiative"" OR ""electrophysiology"" OR ""neurophysiology"" OR ""spike sorting"" OR ""calcium imaging""))) AND OPEN_ACCESS:y AND PUB_YEAR:2013",0,2026-12-10 (time not recorded)
+archive,NEMAR,2013,"(""nemar.org"" OR (""NEMAR"" AND (""OpenNeuro"" OR ""neuroelectromagnetic"" OR ""Neuroscience Gateway"" OR ""EEGLAB""))) AND OPEN_ACCESS:y AND PUB_YEAR:2013",0,2026-12-10 (time not recorded)
+denominator,brain,2013,"""brain"" AND OPEN_ACCESS:y AND PUB_YEAR:2013",35488,2026-12-10 (time not recorded)
+denominator,neuro,2013,"(""brain"" OR ""neuron"" OR ""neurons"" OR ""neural"" OR ""cortex"" OR ""cortical"") AND OPEN_ACCESS:y AND PUB_YEAR:2013",48420,2026-12-10T17:33:10+00:00
+denominator,all,2013,OPEN_ACCESS:y AND PUB_YEAR:2013,186478,2026-12-10T17:33:47+00:00
+archive,OpenNeuro,2014,"(""OpenNeuro"" OR ""OpenfMRI"") AND OPEN_ACCESS:y AND PUB_YEAR:2014",8,2026-12-10 (time not recorded)
+archive,DANDI,2014,"(""DANDI Archive"" OR ""dandiarchive"" OR ""10.48324"" OR (""DANDI"" AND (""NWB"" OR ""Neurodata Without Borders"" OR ""BRAIN Initiative"" OR ""electrophysiology"" OR ""neurophysiology"" OR ""spike sorting"" OR ""calcium imaging""))) AND OPEN_ACCESS:y AND PUB_YEAR:2014",0,2026-12-10 (time not recorded)
+archive,NEMAR,2014,"(""nemar.org"" OR (""NEMAR"" AND (""OpenNeuro"" OR ""neuroelectromagnetic"" OR ""Neuroscience Gateway"" OR ""EEGLAB""))) AND OPEN_ACCESS:y AND PUB_YEAR:2014",0,2026-12-10 (time not recorded)
+denominator,brain,2014,"""brain"" AND OPEN_ACCESS:y AND PUB_YEAR:2014",41638,2026-12-10 (time not recorded)
+denominator,neuro,2014,"(""brain"" OR ""neuron"" OR ""neurons"" OR ""neural"" OR ""cortex"" OR ""cortical"") AND OPEN_ACCESS:y AND PUB_YEAR:2014",56721,2026-12-10T17:34:42+00:00
+denominator,all,2014,OPEN_ACCESS:y AND PUB_YEAR:2014,223834,2026-12-10T17:35:14+00:00
+archive,OpenNeuro,2015,"(""OpenNeuro"" OR ""OpenfMRI"") AND OPEN_ACCESS:y AND PUB_YEAR:2015",11,2026-12-10 (time not recorded)
+archive,DANDI,2015,"(""DANDI Archive"" OR ""dandiarchive"" OR ""10.48324"" OR (""DANDI"" AND (""NWB"" OR ""Neurodata Without Borders"" OR ""BRAIN Initiative"" OR ""electrophysiology"" OR ""neurophysiology"" OR ""spike sorting"" OR ""calcium imaging""))) AND OPEN_ACCESS:y AND PUB_YEAR:2015",0,2026-12-10 (time not recorded)
+archive,NEMAR,2015,"(""nemar.org"" OR (""NEMAR"" AND (""OpenNeuro"" OR ""neuroelectromagnetic"" OR ""Neuroscience Gateway"" OR ""EEGLAB""))) AND OPEN_ACCESS:y AND PUB_YEAR:2015",0,2026-12-10 (time not recorded)
+denominator,brain,2015,"""brain"" AND OPEN_ACCESS:y AND PUB_YEAR:2015",46666,2026-12-10 (time not recorded)
+denominator,neuro,2015,"(""brain"" OR ""neuron"" OR ""neurons"" OR ""neural"" OR ""cortex"" OR ""cortical"") AND OPEN_ACCESS:y AND PUB_YEAR:2015",63490,2026-12-10T17:36:23+00:00
+denominator,all,2015,OPEN_ACCESS:y AND PUB_YEAR:2015,252202,2026-12-10T17:36:27+00:00
+archive,OpenNeuro,2016,"(""OpenNeuro"" OR ""OpenfMRI"") AND OPEN_ACCESS:y AND PUB_YEAR:2016",20,2026-12-10 (time not recorded)
+archive,DANDI,2016,"(""DANDI Archive"" OR ""dandiarchive"" OR ""10.48324"" OR (""DANDI"" AND (""NWB"" OR ""Neurodata Without Borders"" OR ""BRAIN Initiative"" OR ""electrophysiology"" OR ""neurophysiology"" OR ""spike sorting"" OR ""calcium imaging""))) AND OPEN_ACCESS:y AND PUB_YEAR:2016",0,2026-12-10 (time not recorded)
+archive,NEMAR,2016,"(""nemar.org"" OR (""NEMAR"" AND (""OpenNeuro"" OR ""neuroelectromagnetic"" OR ""Neuroscience Gateway"" OR ""EEGLAB""))) AND OPEN_ACCESS:y AND PUB_YEAR:2016",0,2026-12-10 (time not recorded)
+denominator,brain,2016,"""brain"" AND OPEN_ACCESS:y AND PUB_YEAR:2016",51840,2026-12-10 (time not recorded)
+denominator,neuro,2016,"(""brain"" OR ""neuron"" OR ""neurons"" OR ""neural"" OR ""cortex"" OR ""cortical"") AND OPEN_ACCESS:y AND PUB_YEAR:2016",70302,2026-12-10T17:36:29+00:00
+denominator,all,2016,OPEN_ACCESS:y AND PUB_YEAR:2016,276049,2026-12-10T17:36:32+00:00
+archive,OpenNeuro,2017,"(""OpenNeuro"" OR ""OpenfMRI"") AND OPEN_ACCESS:y AND PUB_YEAR:2017",25,2026-12-10 (time not recorded)
+archive,DANDI,2017,"(""DANDI Archive"" OR ""dandiarchive"" OR ""10.48324"" OR (""DANDI"" AND (""NWB"" OR ""Neurodata Without Borders"" OR ""BRAIN Initiative"" OR ""electrophysiology"" OR ""neurophysiology"" OR ""spike sorting"" OR ""calcium imaging""))) AND OPEN_ACCESS:y AND PUB_YEAR:2017",0,2026-12-10 (time not recorded)
+archive,NEMAR,2017,"(""nemar.org"" OR (""NEMAR"" AND (""OpenNeuro"" OR ""neuroelectromagnetic"" OR ""Neuroscience Gateway"" OR ""EEGLAB""))) AND OPEN_ACCESS:y AND PUB_YEAR:2017",0,2026-12-10 (time not recorded)
+denominator,brain,2017,"""brain"" AND OPEN_ACCESS:y AND PUB_YEAR:2017",59765,2026-12-10 (time not recorded)
+denominator,neuro,2017,"(""brain"" OR ""neuron"" OR ""neurons"" OR ""neural"" OR ""cortex"" OR ""cortical"") AND OPEN_ACCESS:y AND PUB_YEAR:2017",80610,2026-12-10T17:36:45+00:00
+denominator,all,2017,OPEN_ACCESS:y AND PUB_YEAR:2017,315100,2026-12-10T17:37:09+00:00
+archive,OpenNeuro,2018,"(""OpenNeuro"" OR ""OpenfMRI"") AND OPEN_ACCESS:y AND PUB_YEAR:2018",40,2026-12-10 (time not recorded)
+archive,DANDI,2018,"(""DANDI Archive"" OR ""dandiarchive"" OR ""10.48324"" OR (""DANDI"" AND (""NWB"" OR ""Neurodata Without Borders"" OR ""BRAIN Initiative"" OR ""electrophysiology"" OR ""neurophysiology"" OR ""spike sorting"" OR ""calcium imaging""))) AND OPEN_ACCESS:y AND PUB_YEAR:2018",0,2026-12-10 (time not recorded)
+archive,NEMAR,2018,"(""nemar.org"" OR (""NEMAR"" AND (""OpenNeuro"" OR ""neuroelectromagnetic"" OR ""Neuroscience Gateway"" OR ""EEGLAB""))) AND OPEN_ACCESS:y AND PUB_YEAR:2018",0,2026-12-10 (time not recorded)
+denominator,brain,2018,"""brain"" AND OPEN_ACCESS:y AND PUB_YEAR:2018",67928,2026-12-10 (time not recorded)
+denominator,neuro,2018,"(""brain"" OR ""neuron"" OR ""neurons"" OR ""neural"" OR ""cortex"" OR ""cortical"") AND OPEN_ACCESS:y AND PUB_YEAR:2018",91461,2026-12-10T17:37:10+00:00
+denominator,all,2018,OPEN_ACCESS:y AND PUB_YEAR:2018,355934,2026-12-10T17:37:10+00:00
+archive,OpenNeuro,2019,"(""OpenNeuro"" OR ""OpenfMRI"") AND OPEN_ACCESS:y AND PUB_YEAR:2019",70,2026-12-10 (time not recorded)
+archive,DANDI,2019,"(""DANDI Archive"" OR ""dandiarchive"" OR ""10.48324"" OR (""DANDI"" AND (""NWB"" OR ""Neurodata Without Borders"" OR ""BRAIN Initiative"" OR ""electrophysiology"" OR ""neurophysiology"" OR ""spike sorting"" OR ""calcium imaging""))) AND OPEN_ACCESS:y AND PUB_YEAR:2019",0,2026-12-10 (time not recorded)
+archive,NEMAR,2019,"(""nemar.org"" OR (""NEMAR"" AND (""OpenNeuro"" OR ""neuroelectromagnetic"" OR ""Neuroscience Gateway"" OR ""EEGLAB""))) AND OPEN_ACCESS:y AND PUB_YEAR:2019",0,2026-12-10 (time not recorded)
+denominator,brain,2019,"""brain"" AND OPEN_ACCESS:y AND PUB_YEAR:2019",77818,2026-12-10 (time not recorded)
+denominator,neuro,2019,"(""brain"" OR ""neuron"" OR ""neurons"" OR ""neural"" OR ""cortex"" OR ""cortical"") AND OPEN_ACCESS:y AND PUB_YEAR:2019",106110,2026-12-10T17:37:22+00:00
+denominator,all,2019,OPEN_ACCESS:y AND PUB_YEAR:2019,415095,2026-12-10T17:37:32+00:00
+archive,OpenNeuro,2020,"(""OpenNeuro"" OR ""OpenfMRI"") AND OPEN_ACCESS:y AND PUB_YEAR:2020",72,2026-12-10 (time not recorded)
+archive,DANDI,2020,"(""DANDI Archive"" OR ""dandiarchive"" OR ""10.48324"" OR (""DANDI"" AND (""NWB"" OR ""Neurodata Without Borders"" OR ""BRAIN Initiative"" OR ""electrophysiology"" OR ""neurophysiology"" OR ""spike sorting"" OR ""calcium imaging""))) AND OPEN_ACCESS:y AND PUB_YEAR:2020",2,2026-12-10 (time not recorded)
+archive,NEMAR,2020,"(""nemar.org"" OR (""NEMAR"" AND (""OpenNeuro"" OR ""neuroelectromagnetic"" OR ""Neuroscience Gateway"" OR ""EEGLAB""))) AND OPEN_ACCESS:y AND PUB_YEAR:2020",1,2026-12-10 (time not recorded)
+denominator,brain,2020,"""brain"" AND OPEN_ACCESS:y AND PUB_YEAR:2020",108727,2026-12-10 (time not recorded)
+denominator,neuro,2020,"(""brain"" OR ""neuron"" OR ""neurons"" OR ""neural"" OR ""cortex"" OR ""cortical"") AND OPEN_ACCESS:y AND PUB_YEAR:2020",149360,2026-12-10T17:37:55+00:00
+denominator,all,2020,OPEN_ACCESS:y AND PUB_YEAR:2020,598175,2026-12-10T17:38:17+00:00
+archive,OpenNeuro,2021,"(""OpenNeuro"" OR ""OpenfMRI"") AND OPEN_ACCESS:y AND PUB_YEAR:2021",116,2026-12-10 (time not recorded)
+archive,DANDI,2021,"(""DANDI Archive"" OR ""dandiarchive"" OR ""10.48324"" OR (""DANDI"" AND (""NWB"" OR ""Neurodata Without Borders"" OR ""BRAIN Initiative"" OR ""electrophysiology"" OR ""neurophysiology"" OR ""spike sorting"" OR ""calcium imaging""))) AND OPEN_ACCESS:y AND PUB_YEAR:2021",7,2026-12-10 (time not recorded)
+archive,NEMAR,2021,"(""nemar.org"" OR (""NEMAR"" AND (""OpenNeuro"" OR ""neuroelectromagnetic"" OR ""Neuroscience Gateway"" OR ""EEGLAB""))) AND OPEN_ACCESS:y AND PUB_YEAR:2021",1,2026-12-10 (time not recorded)
+denominator,brain,2021,"""brain"" AND OPEN_ACCESS:y AND PUB_YEAR:2021",141659,2026-12-10 (time not recorded)
+denominator,neuro,2021,"(""brain"" OR ""neuron"" OR ""neurons"" OR ""neural"" OR ""cortex"" OR ""cortical"") AND OPEN_ACCESS:y AND PUB_YEAR:2021",195572,2026-12-10T17:38:43+00:00
+denominator,all,2021,OPEN_ACCESS:y AND PUB_YEAR:2021,751384,2026-12-10T17:38:44+00:00
+archive,OpenNeuro,2022,"(""OpenNeuro"" OR ""OpenfMRI"") AND OPEN_ACCESS:y AND PUB_YEAR:2022",201,2026-12-10 (time not recorded)
+archive,DANDI,2022,"(""DANDI Archive"" OR ""dandiarchive"" OR ""10.48324"" OR (""DANDI"" AND (""NWB"" OR ""Neurodata Without Borders"" OR ""BRAIN Initiative"" OR ""electrophysiology"" OR ""neurophysiology"" OR ""spike sorting"" OR ""calcium imaging""))) AND OPEN_ACCESS:y AND PUB_YEAR:2022",16,2026-12-10 (time not recorded)
+archive,NEMAR,2022,"(""nemar.org"" OR (""NEMAR"" AND (""OpenNeuro"" OR ""neuroelectromagnetic"" OR ""Neuroscience Gateway"" OR ""EEGLAB""))) AND OPEN_ACCESS:y AND PUB_YEAR:2022",3,2026-12-10 (time not recorded)
+denominator,brain,2022,"""brain"" AND OPEN_ACCESS:y AND PUB_YEAR:2022",159977,2026-12-10 (time not recorded)
+denominator,neuro,2022,"(""brain"" OR ""neuron"" OR ""neurons"" OR ""neural"" OR ""cortex"" OR ""cortical"") AND OPEN_ACCESS:y AND PUB_YEAR:2022",225673,2026-12-10T17:39:14+00:00
+denominator,all,2022,OPEN_ACCESS:y AND PUB_YEAR:2022,850621,2026-12-10T17:39:16+00:00
+archive,OpenNeuro,2023,"(""OpenNeuro"" OR ""OpenfMRI"") AND OPEN_ACCESS:y AND PUB_YEAR:2023",195,2026-12-10 (time not recorded)
+archive,DANDI,2023,"(""DANDI Archive"" OR ""dandiarchive"" OR ""10.48324"" OR (""DANDI"" AND (""NWB"" OR ""Neurodata Without Borders"" OR ""BRAIN Initiative"" OR ""electrophysiology"" OR ""neurophysiology"" OR ""spike sorting"" OR ""calcium imaging""))) AND OPEN_ACCESS:y AND PUB_YEAR:2023",35,2026-12-10 (time not recorded)
+archive,NEMAR,2023,"(""nemar.org"" OR (""NEMAR"" AND (""OpenNeuro"" OR ""neuroelectromagnetic"" OR ""Neuroscience Gateway"" OR ""EEGLAB""))) AND OPEN_ACCESS:y AND PUB_YEAR:2023",4,2026-12-10 (time not recorded)
+denominator,brain,2023,"""brain"" AND OPEN_ACCESS:y AND PUB_YEAR:2023",147888,2026-12-10 (time not recorded)
+denominator,neuro,2023,"(""brain"" OR ""neuron"" OR ""neurons"" OR ""neural"" OR ""cortex"" OR ""cortical"") AND OPEN_ACCESS:y AND PUB_YEAR:2023",210025,2026-12-10T17:39:16+00:00
+denominator,all,2023,OPEN_ACCESS:y AND PUB_YEAR:2023,774837,2026-12-10T17:39:19+00:00
+archive,OpenNeuro,2024,"(""OpenNeuro"" OR ""OpenfMRI"") AND OPEN_ACCESS:y AND PUB_YEAR:2024",285,2026-12-10 (time not recorded)
+archive,DANDI,2024,"(""DANDI Archive"" OR ""dandiarchive"" OR ""10.48324"" OR (""DANDI"" AND (""NWB"" OR ""Neurodata Without Borders"" OR ""BRAIN Initiative"" OR ""electrophysiology"" OR ""neurophysiology"" OR ""spike sorting"" OR ""calcium imaging""))) AND OPEN_ACCESS:y AND PUB_YEAR:2024",51,2026-12-10 (time not recorded)
+archive,NEMAR,2024,"(""nemar.org"" OR (""NEMAR"" AND (""OpenNeuro"" OR ""neuroelectromagnetic"" OR ""Neuroscience Gateway"" OR ""EEGLAB""))) AND OPEN_ACCESS:y AND PUB_YEAR:2024",4,2026-12-10 (time not recorded)
+denominator,brain,2024,"""brain"" AND OPEN_ACCESS:y AND PUB_YEAR:2024",155134,2026-12-10 (time not recorded)
+denominator,neuro,2024,"(""brain"" OR ""neuron"" OR ""neurons"" OR ""neural"" OR ""cortex"" OR ""cortical"") AND OPEN_ACCESS:y AND PUB_YEAR:2024",221932,2026-12-10T17:39:22+00:00
+denominator,all,2024,OPEN_ACCESS:y AND PUB_YEAR:2024,774524,2026-12-10T17:39:55+00:00
+archive,OpenNeuro,2025,"(""OpenNeuro"" OR ""OpenfMRI"") AND OPEN_ACCESS:y AND PUB_YEAR:2025",390,2026-12-10 (time not recorded)
+archive,DANDI,2025,"(""DANDI Archive"" OR ""dandiarchive"" OR ""10.48324"" OR (""DANDI"" AND (""NWB"" OR ""Neurodata Without Borders"" OR ""BRAIN Initiative"" OR ""electrophysiology"" OR ""neurophysiology"" OR ""spike sorting"" OR ""calcium imaging""))) AND OPEN_ACCESS:y AND PUB_YEAR:2025",58,2026-12-10 (time not recorded)
+archive,NEMAR,2025,"(""nemar.org"" OR (""NEMAR"" AND (""OpenNeuro"" OR ""neuroelectromagnetic"" OR ""Neuroscience Gateway"" OR ""EEGLAB""))) AND OPEN_ACCESS:y AND PUB_YEAR:2025",5,2026-12-10 (time not recorded)
+denominator,brain,2025,"""brain"" AND OPEN_ACCESS:y AND PUB_YEAR:2025",183759,2026-12-10 (time not recorded)
+denominator,neuro,2025,"(""brain"" OR ""neuron"" OR ""neurons"" OR ""neural"" OR ""cortex"" OR ""cortical"") AND OPEN_ACCESS:y AND PUB_YEAR:2025",270224,2026-12-10T17:40:11+00:00
+denominator,all,2025,OPEN_ACCESS:y AND PUB_YEAR:2025,922265,2026-12-10T17:40:26+00:00

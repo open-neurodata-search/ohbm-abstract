@@ -1,6 +1,6 @@
 # OHBM 2027 abstract
 
-Draft of our OHBM 2027 poster abstract about the
+Drafts of our two OHBM 2027 poster abstracts about the
 [open neurodata semantic search benchmark](https://github.com/open-neurodata-search/open-neurodata-semantic-search-bench).
 
 - **Meeting:** Toronto, June 26–30, 2027
@@ -26,10 +26,13 @@ only.
 
 ## Build
 
+- `main.tex`: the paper-reuse benchmark
+- `survey.tex`: the survey of semantic search engines for open neuroimaging data
+
 ```sh
-make pdf     # build main.pdf
-make count   # check the 650-word and 150-character limits
+make pdf     # build main.pdf and survey.pdf
+make count   # check the 650-word and 150-character limits of both
 ```
 
-The submission itself is plain text pasted into the form; `main.tex` is the
+The submission itself is plain text pasted into the form; each `.tex` file is a
 working draft that makes the limits easy to check. Figure files go in `figures/`.

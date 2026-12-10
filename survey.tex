@@ -1,0 +1,112 @@
+% OHBM 2027 poster abstract 2 of 2: survey of the engines (Toronto, June 26-30, 2027)
+% The benchmark is a separate abstract, main.tex.
+% Deadline: Monday, December 14, 2026, 11:59 p.m. EST
+%
+% The abstract is submitted as plain text in the Oxford Abstracts form; this file
+% is our working draft. It follows the form's fields and limits
+% (OHBM 2027 Abstract Submission Guidelines):
+%   - Title: at most 150 characters, plain text, no all caps, no special
+%     characters, no sub/superscript, bold or italics.
+%   - Introduction, Methods, Results, Conclusion + figure captions:
+%     650 words COMBINED. References, acknowledgements, authors not counted.
+%     Describe completed work, not planned work.
+%   - Figures: optional, at most 2, each with its own caption; JPEG/PNG/GIF/WEBP,
+%     at most 2 MB and at most 1000 px in width and height.
+%   - References: at most 5, AMA style, numbered in citation order,
+%     superscript numbers in the text.
+%   - Up to 40 authors, up to 4 affiliations each, one presenting author.
+%   - Separately in the form: 1 primary + 1 secondary category (with
+%     subcategory), up to 10 keywords, ethics, financial disclosure of the
+%     first author.
+%
+% `make count` checks the word limit and the title length.
+
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{float}       % [H]: figures stay where they are placed
+\usepackage[super]{cite}   % superscript citation numbers, as OHBM asks
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+%TC:ignore
+% Keep the title on ONE line: `make count` reads it from here.
+\newcommand{\abstracttitle}{A survey of public semantic search engines for open neuroscience data}
+%TC:endignore
+
+\begin{document}
+%TC:ignore
+{\Large\bfseries \abstracttitle\par}
+\vspace{0.6em}
+% Authors in publication order; mark the presenting author with an asterisk.
+Paul Johannssen$^{1*}$, Yaroslav O. Halchenko$^{2}$, Theodor R\"uber$^{1,3}$\par
+\vspace{0.3em}
+{\small
+$^{1}$University Hospital Bonn, Bonn, Germany\\
+$^{2}$Center for Open Neuroscience, Dartmouth College, Hanover, NH, USA\\
+$^{3}$Center for Medical Data Usability and Translation (ZMDT), University of Bonn, Bonn, Germany\par}
+\vspace{0.3em}
+% Up to 10 keywords, picked from the form's list ("Other" for terms not listed).
+% Informatics and Open Data are from 2024-2025 abstracts: check them against the form.
+% Software Demo session: consider opting in with the engines themselves.
+% Category: primary Neuroinformatics and Data Sharing > Databasing and Data Sharing;
+% secondary Informatics Other (or Modeling and Analysis Methods > Methods Development).
+{\small\textbf{Keywords:} Informatics; Open Data; Other: dataset search; semantic search; information retrieval; data reuse\par}
+%TC:endignore
+
+% ---------------------------------------------------------------- counted ---
+\section*{Introduction}
+Open neuroscience archives such as OpenNeuro and DANDI have grown rapidly, and so has the number of papers that mention them, even relative to the growing number of publications per year (Fig.~1). As archives grow, finding suitable datasets increasingly depends on indexing and search methods. Language models enable semantic search, which matches requests to datasets by meaning, not only by lexical overlap\cite{bast2016}. Several such engines now exist for open neuroscience data, covering different archives with different capabilities. Here we compare five such engines; to our knowledge, this has not been done before in neuroscience.
+
+
+% Made by scripts/growth.py (data in data/growth/).
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig1-growth.png}
+  \caption{Growth of open neuroscience archives, 2012--2025. (a) Datasets added per year, from the OpenNeuro and DANDI APIs; NEMAR is left out: its API dates every dataset to its 2026 import. (b) Papers in Europe PMC mentioning the archive (log scale); a mention can be a deposit, a reuse or an acknowledgement. AI-assisted estimate; method, code and data at \url{github.com/open-neurodata-search/dataset-search-survey}.}
+  \label{fig:growth}
+\end{figure}
+
+\section*{Methods}
+We included public engines that take free-text requests and interpret or match them with a language model; keyword and structured search (the archives' own, EEGDash, Neurobagel) was excluded. We found five. Four keep an index of their own: BIDS-Eye, DANDI semantic search, NEMAR search and Scigantic. The fifth, the OSA NEMAR assistant, has none and searches through NEMAR search. For each we recorded the properties in Fig.~2 from its documentation, public interface and code. What Scigantic searches is not public, so we searched it for words found in only one part of a dataset, such as its README or a BIDS sidecar, and checked whether the dataset was returned. % TODO: each engine's developers confirm their row of Fig. 2 (figures/table1-sources.md)
+
+% Growth method: in the Fig. 1 caption; full method in data/growth/README.md
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig2-engines.png}
+  \caption{Semantic search engines for open neuroscience data, from public documentation and code (10 December 2026). BIDS-Eye is maintained by one of the authors.}
+  \label{fig:engines}
+\end{figure}
+
+\section*{Results}
+\textit{Archives.} Two engines index OpenNeuro, and NEMAR search the third of it that NEMAR mirrors; two index DANDI (Fig.~2).
+
+\textit{Indexed.} All four indexes hold text metadata. Beyond that, the engines differ widely in which parts of a dataset they make searchable.
+
+\textit{Search method.} Three of the five engines still use keyword matching. Language models play three roles: they embed text, write database queries (BIDS-Eye) or act as an agent over another engine (OSA).
+
+\textit{Access and license.} All five can be queried over HTTP and three through MCP, so most can be used by AI assistants as well as by people. Three are open source, NEMAR search is source-available under a non-commercial license, and Scigantic's backend is closed.
+
+\section*{Conclusion}
+There is considerable overlap in the archives covered, as well as in indexing, search and access methods. The development of search engines could therefore benefit from open source code and collaborations that unify these efforts. At the same time, there is large variation in which parts of a dataset are considered relevant and which search methods appropriate. This could be better resolved by establishing public, architecture-agnostic benchmarks and training datasets that make architecture choices comparable. As a first step, we have published two sets of real search requests with labelled answers (\url{github.com/open-neurodata-search/open-neurodata-semantic-search-bench}).
+
+% Closing statement: sources, and the use of AI. Kept last; it counts toward the 650 words.
+Sources for every entry of Fig.~2, and the targeted searches, are at \url{github.com/open-neurodata-search/dataset-search-survey}. The entries of Fig.~2 and the counts in Fig.~1 were collected with the help of an AI assistant, which read the engines' documentation and code, and were checked by one of the authors; the engines' developers have not yet confirmed them, so errors are possible.
+% ------------------------------------------------------------ not counted ---
+
+%TC:ignore
+% At most 5 references, AMA style, numbered in the order they are cited.
+\begin{thebibliography}{9}
+\bibitem{bast2016}
+Bast H, Buchhold B, Haussmann E. Semantic search on text and knowledge bases. \textit{Found Trends Inf Retr}. 2016;10(2-3):119-271. doi:10.1561/1500000032
+\bibitem{gorgolewski2016}
+Gorgolewski KJ, Auer T, Calhoun VD, et al. The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments. \textit{Sci Data}. 2016;3:160044. doi:10.1038/sdata.2016.44
+\end{thebibliography}
+%TC:endignore
+\end{document}

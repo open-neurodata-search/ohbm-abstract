@@ -1,0 +1,96 @@
+% Fig. 1 of the survey abstract: the engines, as a table.
+% Built to figures/fig2-engines.png (1000 px wide) by `make engines`; OHBM takes figures as images.
+% Every cell comes from a public source listed in figures/table1-sources.md (read 2026-12-10).
+% "?" = no public source; to be filled in by the engine's developers.
+%
+% Layout as in journal tables (booktabs manual; AMA Manual of Style, which OHBM
+% follows for references): three horizontal rules, no vertical rules, no fills,
+% black text; below the table a legend for the short terms, then the footnotes,
+% marked with superscript lowercase letters in the order they appear in the
+% table, one per line.
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[scaled=0.92]{helvet}   % Latin Modern Sans is too thin at 1000 px
+\usepackage{array,booktabs}
+\renewcommand{\familydefault}{\sfdefault}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\url}[1]{{\footnotesize #1}}
+\newcommand{\fn}[1]{\textsuperscript{#1}}
+\newcommand{\key}[1]{\textbf{#1}}   % legend keys
+\newcommand{\rowgap}{\addlinespace[5pt]}
+\newlength{\tablewidth}
+\setlength{\tablewidth}{\dimexpr 15.0cm+10\tabcolsep\relax}   % the six columns and the gaps between them
+\newcommand{\note}[1]{\multicolumn{6}{@{}p{\tablewidth}@{}}{\footnotesize\raggedright #1} \\}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\heavyrulewidth}{0.9pt}
+\setlength{\lightrulewidth}{0.5pt}
+
+\begin{document}
+\small
+\begin{tabular}{@{}P{2.9cm}P{3.0cm}P{1.9cm}P{3.1cm}P{2.0cm}P{2.1cm}@{}}
+\toprule
+\textbf{Engine} & \textbf{Archives} & \textbf{Indexed} & \textbf{Search method} & \textbf{Access} & \textbf{License} \\
+\midrule
+\textbf{BIDS-Eye}\newline\url{bidseye.xyz}
+ & OpenNeuro
+ & M, R, S, P, L
+ & keyword, LLM filters,\fn{a} rerank
+ & Web, HTTP\fn{b}
+ & Apache-2.0 \\ \rowgap
+\textbf{DANDI semantic}\newline\url{neurosift.app}
+ & DANDI
+ & M
+ & embedding
+ & Web, HTTP, MCP\fn{c}
+ & Apache-2.0 \\ \rowgap
+\textbf{NEMAR search}\newline\url{nemar.org}
+ & NEMAR
+ & M, R; S, P as facets
+ & keyword, embedding, rerank; facets
+ & Web, REST, CLI, MCP
+ & \mbox{CC BY-NC-ND} \\ \rowgap
+\textbf{OSA (NEMAR)}\newline\url{demo.osc.earth/nemar}
+ & NEMAR
+ & see NEMAR search
+ & agent over NEMAR search; reads D
+ & Web, REST, CLI
+ & MIT \\ \rowgap
+\textbf{Scigantic}\newline\url{scigantic.com}
+ & OpenNeuro, DANDI, SPARC, others
+ & M, R, N\fn{d}
+ & keyword, embedding?
+ & Web, REST, MCP
+ & Closed; MCP client MIT-0 \\
+\bottomrule
+\addlinespace[4pt]
+% Legend as an aligned list: key, then meaning. The Search method terms are in the
+% order used in that column: keyword, embedding, LLM filters, rerank, facets, agent.
+\multicolumn{6}{@{}l@{}}{\footnotesize\renewcommand{\arraystretch}{1.2}%
+\begin{tabular}[t]{@{}l@{\hspace{5pt}}l@{\hspace{14pt}}l@{\hspace{5pt}}l@{}}
+\multicolumn{4}{@{}l}{\textbf{Indexed}} \\
+\key{M} & dataset metadata (e.g. & \key{P} & participant tables \\
+        & title, description)    & \key{L} & linked papers \\
+\key{R} & README                 & \key{N} & file names \\
+\key{S} & BIDS sidecars          & \key{D} & data files \\
+\end{tabular}\hspace{22pt}%
+\begin{tabular}[t]{@{}l@{\hspace{5pt}}l@{\hspace{14pt}}l@{\hspace{5pt}}l@{}}
+\multicolumn{4}{@{}l}{\textbf{Search method}} \\
+\key{keyword}     & word matching (e.g.\ BM25)     & \key{rerank} & a model reorders the top results \\
+\key{embedding}   & similarity of text embeddings  & \key{facets} & filters set by the user \\
+\key{LLM filters} & an LLM turns the request       & \key{agent}  & an LLM calls other search tools \\
+                  & into database filters          & & \\
+\end{tabular}} \\
+\addlinespace[3pt]
+\midrule
+\addlinespace[1pt]
+\note{\fn{a}Embeddings only map words of the request to a vocabulary; they do not rank datasets.}
+\note{\fn{b}Undocumented.}
+\note{\fn{c}The MCP server uses an older index (329 dandisets) and failed when tested.}
+\note{\fn{d}From our targeted searches. README: words found only there returned the dataset in 28 of 30 searches. File names: so did identifiers found only there (e.g.\ ``rlbaseline''). BIDS sidecars are not searched: ``siemensseq'' and ``dcm2niix'', common in sidecars, returned 0 and 21 datasets in total.}
+\addlinespace[2pt]
+\note{Public datasets: OpenNeuro 1,977; DANDI 693; NEMAR 1,072, of which 609 are from OpenNeuro. An engine that lists one of these covers at least 96\% of it.}
+\addlinespace[2pt]
+\note{LLM, large language model. ?, not public. As of 10 Dec 2026.}
+\end{tabular}
+\end{document}

@@ -1,4 +1,5 @@
-% OHBM 2027 poster abstract (Toronto, June 26-30, 2027)
+% OHBM 2027 poster abstract 1 of 2: the benchmark (Toronto, June 26-30, 2027)
+% The survey of the engines is a separate abstract, survey.tex.
 % Deadline: Monday, December 14, 2026, 11:59 p.m. EST
 %
 % The abstract is submitted as plain text in the Oxford Abstracts form; this file
@@ -34,7 +35,7 @@
 
 %TC:ignore
 % Keep the title on ONE line: `make count` reads it from here.
-\newcommand{\abstracttitle}{A benchmark of real requests for comparing search engines for open neuroimaging data}
+\newcommand{\abstracttitle}{Finding the right open neuroimaging dataset: a reuse-based benchmark for semantic search engines}
 %TC:endignore
 
 \begin{document}
@@ -49,42 +50,34 @@ $^{1}$Affiliation, City, Country\\
 $^{2}$Center for Open Neuroscience, Dartmouth College, Hanover, NH, USA\par}
 \vspace{0.3em}
 % Up to 10 keywords, picked from the form's list ("Other" for terms not listed).
-{\small\textbf{Keywords:} Informatics; Open Data; Other: dataset search; benchmark; BIDS\par}
+% Informatics and Open Data are from 2024-2025 abstracts: check them against the form.
+% Category: primary Neuroinformatics and Data Sharing > Databasing and Data Sharing;
+% secondary Informatics Other (or Modeling and Analysis Methods > Methods Development).
+{\small\textbf{Keywords:} Informatics; Open Data; Other: dataset search; information retrieval; data reuse; benchmark\par}
 %TC:endignore
 
 % ---------------------------------------------------------------- counted ---
 \section*{Introduction}
-% Why searching open neuroimaging archives is hard, what is missing
-% (no shared set of real requests with checked answers), what we built.
-Introduction text. BIDS\cite{gorgolewski2016} example citation.
+Many hypotheses can be tested on open datasets, provided a suitable one can be identified. OpenNeuro alone now holds over 1,900 datasets, and over 4,000 open-access papers mention it. Several search engines now accept requests for such data in plain language, but no shared set of real requests with checked answers exists to compare them. We built a benchmark whose requests come from papers that reused open data, with a protocol that keeps its builders, who maintain one of the engines, from tuning to it.
 
 \section*{Methods}
-% Where the requests come from, how answers were checked, which archives and
-% search engines were compared, how results are scored.
-Methods text.
+% Following PROTOCOL.md in the bench repo.
+\textit{Benchmark.} We searched Europe PMC for open-access papers that mention OpenNeuro or OpenfMRI, an OpenNeuro DOI or a dataset accession number, and took every hit. Code removes everything in a paper that names its dataset, such as accession numbers, links and authors. Two language models from different vendors then try to identify the dataset from what is left, and every passage they use is removed too, so the question writer cannot tell which dataset was used. A third model reads the blanked paper and writes, for each data need, a short request as a searcher would type it.
 
-\begin{figure}[h]
-  \centering
-  % \includegraphics[width=0.8\linewidth]{figures/fig1.png}
-  \fbox{\parbox[c][4cm][c]{0.6\linewidth}{\centering Figure 1 placeholder}}
-  \caption{Figure 1 caption (counts toward the 650 words).}
-  \label{fig:1}
-\end{figure}
+\textit{Labels and scoring.} For a random sample of requests, models compare each request against every dataset's metadata and files, with no search engine picking the candidates; datasets the authors analysed must come out relevant, and the first author checks a sample by hand. BIDS-Eye, the engine maintained by the first author, was frozen before any request was written, and requests and labels are committed by digest before any engine is scored. Each engine receives each request once; unlabelled datasets in its top 100 are judged blind and can only add labels. Engines are scored on the archives they cover, with recall@100 and nDCG@10, against BM25 and off-the-shelf embedding baselines.
+
+% Figures: none yet; up to 2 (engine scores, if there is a pilot).
 
 \section*{Results}
-% Completed results only, with numbers and the statistics behind them.
-Results text.
+\textit{Pool.} The search returned 4,241 papers, 4,115 with full text. Code found an OpenNeuro dataset in 1,836 of them; the others stop after blanking. Nearly a third of these (542) named its data only by link or accession number.
 
-\begin{figure}[h]
-  \centering
-  % \includegraphics[width=0.8\linewidth]{figures/fig2.png}
-  \fbox{\parbox[c][4cm][c]{0.6\linewidth}{\centering Figure 2 placeholder}}
-  \caption{Figure 2 caption (counts toward the 650 words).}
-  \label{fig:2}
-\end{figure}
+\textit{Blanking.} On 1,773 papers, code made 15,912 replacements (TODO: recompute for all 4,115). In a check on 10 papers with every identifying passage marked by hand, code alone blanked TODO\% and code with the attacking models TODO\%.
+
+\textit{Engines.} TODO. % pilot scores (option a) or drop this paragraph (option b)
 
 \section*{Conclusion}
-Conclusion text.
+% What the benchmark gives that the existing sets do not.
+TODO.
 % ------------------------------------------------------------ not counted ---
 
 %TC:ignore
