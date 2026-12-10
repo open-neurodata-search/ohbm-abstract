@@ -35,14 +35,14 @@
 \textbf{BIDS-Eye}\newline\url{bidseye.xyz}
  & OpenNeuro
  & M, R, S, P, L
- & keyword, LLM filters,\fn{a} rerank
+ & keyword, LLM filters, rerank
  & Web, API
  & Apache-2.0 \\ \rowgap
 \textbf{DANDI semantic}\newline\url{neurosift.app}
  & DANDI
  & M
  & embedding
- & Web, API, MCP\fn{b}
+ & Web, API, MCP\fn{a}
  & Apache-2.0 \\ \rowgap
 \textbf{NEMAR search}\newline\url{nemar.org}
  & NEMAR
@@ -58,7 +58,7 @@
  & MIT \\ \rowgap
 \textbf{Scigantic}\newline\url{scigantic.com}
  & OpenNeuro, DANDI, SPARC, others
- & M, R, N\fn{c}
+ & M, R, N\fn{b}
  & keyword, embedding?
  & Web, API, MCP
  & Closed; MCP client MIT-0 \\
@@ -84,9 +84,8 @@
 \addlinespace[3pt]
 \midrule
 \addlinespace[1pt]
-\note{\fn{a}Embeddings only map words of the query to a vocabulary and do not rank datasets.}
-\note{\fn{b}The MCP server's semantic search uses an older index (329 dandisets) and failed when tested.}
-\note{\fn{c}From our targeted searches. README: words found only there returned the dataset in 28 of 30 searches. File names: so did identifiers found only there (e.g.\ ``rlbaseline''). BIDS sidecars are not searched: ``siemensseq'' and ``dcm2niix'', common in sidecars, returned 0 and 21 datasets in total.}
+\note{\fn{a}The MCP server's semantic search uses an older index (329 dandisets) and failed when tested.}
+\note{\fn{b}From our targeted searches. README: words found only there returned the dataset in 28 of 30 searches. File names: so did identifiers found only there (e.g.\ ``rlbaseline''). BIDS sidecars are not searched: ``siemensseq'' and ``dcm2niix'', common in sidecars, returned 0 and 21 datasets in total.}
 \addlinespace[2pt]
 \note{Public datasets: OpenNeuro 1,977; DANDI 693; NEMAR 1,072, of which 609 are from OpenNeuro. An engine that lists one of these covers at least 96\% of it.}
 \addlinespace[2pt]
