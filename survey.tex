@@ -61,7 +61,7 @@ $^{3}$Center for Medical Data Usability and Translation (ZMDT), University of Bo
 
 % ---------------------------------------------------------------- counted ---
 \section*{Introduction}
-Open neuroscience archives such as OpenNeuro\cite{markiewicz2021} and DANDI have grown rapidly, and so has the number of papers that mention them, even relative to the growing number of publications per year (Fig.~1). As archives grow, finding suitable datasets increasingly depends on indexing and search methods. Language models enable semantic search, which matches requests to datasets by meaning, not only by lexical overlap\cite{bast2016}. Several such engines now exist for open neuroscience data, covering different archives with different capabilities. Here we compare five such engines; to our knowledge, this has not been done before in neuroscience.
+Open neuroscience archives such as OpenNeuro\cite{markiewicz2021} and DANDI\cite{magland2024} have grown rapidly, and so has the number of papers that mention them, even relative to the growing number of publications per year (Fig.~1). As archives grow, finding suitable datasets increasingly depends on indexing and search methods. Language models enable semantic search, which matches requests to datasets by meaning, not only by lexical overlap\cite{bast2016}. Several such engines now exist for open neuroscience data, covering different archives with different capabilities. Here we compare five such engines; to our knowledge, this has not been done before in neuroscience.
 
 
 % Made by scripts/growth.py (data in data/growth/).
@@ -73,7 +73,7 @@ Open neuroscience archives such as OpenNeuro\cite{markiewicz2021} and DANDI have
 \end{figure}
 
 \section*{Methods}
-We included public engines that take free-text requests and interpret or match them with a language model; keyword-only or filter-only search (e.g.\ EEGDash, Neurobagel) was excluded. We found five. Four keep an index of their own: BIDS-Eye, DANDI semantic search\cite{magland2024}, NEMAR search\cite{delorme2022} and Scigantic. The fifth, the OSA NEMAR assistant, has none and searches through NEMAR search. For each we recorded the properties in Fig.~2 from its documentation, public interface and code. What Scigantic searches is not public, so we searched it for words found in only one part of a dataset, such as its README or a BIDS sidecar, and checked whether the dataset was returned. % TODO: each engine's developers confirm their row of Fig. 2 (figures/table1-sources.md)
+We included public engines that take free-text requests and interpret or match them with a language model; keyword-only or filter-only search (e.g.\ EEGDash, Neurobagel) was excluded. We found five. Four keep an index of their own: BIDS-Eye, DANDI semantic search\cite{magland2024}, NEMAR search\cite{delorme2022} and Scigantic. The fifth, the OSA NEMAR assistant, has none and searches through NEMAR search. For each we recorded the properties in Fig.~2 from its documentation, public interface and code, read with an AI assistant and checked independently by an author. What Scigantic searches is not public, so we searched it for words found in only one part of a dataset, such as its README or a BIDS sidecar, and checked whether the dataset was returned. % TODO: each engine's developers confirm their row of Fig. 2 (figures/table1-sources.md)
 
 % Growth method: in the Fig. 1 caption; full method in data/growth/README.md
 
@@ -94,10 +94,10 @@ We included public engines that take free-text requests and interpret or match t
 \textit{Access and license.} All five offer an API and three an MCP server, so most can be used by AI assistants as well as by people. Three are open source, NEMAR search is source-available under a non-commercial license, and Scigantic's backend is closed.
 
 \section*{Conclusion}
-There is considerable overlap in the archives covered, as well as in indexing, search and access methods. The development and operation of semantic search engines could therefore benefit from open source code and collaborations that unify these efforts. At the same time, there is large variation in which parts of a dataset are indexed and which search methods are used. This could be better resolved by establishing public, architecture-agnostic benchmarks and training datasets that make architecture choices comparable\cite{thakur2021}. As a first step, we published two sets of search requests from public forums and papers, with labelled answers (\url{github.com/open-neurodata-search/open-neurodata-semantic-search-bench}).
+There is considerable overlap in the archives covered, as well as in indexing, search and access methods. The development and operation of semantic search engines could therefore benefit from open source code and collaborations that unify these efforts. At the same time, there is large variation in which parts of a dataset are indexed and which search methods are used. This could be better resolved by establishing public, architecture-agnostic benchmarks and training datasets that make architecture choices comparable\cite{thakur2021}. As a first step, we published two sets of search requests collected from public forums and papers, with answers labelled by rules on recorded metadata or by language-model judges (\url{github.com/open-neurodata-search/open-neurodata-semantic-search-bench}).
 
 % Closing statement: sources, and the use of AI. Kept last; it counts toward the 650 words.
-Sources for every entry of Fig.~2, and the targeted searches, are at \url{github.com/open-neurodata-search/ohbm-abstract}. The entries of Fig.~2 and the counts in Fig.~1 were collected with the help of an AI assistant, which read the engines' documentation and code, and were checked by one of the authors; the engines' developers have not yet confirmed them, so errors are possible.
+Sources for every entry of Fig.~2, and the targeted searches, are at \url{github.com/open-neurodata-search/ohbm-abstract}.
 % ------------------------------------------------------------ not counted ---
 
 %TC:ignore
@@ -105,10 +105,10 @@ Sources for every entry of Fig.~2, and the targeted searches, are at \url{github
 \begin{thebibliography}{9}
 \bibitem{markiewicz2021}
 Markiewicz CJ, Gorgolewski KJ, Feingold F, et al. The OpenNeuro resource for sharing of neuroscience data. \textit{eLife}. 2021;10:e71774. doi:10.7554/eLife.71774
-\bibitem{bast2016}
-Bast H, Buchhold B, Haussmann E. Semantic search on text and knowledge bases. \textit{Found Trends Inf Retr}. 2016;10(2-3):119-271. doi:10.1561/1500000032
 \bibitem{magland2024}
 Magland J, Soules J, Baker C, Dichter B. Neurosift: DANDI exploration and NWB visualization in the browser. \textit{J Open Source Softw}. 2024;9(97):6590. doi:10.21105/joss.06590
+\bibitem{bast2016}
+Bast H, Buchhold B, Haussmann E. Semantic search on text and knowledge bases. \textit{Found Trends Inf Retr}. 2016;10(2-3):119-271. doi:10.1561/1500000032
 \bibitem{delorme2022}
 Delorme A, Truong D, Youn C, et al. NEMAR: an open access data, tools and compute resource operating on neuroelectromagnetic data. \textit{Database (Oxford)}. 2022;2022:baac096. doi:10.1093/database/baac096
 \bibitem{thakur2021}
