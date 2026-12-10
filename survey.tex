@@ -91,7 +91,7 @@ We included public engines that take free-text requests and interpret or match t
 
 \textit{Search method.} Three of the five engines still use keyword matching. Language models play three roles: they embed text, write database queries (BIDS-Eye) or act as an agent over another engine (OSA).
 
-\textit{Access and license.} All five can be queried over HTTP and three through MCP, so most can be used by AI assistants as well as by people. Three are open source, NEMAR search is source-available under a non-commercial license, and Scigantic's backend is closed.
+\textit{Access and license.} All five offer an API and three an MCP server, so most can be used by AI assistants as well as by people. Three are open source, NEMAR search is source-available under a non-commercial license, and Scigantic's backend is closed.
 
 \section*{Conclusion}
 There is considerable overlap in the archives covered, as well as in indexing, search and access methods. The development and operation of semantic search engines could therefore benefit from open source code and collaborations that unify these efforts. At the same time, there is large variation in which parts of a dataset are indexed and which search methods are used. This could be better resolved by establishing public, architecture-agnostic benchmarks and training datasets that make architecture choices comparable\cite{thakur2021}. As a first step, we published two sets of search requests from public forums and papers, with labelled answers (\url{github.com/open-neurodata-search/open-neurodata-semantic-search-bench}).
