@@ -1,0 +1,35 @@
+# Run the pre-commit hooks (.pre-commit-config.yaml) on every file, so that formatting and spelling
+# are checked for every push and pull request, whether or not the author has the hooks installed.
+# The hooks only check here: a file they would change fails the job, and the log shows the change.
+
+name: pre-commit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pre-commit-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pre-commit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      # sentence-lines needs Python 3.11 or newer
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pre-commit
+        run: python -m pip install --quiet pre-commit
+
+      - name: Run the hooks on all files
+        run: pre-commit run --all-files --show-diff-on-failure --color=always

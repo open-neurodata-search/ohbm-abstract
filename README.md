@@ -44,6 +44,8 @@ Figure files go in `figures/`.
 The `.tex` and Markdown files are written one sentence per line, so that a change to a sentence shows up as a change to one line in diffs and reviews.
 The [pre-commit](https://pre-commit.com) hooks in `.pre-commit-config.yaml` take care of most of it (`snapper` for LaTeX, `sentence-lines` for Markdown), and also of trailing whitespace and common misspellings.
 Install pre-commit (for example, `uv tool install pre-commit` or `pip install pre-commit`), then run `pre-commit install` once in your clone; to check all files, run `pre-commit run --all-files`.
+One hook needs Python 3.11 or newer; with an older system Python, `uv tool install --python 3.12 pre-commit` works.
+GitHub runs the same hooks on every push to `main` and every pull request (`.github/workflows/pre-commit.yml`).
 Notes for AI agents are in `AGENTS.md` (`CLAUDE.md` links to it).
 
 ## Survey material
