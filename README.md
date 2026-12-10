@@ -29,6 +29,10 @@ only.
 - `main.tex`: the paper-reuse benchmark
 - `survey.tex`: the survey of semantic search engines for open neuroimaging data
 
+[![Review PDF](https://github.com/open-neurodata-search/ohbm-abstract/actions/workflows/review-pdf.yml/badge.svg?branch=main)](https://github.com/open-neurodata-search/ohbm-abstract/actions/workflows/review-pdf.yml?query=branch%3Amain)
+
+GitHub builds both PDFs and checks the limits for `main` and for each pull request that changes an abstract, its figures or the `Makefile`: the PDFs are attached to the workflow run, and a comment on the pull request links to them and shows the counts.
+
 ```sh
 make pdf     # build main.pdf and survey.pdf
 make count   # check the 650-word and 150-character limits of both
