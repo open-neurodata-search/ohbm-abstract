@@ -1,0 +1,17 @@
+engine,word,sampled_datasets_with_word_in_sidecar,of_these_returned,total_hits,all_hits_seen,note,searched_at
+NEMAR search,eegreference,9,1,106,no,semantic,2026-12-10T21:35:10+00:00
+NEMAR search,powerlinefrequency,9,0,23,yes,semantic,2026-12-10T21:35:12+00:00
+NEMAR search,samplingfrequency,9,0,111,no,semantic,2026-12-10T21:35:13+00:00
+NEMAR search,softwarefilters,9,0,26,yes,text_fallback,2026-12-10T21:35:15+00:00
+NEMAR search,eegchannelcount,7,0,16,yes,semantic,2026-12-10T21:35:16+00:00
+NEMAR search,eogchannelcount,6,0,8,yes,semantic,2026-12-10T21:35:17+00:00
+NEMAR search,recordingduration,6,0,57,yes,semantic,2026-12-10T21:35:18+00:00
+NEMAR search,recordingtype,6,0,74,yes,semantic,2026-12-10T21:35:19+00:00
+Scigantic,eegreference,9,1,199,no,,2026-12-10T21:36:42+00:00
+Scigantic,powerlinefrequency,9,0,0,yes,,2026-12-10T21:36:43+00:00
+Scigantic,samplingfrequency,9,0,1,yes,,2026-12-10T21:36:44+00:00
+Scigantic,softwarefilters,9,0,1,yes,,2026-12-10T21:36:45+00:00
+Scigantic,eegchannelcount,7,0,200,no,,2026-12-10T21:36:46+00:00
+Scigantic,eogchannelcount,6,0,199,no,,2026-12-10T21:36:47+00:00
+Scigantic,recordingduration,6,0,200,no,,2026-12-10T21:36:48+00:00
+Scigantic,recordingtype,6,0,151,no,,2026-12-10T21:36:49+00:00

@@ -1,0 +1,75 @@
+dataset,part,word,kind,papers_in_europe_pmc,sidecar_field
+ds004752,dataset_description.json,schweizerische,ordinary,37342,
+ds004752,README,electrophysiological,ordinary,317980,
+ds004752,file names,lcmvsources,identifier,0,
+ds004785,dataset_description.json,contributions,ordinary,,
+ds004785,BIDS sidecar,epochlength,compound,7,EpochLength
+ds007012,dataset_description.json,electroencephalographic,ordinary,44162,
+ds007012,README,recognisability,ordinary,423,
+ds007012,README,pairedchoice,compound,3,
+ds007012,BIDS sidecar,choicephasestart,compound,0,choicePhaseStart
+ds007012,BIDS sidecar,foodimagedisplay,compound,0,foodImageDisplay
+ds007012,BIDS sidecar,attribute,ordinary,,Description
+ds004315,dataset_description.json,manipulation,ordinary,,
+ds004315,README,reinforcement,ordinary,,
+ds004315,file names,analysisscript,compound,5,
+ds004315,file names,moodinduction,compound,9,
+ds004315,file names,pizzagalli,ordinary,3637,
+ds004315,participants.tsv header,moodmanipulationgroup,compound,0,
+ds008081,dataset_description.json,nationalities,ordinary,,
+ds008081,dataset_description.json,ergossvep,identifier,0,
+ds008081,README,exporting,ordinary,,
+ds008081,file names,preprocessed,ordinary,111103,
+ds008081,BIDS sidecar,hardwarefilters,compound,0,HardwareFilters
+ds008081,BIDS sidecar,dedicated,ordinary,,EEGReference
+ds008446,dataset_description.json,demosthenous,ordinary,264,
+ds008446,README,counterbalanced,ordinary,,
+ds008446,file names,counterbalancing,ordinary,,
+ds008446,BIDS sidecar,participantblockassignment,compound,0,ParticipantBlockAssignment
+ds008446,BIDS sidecar,sequentialcueorder,compound,0,OS
+ds008446,BIDS sidecar,numberofchannels,identifier,4,NumberOfChannels
+ds008446,participants.tsv header,handedness,ordinary,,
+ds003555,dataset_description.json,ethikkommission,ordinary,9894,
+ds003555,README,containingsubfolders,compound,0,
+ds003555,README,epileptogenicity,ordinary,2876,
+ds003555,README,dataintervals,compound,6,
+ds003555,README,zurichnch,identifier,9,
+ds003555,BIDS sidecar,evpassrejection,identifier,0,EvPassRejection
+ds003555,BIDS sidecar,strchannelname,identifier,0,strChannelName
+ds003555,BIDS sidecar,calculation,ordinary,,Window_RMS
+ds003555,BIDS sidecar,indduration,compound,0,indDuration
+ds003555,BIDS sidecar,powertrough,compound,1,PowerTrough
+ds003555,BIDS sidecar,freqyency,identifier,6,Ftrough
+ds003555,participants.tsv header,montage,ordinary,,
+ds005131,dataset_description.json,schoewiesner,identifier,0,
+ds005131,README,loudspeakers,ordinary,,
+ds005131,task labels,deviantdetection,compound,0,
+ds004122,dataset_description.json,perturbations,ordinary,,
+ds004122,README,advertisements,ordinary,,
+ds004122,file names,channelsoriginal,compound,1,
+ds004122,file names,samplingrates,ordinary,27,
+ds004122,BIDS sidecar,perpendicular,ordinary,,TaskDescription
+ds004122,participants.tsv header,legacy,ordinary,,
+ds004015,dataset_description.json,rosenkranz,ordinary,7448,
+ds004015,README,omnidirectional,ordinary,10517,
+ds004015,README,omnidirectonal,identifier,2,
+ds004015,task labels,attendedspeakerparadigmceegrid,identifier,0,
+ds004015,BIDS sidecar,ammerlaender,ordinary,38,InstitutionAddress
+ds004015,participants.tsv header,third,ordinary,,
+ds006547,dataset_description.json,bonyadian,ordinary,51,
+ds006547,README,specification,ordinary,,
+ds006547,BIDS sidecar,orientation,ordinary,,grating
+ds003710,dataset_description.json,populations,ordinary,,
+ds003710,README,appointments,ordinary,,
+ds003710,task labels,appleseedexample,compound,0,
+ds008851,dataset_description.json,recognition,ordinary,,
+ds008851,README,rehabilitation,ordinary,,
+ds008851,BIDS sidecar,unavailable,ordinary,,Description
+ds006801,dataset_description.json,coordination,ordinary,,
+ds006801,README,interdisciplinary,ordinary,,
+ds006801,README,neuroshow,identifier,0,
+ds006563,dataset_description.json,psychophysiology,ordinary,28612,
+ds006563,README,classification,ordinary,,
+ds006563,README,icaweights,identifier,1,
+ds006563,README,icasphere,identifier,1,
+ds006563,task labels,dimensiondiscrimination,compound,0,
