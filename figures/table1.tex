@@ -33,31 +33,31 @@
 \textbf{Engine} & \textbf{Datasets} & \textbf{Indexed} & \textbf{Search method} & \textbf{Access} & \textbf{License} \\
 \midrule
 \textbf{BIDS-Eye}\newline\url{bidseye.xyz}
- & OpenNeuro:\newline 1,916 of 1,977 public
+ & OpenNeuro
  & M, R, S, P, L
  & keyword, LLM filters,\fn{a} rerank
  & Web, HTTP\fn{b}
  & Apache-2.0 \\ \rowgap
+\textbf{DANDI semantic}\newline\url{neurosift.app}
+ & DANDI
+ & M
+ & embedding
+ & Web, HTTP, MCP\fn{c}
+ & Apache-2.0 \\ \rowgap
 \textbf{NEMAR search}\newline\url{nemar.org}
- & NEMAR: 1,072\newline 609 from OpenNeuro, 463~other
+ & NEMAR
  & M, R; S, P as facets
  & keyword, embedding, rerank; facets
  & Web, REST, CLI, MCP
  & \mbox{CC BY-NC-ND} \\ \rowgap
 \textbf{OSA (NEMAR)}\newline\url{demo.osc.earth/nemar}
- & as NEMAR search
+ & NEMAR
  & see NEMAR search
  & agent over NEMAR search; reads D
  & Web, REST, CLI
  & MIT \\ \rowgap
-\textbf{DANDI semantic}\newline\url{neurosift.app}
- & DANDI: 693
- & M
- & embedding
- & Web, HTTP, MCP\fn{c}
- & Apache-2.0 \\ \rowgap
 \textbf{Scigantic}\newline\url{scigantic.com}
- & 3,351 neuroscience:\newline OpenNeuro~1,918, DANDI~670, SPARC~445, other~318
+ & OpenNeuro, DANDI, SPARC, others
  & M, R, N\fn{d}
  & keyword, embedding?
  & Web, REST, MCP
@@ -87,8 +87,9 @@
 \note{\fn{a}Embeddings only map words of the request to a vocabulary; they do not rank datasets.}
 \note{\fn{b}Undocumented.}
 \note{\fn{c}The MCP server uses an older index (329 dandisets) and failed when tested.}
-\note{\fn{d}From our targeted searches: words found only in the README found the dataset in 28 of 30 searches,}
-\note{\phantom{\fn{d}}only in file names in 3 of 14, only in BIDS sidecars in 3 of 18.}
+\note{\fn{d}From our targeted searches. README: words found only there returned the dataset in 28 of 30 searches. File names: so did identifiers found only there (e.g.\ ``rlbaseline''). BIDS sidecars are not searched: ``siemensseq'' and ``dcm2niix'', common in sidecars, returned 0 and 21 datasets in total.}
+\addlinespace[2pt]
+\note{Public datasets: OpenNeuro 1,977; DANDI 693; NEMAR 1,072, of which 609 are from OpenNeuro. An engine that lists one of these covers at least 96\% of it.}
 \addlinespace[2pt]
 \note{LLM, large language model. ?, not public. As of 10 Dec 2026.}
 \end{tabular}
