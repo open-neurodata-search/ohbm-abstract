@@ -67,8 +67,9 @@ $^{3}$Center for Medical Data Usability and Translation (ZMDT), University of Bo
 Open neuroscience archives such as OpenNeuro\cite{markiewicz2021} and DANDI\cite{magland2024} have grown rapidly, and so has the number of papers that mention them, even relative to the growing number of publications per year (Fig.~1).
 As archives grow, finding suitable datasets increasingly depends on indexing and search methods.
 Large language models (LLMs) enable semantic search, which matches requests to datasets by meaning, not only by lexical overlap\cite{bast2016}.
-Several such engines now exist for open neuroscience data, covering different archives with different capabilities.
-Here we compare five such engines; to our knowledge, this has not been done before in neuroscience.
+Several semantic search engines now exist for open neuroscience data, covering different archives with different capabilities.
+Here we compare five of them.
+To our knowledge, this has not been done before in neuroscience.
 
 
 % Made by scripts/growth.py (data in data/growth/).
@@ -76,14 +77,18 @@ Here we compare five such engines; to our knowledge, this has not been done befo
   \centering
   \includegraphics[width=\linewidth]{figures/fig1-growth.png}
   \caption{Growth of open neuroscience archives, 2012--2025.
-(a) Datasets added per year, from the OpenNeuro and DANDI APIs; NEMAR is left out: its API dates every dataset to its 2026 import.
-(b) Papers in Europe PMC mentioning the archive (log scale); a mention can be a deposit, a reuse or an acknowledgement.
-AI-assisted estimate; method, code and data at \url{github.com/open-neurodata-search/ohbm-abstract}.}
+(a) Datasets added per year, from the OpenNeuro and DANDI APIs.
+NEMAR is left out because its API dates every dataset to its 2026 import.
+(b) Papers in Europe PMC mentioning the archive (log scale).
+A mention can be a deposit, a reuse or an acknowledgement.
+AI-assisted estimate.
+Method, code and data at \url{github.com/open-neurodata-search/ohbm-abstract}.}
   \label{fig:growth}
 \end{figure}
 
 \section*{Methods}
-We identified five public engines that accept free-text queries as input and process them with an LLM; keyword-only or filter-only search (e.g.\ EEGDash, Neurobagel) was excluded.
+We identified five public engines that accept free-text queries as input and process them with an LLM.
+Keyword-only or filter-only search (e.g.\ EEGDash, Neurobagel) was excluded.
 Four keep an index of their own: BIDS-Eye, DANDI semantic search\cite{magland2024}, NEMAR search\cite{delorme2022} and Scigantic.
 The fifth, the OSA NEMAR assistant, has none and searches through NEMAR search.
 For each we recorded the properties in Fig.~2 from its documentation, public interface and code, read with an AI assistant and checked independently by an author.
@@ -100,14 +105,15 @@ What Scigantic searches is not public, so we tested it with words found in only 
 \end{figure}
 
 \section*{Results}
-\textit{Archives.} Two engines index OpenNeuro, and NEMAR search the third of it that NEMAR mirrors; two index DANDI (Fig.~2).
+\textit{Archives.} Two engines index OpenNeuro, NEMAR search indexes the third of it that NEMAR mirrors, and two index DANDI (Fig.~2).
 Only OSA builds on another engine, and only Scigantic spans several archives.
 
 \textit{Indexed.} All four indexes hold dataset-level text: title and description and, except for DANDI semantic search, the README.
-At participant level, BIDS-Eye indexes participants.tsv as structured fields; NEMAR search derives only subject and session counts.
+At participant level, BIDS-Eye indexes participants.tsv as structured fields, whereas NEMAR search derives only subject and session counts.
 At file level, BIDS-Eye indexes BIDS sidecars likewise, NEMAR search derives filters from them, and Scigantic searches a sample of file names.
-None is known to index the recorded data; OSA reads it on request.
-The three engines with public code search their own copy of the metadata, refreshed every 30 minutes (NEMAR search) to daily (BIDS-Eye); Scigantic's schedule is not public.
+None is known to index the recorded data, though OSA reads it on request.
+The three engines with public code search their own copy of the metadata, refreshed every 30 minutes (NEMAR search) to daily (BIDS-Eye).
+Scigantic's schedule is not public.
 
 \textit{Search method.} Three of the five engines still use keyword matching.
 LLMs play three roles: they embed text, write database queries (BIDS-Eye) or act as an agent over another engine (OSA).
@@ -124,7 +130,7 @@ As a first step, we published two sets of search requests collected from public 
 
 % Closing statement: sources, and the use of AI. Kept last; it counts toward the 650 words.
 Sources for every entry of Fig.~2, and the targeted searches, are at \url{github.com/open-neurodata-search/ohbm-abstract}.
-Competing interests: P.J. develops BIDS-Eye; Y.O.H. co-leads DANDI.
+Competing interests: P.J. develops BIDS-Eye and Y.O.H. co-leads DANDI.
 % ------------------------------------------------------------ not counted ---
 
 %TC:ignore
