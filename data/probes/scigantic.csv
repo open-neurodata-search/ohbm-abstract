@@ -1,0 +1,64 @@
+dataset,part,word,total_hits,result,searched_at
+ds002718,README,localization,68,found,2026-12-10T19:03:31+00:00
+ds002718,README,lightweight,9,found,2026-12-10T19:03:33+00:00
+ds002718,file names,addhedtags,1,not found,2026-12-10T19:03:38+00:00
+ds002718,file names,defacemask,2,not found,2026-12-10T19:03:39+00:00
+ds002718,BIDS sidecar,counter-balanced,7,not found,2026-12-10T19:03:40+00:00
+ds002718,BIDS sidecar,photographs,38,found,2026-12-10T19:03:42+00:00
+ds007407,README,within-individual,86,found,2026-12-10T19:03:45+00:00
+ds007407,README,dissociable,5,found,2026-12-10T19:03:48+00:00
+ds007407,BIDS sidecar,acq-mprage,22,not found,2026-12-10T19:03:52+00:00
+ds007407,BIDS sidecar,siemensseq,0,not found,2026-12-10T19:03:53+00:00
+ds005883,README,brain-and-spinal,23,found,2026-12-10T19:03:58+00:00
+ds005883,README,unpleasantness,3,found,2026-12-10T19:04:02+00:00
+ds005883,file names,respiratory,57,not found,2026-12-10T19:04:04+00:00
+ds008745,BIDS sidecar,investigational,66,found,2026-12-10T19:04:13+00:00
+ds008745,BIDS sidecar,articulation,6,not found,2026-12-10T19:04:14+00:00
+ds004595,README,cue-specific,17,found,2026-12-10T19:04:26+00:00
+ds004595,README,exploration,69,found,2026-12-10T19:04:27+00:00
+ds004595,file names,allsubspomdpparamfit,0,not found,2026-12-10T19:04:28+00:00
+ds004595,file names,noveltymdpfloats,0,not found,2026-12-10T19:04:29+00:00
+ds004595,participants.tsv header,education,70,not found,2026-12-10T19:04:31+00:00
+ds005687,README,blood-oxygen-level-dependent,12,found,2026-12-10T19:04:34+00:00
+ds005687,README,intraperitoneally,3,found,2026-12-10T19:04:35+00:00
+ds005687,file names,probalistic,0,not found,2026-12-10T19:04:39+00:00
+ds005687,file names,preprocess,18,not found,2026-12-10T19:04:41+00:00
+ds005687,BIDS sidecar,parallelexperiment,11,not found,2026-12-10T19:04:42+00:00
+ds005687,BIDS sidecar,auvergne-rh,13,not found,2026-12-10T19:04:44+00:00
+ds005125,BIDS sidecar,baldassano,6,not found,2026-12-10T19:04:48+00:00
+ds005125,BIDS sidecar,siemensseq,0,not found,2026-12-10T19:04:49+00:00
+ds006211,README,adjustment,13,found,2026-12-10T19:04:54+00:00
+ds006211,README,non-memory,23,not found,2026-12-10T19:04:57+00:00
+ds006211,file names,finalized,27,found,2026-12-10T19:05:01+00:00
+ds006211,BIDS sidecar,quickshear,2,not found,2026-12-10T19:05:02+00:00
+ds004152,README,disconnected,5,found,2026-12-10T19:05:06+00:00
+ds004152,README,event-locked,14,found,2026-12-10T19:05:07+00:00
+ds001923,BIDS sidecar,avegreenhall,0,not found,2026-12-10T19:05:14+00:00
+ds001923,BIDS sidecar,botvinicklab,0,not found,2026-12-10T19:05:15+00:00
+ds007521,README,task-irrelevant,10,found,2026-12-10T19:05:20+00:00
+ds007521,README,categorisation,7,found,2026-12-10T19:05:21+00:00
+ds007521,file names,cosmomvpa,12,found,2026-12-10T19:05:24+00:00
+ds000213,README,poldracklab,31,found,2026-12-10T19:05:47+00:00
+ds000213,README,slicetiming,21,not found,2026-12-10T19:05:48+00:00
+ds001357,BIDS sidecar,ascending,30,not found,2026-12-10T19:05:57+00:00
+ds002422,file names,phasediff,21,not found,2026-12-10T19:06:03+00:00
+ds002422,BIDS sidecar,siemensseq,0,not found,2026-12-10T19:06:04+00:00
+ds004744,README,orientation,85,found,2026-12-10T19:06:07+00:00
+ds004010,README,audio-visual,30,found,2026-12-10T19:06:17+00:00
+ds008081,README,exporting,6,found,2026-12-10T19:06:31+00:00
+ds008081,README,notebooks,86,found,2026-12-10T19:06:32+00:00
+ds008081,file names,specialized,18,not found,2026-12-10T19:06:38+00:00
+ds001525,README,self-produced,6,found,2026-12-10T19:06:46+00:00
+ds001525,README,individually,27,found,2026-12-10T19:06:48+00:00
+ds001525,file names,defacetemplate,0,not found,2026-12-10T19:06:49+00:00
+ds001525,file names,defacemask,2,not found,2026-12-10T19:06:52+00:00
+ds005850,README,continuously-played,87,found,2026-12-10T19:06:56+00:00
+ds005850,README,transcriptions,51,found,2026-12-10T19:06:58+00:00
+ds002726,README,barcelona,9,found,2026-12-10T19:07:05+00:00
+ds002726,README,thickness,87,found,2026-12-10T19:07:08+00:00
+ds002726,BIDS sidecar,psychobiology,0,not found,2026-12-10T19:07:11+00:00
+ds002726,BIDS sidecar,giftedness,0,not found,2026-12-10T19:07:12+00:00
+ds005230,README,reconfigurations,1,found,2026-12-10T19:07:21+00:00
+ds005230,README,areshenkoff,2,found,2026-12-10T19:07:24+00:00
+ds005230,file names,rlbaseline,2,found,2026-12-10T19:07:27+00:00
+ds005230,BIDS sidecar,reinforcement,49,found,2026-12-10T19:07:29+00:00
