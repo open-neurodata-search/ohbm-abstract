@@ -1,6 +1,6 @@
 # Growth of open neuroscience archives: method
 
-Data behind Fig. 2 of the survey abstract, made by
+Data behind Fig. 1 of the survey abstract, made by
 `scripts/growth.py`. This file says exactly what was counted, from where and
 how. If the script changes, change this file in the same commit.
 

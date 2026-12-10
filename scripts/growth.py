@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Growth of open neuroscience archives: datasets added and papers mentioning them, per year.
 
-Makes Fig. 2 of the survey abstract. The method, sources and
+Makes Fig. 1 of the survey abstract. The method, sources and
 counting rules are written out in data/growth/README.md; keep the two in step.
 
   python3 scripts/growth.py            # use cached downloads where present
@@ -12,7 +12,7 @@ Writes
   data/growth/counts.csv        per archive and year: datasets added, papers, denominators
   data/growth/queries.csv       every Europe PMC query sent, its hit count and when
   data/growth/sensitivity.csv   papers per 10,000 under each denominator, 2020 and 2025
-  figures/fig2.png              two panels, 1000 x 450 px
+  figures/fig1-growth.png       two panels, 1000 x 450 px
 """
 import argparse
 import csv
@@ -27,7 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "growth"
 RAW = OUT / "raw"
-FIG = ROOT / "figures" / "fig2.png"
+FIG = ROOT / "figures" / "fig1-growth.png"
 
 FIRST_YEAR, LAST_YEAR = 2012, 2025  # last full year; Europe PMC indexes late
 DATASETS_FIRST_YEAR = 2016          # panel a: OpenNeuro's first dataset dates
@@ -319,7 +319,7 @@ def main():
     plot(ds, counts, FIG)
     print("datasets in total (all years, including the current one):", totals)
     print("retrieved: OpenNeuro", on["retrieved"], "| DANDI", da["retrieved"])
-    print("wrote data/growth/{counts,queries,sensitivity}.csv and figures/fig2.png")
+    print("wrote data/growth/{counts,queries,sensitivity}.csv and figures/fig1-growth.png")
 
 
 if __name__ == "__main__":

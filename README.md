@@ -3,9 +3,9 @@
 Code, data and sources behind the OHBM 2027 abstract "A survey of public
 semantic search engines for open neuroscience data".
 
-## Fig. 1: the engines
+## Fig. 2: the engines
 
-`figures/table1.tex` is the table; `figures/fig1.png` is the image submitted
+`figures/table1.tex` is the table; `figures/fig2-engines.png` is the image submitted
 (1000 px wide). `figures/table1-sources.md` lists the public source of every
 entry: documentation, interfaces, code and API calls, all read on
 10 December 2026. "?" in the table means no public source settles the entry.
@@ -14,9 +14,14 @@ Engine developers are welcome to correct their row by opening an issue.
 Build the image (needs LaTeX and poppler):
 
     cd figures && latexmk -pdf table1.tex
-    pdftoppm -png -singlefile -scale-to-x 1000 -scale-to-y -1 table1.pdf fig1
+    pdftoppm -png -singlefile -scale-to-x 1000 -scale-to-y -1 table1.pdf fig2-engines
 
-## Fig. 2: growth of the archives
+### Targeted searches
+
+`scripts/probe_scigantic.py` tests which parts of a dataset Scigantic's search
+covers; method and results in `data/probes/README.md`.
+
+## Fig. 1: growth of the archives
 
 **AI-assisted estimate.** The counts, search terms and code were drafted with
 an AI assistant and checked by the authors; the checks are listed in
@@ -36,7 +41,7 @@ Needs Python 3 with `matplotlib` and `pytest`.
 | `data/growth/raw/` | what each API returned, with source and retrieval time |
 | `data/growth/*.csv` | counts per archive and year, every query sent, sensitivity check |
 | `data/growth/README.md` | the full method |
-| `figures/fig2.png` | the figure |
+| `figures/fig1-growth.png` | the figure |
 
 ## License
 

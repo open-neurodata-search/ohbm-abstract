@@ -1,4 +1,4 @@
-# Sources for Fig. 1: the engines table (figures/table1.tex)
+# Sources for Fig. 2: the engines table (figures/table1.tex)
 
 First read on 2026-12-10, then every row checked again the same day against the
 live service and the current code (commit or date given per engine). "?" in the
@@ -109,7 +109,10 @@ Code: github.com/flatironinstitute/neurosift, main (last push 2026-12-05).
 - Indexed: /developers: search covers "titles, descriptions and a sample of file
   names, by keyword and by meaning". Schema cards also hold README text and
   sample file headers (for OpenNeuro, `.datalad/config` files); their use in
-  search is not stated.
+  search is not stated. Our targeted searches (`scripts/probe_scigantic.py`,
+  `data/probes/`, 2026-12-10, 25 OpenNeuro datasets): README words returned the
+  dataset in 28 of 30 searches, file-name words in 3 of 14, BIDS-sidecar words
+  in 3 of 18. So: README searched, file names in part, sidecars not.
 - Search method: /how-it-works: "by keyword and by meaning". No public statement
   of embeddings, model, reranking or LLM in search.
 - Access: web (/explore); REST (/developers, no authentication for public data);
