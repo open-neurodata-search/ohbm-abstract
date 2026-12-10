@@ -85,9 +85,9 @@ We included public engines that take free-text requests and interpret or match t
 \end{figure}
 
 \section*{Results}
-\textit{Archives.} Two engines index OpenNeuro, and NEMAR search the third of it that NEMAR mirrors; two index DANDI (Fig.~2).
+\textit{Archives.} Two engines index OpenNeuro, and NEMAR search the third of it that NEMAR mirrors; two index DANDI (Fig.~2). Only OSA builds on another engine, and only Scigantic spans several archives.
 
-\textit{Indexed.} All four indexes hold text metadata. Beyond that, the engines differ widely in which parts of a dataset they make searchable.
+\textit{Indexed.} All four indexes hold dataset-level text: title and description and, except for DANDI semantic search, the README. At participant level, BIDS-Eye indexes participants.tsv; NEMAR search derives only subject and session counts, as filters. At file level, BIDS-Eye indexes BIDS sidecars, NEMAR search derives filters from them, and Scigantic searches a sample of file names. None is known to index the recorded data; OSA reads it on request. The three engines with public code search their own copy of the metadata, refreshed every 30 minutes (NEMAR search) to daily (BIDS-Eye); Scigantic's schedule is not public.
 
 \textit{Search method.} Three of the five engines still use keyword matching. Language models play three roles: they embed text, write database queries (BIDS-Eye) or act as an agent over another engine (OSA).
 
