@@ -1,0 +1,96 @@
+{
+  "tools": {
+    "time": "2026-12-10T22:21:57+00:00",
+    "request": "GET https://neurosift-chat-agent-tools.vercel.app/api/tools",
+    "status": 200,
+    "names": [
+      "dandi_search",
+      "dandi_semantic_search",
+      "dandiset_info",
+      "dandiset_assets",
+      "nwb_file_info",
+      "openneuro_search",
+      "dandi_list_neurodata_types",
+      "dandi_search_by_neurodata_type",
+      "pynwb_docs_semantic_search"
+    ]
+  },
+  "semantic_search": [
+    {
+      "time": "2026-12-10T22:21:58+00:00",
+      "request": "POST https://neurosift-chat-agent-tools.vercel.app/api/dandi_semantic_search",
+      "arguments": {
+        "query": "hippocampus place cells",
+        "limit": 5
+      },
+      "status": 500,
+      "request_id": "fra1::iad1::k9bg5-1796941318033-da2a68a16853",
+      "body": "{\"error\":\"Cannot read properties of undefined (reading '0')\"}"
+    },
+    {
+      "time": "2026-12-10T22:21:58+00:00",
+      "request": "POST https://neurosift-chat-agent-tools.vercel.app/api/dandi_semantic_search",
+      "arguments": {
+        "query": "calcium imaging in mouse visual cortex",
+        "limit": 5
+      },
+      "status": 500,
+      "request_id": "fra1::iad1::7stvc-1796941318397-7e665f77958e",
+      "body": "{\"error\":\"Cannot read properties of undefined (reading '0')\"}"
+    },
+    {
+      "time": "2026-12-10T22:21:58+00:00",
+      "request": "POST https://neurosift-chat-agent-tools.vercel.app/api/dandi_semantic_search",
+      "arguments": {
+        "query": "Neuropixels recordings during decision making",
+        "limit": 5
+      },
+      "status": 500,
+      "request_id": "fra1::iad1::29njz-1796941318688-50bad2630f7e",
+      "body": "{\"error\":\"Cannot read properties of undefined (reading '0')\"}"
+    },
+    {
+      "time": "2026-12-10T22:21:59+00:00",
+      "request": "POST https://neurosift-chat-agent-tools.vercel.app/api/dandi_semantic_search",
+      "arguments": {
+        "query": "human intracranial EEG",
+        "limit": 5
+      },
+      "status": 500,
+      "request_id": "fra1::iad1::jcz5g-1796941318960-68b9a6cfa846",
+      "body": "{\"error\":\"Cannot read properties of undefined (reading '0')\"}"
+    },
+    {
+      "time": "2026-12-10T22:21:59+00:00",
+      "request": "POST https://neurosift-chat-agent-tools.vercel.app/api/dandi_semantic_search",
+      "arguments": {
+        "query": "patch clamp recordings of interneurons",
+        "limit": 5
+      },
+      "status": 500,
+      "request_id": "fra1::iad1::hxbtk-1796941319372-0af1fffbd08e",
+      "body": "{\"error\":\"Cannot read properties of undefined (reading '0')\"}"
+    }
+  ],
+  "control": {
+    "time": "2026-12-10T22:22:00+00:00",
+    "request": "POST https://neurosift-chat-agent-tools.vercel.app/api/dandi_search",
+    "arguments": {
+      "query": "hippocampus place cells",
+      "limit": 5
+    },
+    "status": 200,
+    "request_id": "fra1::iad1::5mc6m-1796941319783-c9efacd73271",
+    "body": "{\"results\":[{\"id\":\"000568\",\"name\":\"Probing subthreshold dynamics of hippocampal neurons by pulsed optogenetics\",\"version\":\"draft\",\"asset_count\":94,\"size\":1121565029299},{\"id\":\"000003\",\"name\":\"Physiological Properties and Behavioral Correlates of Hippocampal Granule Cells and Mossy Cells\",\"version\":\"draft\",\"asset_count\":101,\"size\":1887654877938},{\"id\":\"000059\",\"name\":\"Cooling of Medial Septum Reveals Theta Phase Lag Coordination of Hippocampal Cell Assemblies\",\"version\":\"draft\",\"asset_count\":51,\"size\":3055926322062},{\"id\":\"002047\",\"name\":\"Hippocampal CA1 one-photon calcium imaging and pose-tracked behavior in wild-type and 5xFAD mice across four behavioral paradigms\",\"version\":\"draft\",\"asset_count\":3977,\"size\":123504187809},{\"id\":\"002030\",\"name\":\"One-photon calcium imaging of dorsal CA1 with synchronized behaviour in mice freely exploring a circular open field\",\"version\":\"draft\",\"asset_count\":39,\"size\":2256347798}]}"
+  },
+  "index": {
+    "time": "2026-12-10T22:22:01+00:00",
+    "request": "GET https://lindi.neurosift.org/tmp/ai_generated_dandiset_summaries/dandiset_embeddings.json",
+    "status": 200,
+    "last_modified": "Wed, 21 Oct 2026 16:38:23 GMT",
+    "sha256": "4b592a013c1b5d6b484b6c8f0c8af70f58c43385984499ca41e52d1b3644cffe",
+    "dandisets": 329,
+    "lowest_id": "000003",
+    "highest_id": "001290"
+  }
+}

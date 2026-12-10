@@ -94,8 +94,13 @@ Code: github.com/flatironinstitute/neurosift, main (last push 2026-12-05).
 - Access: web (Neurosift "Semantic Search" mode); open POST endpoint
   https://dandi-index.catalystneuro.com/api/dandi-semantic-search (worked on
   2026-12-10); MCP github.com/magland/neurosift-mcps (no license), which uses a
-  separate index of 329 dandisets (LLM-written summaries, last updated
-  2025-06-10) and returned HTTP 500 on two tries on 2026-12-10.
+  separate index of 329 dandisets (LLM-written summaries; their repository
+  was last pushed 2025-06-10). Its `dandi_semantic_search` tool returned
+  HTTP 500 on five of five requests on 2026-12-10, while its keyword tool
+  `dandi_search` answered. Every answer as received, and the count of the
+  index file, are in `data/probes/dandi_mcp.json`, written by
+  `scripts/probe_dandi_mcp.py`. The script sends the requests the MCP server
+  sends for a tool call, without the MCP protocol around them.
 - Updates: base data every 6 h, embeddings daily (deploy README L151).
 - Operator: code at Flatiron; endpoint on a CatalystNeuro domain. Who runs it: ?
 - License: Apache-2.0.
