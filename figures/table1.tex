@@ -1,0 +1,58 @@
+% Fig. 1 of the survey abstract: the engines, as a table.
+% Built to figures/fig1.png (1000 px wide) by `make fig1`; OHBM takes figures as images.
+% Every cell comes from a public source listed in figures/table1-sources.md (read 2026-12-10).
+% "?" = no public source; to be filled in by the engine's developers.
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{array,booktabs,makecell}
+\usepackage[table]{xcolor}
+\renewcommand{\familydefault}{\sfdefault}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\definecolor{group}{HTML}{F2F2F2}
+\definecolor{sub}{HTML}{666666}
+\newcommand{\url}[1]{{\color{sub}\scriptsize #1}}
+\renewcommand{\arraystretch}{1.25}
+
+\begin{document}
+\small
+\begin{tabular}{@{}P{2.5cm}P{2.4cm}P{1.9cm}P{3.4cm}P{2.0cm}P{1.9cm}@{}}
+\toprule
+\textbf{Engine} & \textbf{Datasets} & \textbf{Searched} & \textbf{Request handling} & \textbf{Access} & \textbf{Code} \\
+\midrule
+\textbf{BIDS-Eye}\newline\url{bidseye.xyz}
+ & OpenNeuro (1,916)
+ & M, R, S, P
+ & LLM writes SQL filters; LLM reranking
+ & Web, HTTP
+ & Apache-2.0 \\
+\textbf{NEMAR search}\newline\url{nemar.org}
+ & NEMAR (1,072)
+ & M, R
+ & BM25 + embeddings, fused and reranked; facets
+ & Web, REST, CLI, MCP
+ & Source-available \\
+\textbf{OSA assistant}\newline\url{OpenScience Collective}
+ & NEMAR, live
+ & NEMAR results; D
+ & LLM agent calls NEMAR search
+ & Web, REST, CLI
+ & MIT \\
+\textbf{DANDI semantic}\newline\url{neurosift.app}
+ & DANDI ($\approx$690)
+ & M
+ & Embeddings, similarity ranking
+ & Web, HTTP, MCP$^{a}$
+ & Apache-2.0 \\
+\textbf{Scigantic}\newline\url{scigantic.com}
+ & Multi-archive; 3,351 neuro\-science
+ & M, R, S, H, D$^{b}$
+ & Keyword + semantic; details ?
+ & Web, REST, MCP
+ & Closed; MCP client MIT-0 \\
+\bottomrule
+\multicolumn{6}{@{}l}{\scriptsize As of 10 Dec 2026. LLM: large language model. $^{a}$MCP uses an older index. $^{b}$Indexed; use in ranking not public. ?: not public.}\\
+\multicolumn{6}{@{}l}{\scriptsize Searched: M metadata (title, description, keywords), R README, S BIDS sidecars, P participant tables, H file headers, D data files.}
+\end{tabular}
+\end{document}

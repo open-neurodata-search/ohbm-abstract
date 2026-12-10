@@ -1,0 +1,373 @@
+{
+ "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+ "counts": {
+  "\"brain\" AND OPEN_ACCESS:y AND PUB_YEAR:2010": {
+   "hitCount": 14345,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"OpenNeuro\" OR \"OpenfMRI\") AND OPEN_ACCESS:y AND PUB_YEAR:2010": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"DANDI Archive\" OR \"dandiarchive\" OR \"10.48324\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2010": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2010": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "\"brain\" AND OPEN_ACCESS:y AND PUB_YEAR:2011": {
+   "hitCount": 20130,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"OpenNeuro\" OR \"OpenfMRI\") AND OPEN_ACCESS:y AND PUB_YEAR:2011": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"DANDI Archive\" OR \"dandiarchive\" OR \"10.48324\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2011": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2011": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "\"brain\" AND OPEN_ACCESS:y AND PUB_YEAR:2012": {
+   "hitCount": 28119,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"OpenNeuro\" OR \"OpenfMRI\") AND OPEN_ACCESS:y AND PUB_YEAR:2012": {
+   "hitCount": 3,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"DANDI Archive\" OR \"dandiarchive\" OR \"10.48324\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2012": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2012": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "\"brain\" AND OPEN_ACCESS:y AND PUB_YEAR:2013": {
+   "hitCount": 35488,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"OpenNeuro\" OR \"OpenfMRI\") AND OPEN_ACCESS:y AND PUB_YEAR:2013": {
+   "hitCount": 4,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"DANDI Archive\" OR \"dandiarchive\" OR \"10.48324\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2013": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2013": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "\"brain\" AND OPEN_ACCESS:y AND PUB_YEAR:2014": {
+   "hitCount": 41638,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"OpenNeuro\" OR \"OpenfMRI\") AND OPEN_ACCESS:y AND PUB_YEAR:2014": {
+   "hitCount": 8,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"DANDI Archive\" OR \"dandiarchive\" OR \"10.48324\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2014": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2014": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "\"brain\" AND OPEN_ACCESS:y AND PUB_YEAR:2015": {
+   "hitCount": 46666,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"OpenNeuro\" OR \"OpenfMRI\") AND OPEN_ACCESS:y AND PUB_YEAR:2015": {
+   "hitCount": 11,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"DANDI Archive\" OR \"dandiarchive\" OR \"10.48324\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2015": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2015": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "\"brain\" AND OPEN_ACCESS:y AND PUB_YEAR:2016": {
+   "hitCount": 51840,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"OpenNeuro\" OR \"OpenfMRI\") AND OPEN_ACCESS:y AND PUB_YEAR:2016": {
+   "hitCount": 20,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"DANDI Archive\" OR \"dandiarchive\" OR \"10.48324\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2016": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2016": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "\"brain\" AND OPEN_ACCESS:y AND PUB_YEAR:2017": {
+   "hitCount": 59765,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"OpenNeuro\" OR \"OpenfMRI\") AND OPEN_ACCESS:y AND PUB_YEAR:2017": {
+   "hitCount": 25,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"DANDI Archive\" OR \"dandiarchive\" OR \"10.48324\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2017": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2017": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "\"brain\" AND OPEN_ACCESS:y AND PUB_YEAR:2018": {
+   "hitCount": 67928,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"OpenNeuro\" OR \"OpenfMRI\") AND OPEN_ACCESS:y AND PUB_YEAR:2018": {
+   "hitCount": 40,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"DANDI Archive\" OR \"dandiarchive\" OR \"10.48324\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2018": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2018": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "\"brain\" AND OPEN_ACCESS:y AND PUB_YEAR:2019": {
+   "hitCount": 77818,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"OpenNeuro\" OR \"OpenfMRI\") AND OPEN_ACCESS:y AND PUB_YEAR:2019": {
+   "hitCount": 70,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"DANDI Archive\" OR \"dandiarchive\" OR \"10.48324\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2019": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2019": {
+   "hitCount": 0,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "\"brain\" AND OPEN_ACCESS:y AND PUB_YEAR:2020": {
+   "hitCount": 108727,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"OpenNeuro\" OR \"OpenfMRI\") AND OPEN_ACCESS:y AND PUB_YEAR:2020": {
+   "hitCount": 72,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"DANDI Archive\" OR \"dandiarchive\" OR \"10.48324\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2020": {
+   "hitCount": 2,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2020": {
+   "hitCount": 1,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "\"brain\" AND OPEN_ACCESS:y AND PUB_YEAR:2021": {
+   "hitCount": 141659,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"OpenNeuro\" OR \"OpenfMRI\") AND OPEN_ACCESS:y AND PUB_YEAR:2021": {
+   "hitCount": 116,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"DANDI Archive\" OR \"dandiarchive\" OR \"10.48324\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2021": {
+   "hitCount": 7,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2021": {
+   "hitCount": 1,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "\"brain\" AND OPEN_ACCESS:y AND PUB_YEAR:2022": {
+   "hitCount": 159977,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"OpenNeuro\" OR \"OpenfMRI\") AND OPEN_ACCESS:y AND PUB_YEAR:2022": {
+   "hitCount": 201,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"DANDI Archive\" OR \"dandiarchive\" OR \"10.48324\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2022": {
+   "hitCount": 16,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2022": {
+   "hitCount": 3,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "\"brain\" AND OPEN_ACCESS:y AND PUB_YEAR:2023": {
+   "hitCount": 147888,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"OpenNeuro\" OR \"OpenfMRI\") AND OPEN_ACCESS:y AND PUB_YEAR:2023": {
+   "hitCount": 195,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"DANDI Archive\" OR \"dandiarchive\" OR \"10.48324\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2023": {
+   "hitCount": 35,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2023": {
+   "hitCount": 4,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "\"brain\" AND OPEN_ACCESS:y AND PUB_YEAR:2024": {
+   "hitCount": 155134,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"OpenNeuro\" OR \"OpenfMRI\") AND OPEN_ACCESS:y AND PUB_YEAR:2024": {
+   "hitCount": 285,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"DANDI Archive\" OR \"dandiarchive\" OR \"10.48324\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2024": {
+   "hitCount": 51,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2024": {
+   "hitCount": 4,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "\"brain\" AND OPEN_ACCESS:y AND PUB_YEAR:2025": {
+   "hitCount": 183759,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"OpenNeuro\" OR \"OpenfMRI\") AND OPEN_ACCESS:y AND PUB_YEAR:2025": {
+   "hitCount": 390,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"DANDI Archive\" OR \"dandiarchive\" OR \"10.48324\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2025": {
+   "hitCount": 58,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\"))) AND OPEN_ACCESS:y AND PUB_YEAR:2025": {
+   "hitCount": 5,
+   "retrieved": "2026-12-10 (time not recorded)"
+  },
+  "(\"brain\" OR \"neuron\" OR \"neurons\" OR \"neural\" OR \"cortex\" OR \"cortical\") AND OPEN_ACCESS:y AND PUB_YEAR:2012": {
+   "hitCount": 38693,
+   "retrieved": "2026-12-10T17:31:53+00:00"
+  },
+  "OPEN_ACCESS:y AND PUB_YEAR:2012": {
+   "hitCount": 150484,
+   "retrieved": "2026-12-10T17:33:10+00:00"
+  },
+  "(\"brain\" OR \"neuron\" OR \"neurons\" OR \"neural\" OR \"cortex\" OR \"cortical\") AND OPEN_ACCESS:y AND PUB_YEAR:2013": {
+   "hitCount": 48420,
+   "retrieved": "2026-12-10T17:33:10+00:00"
+  },
+  "OPEN_ACCESS:y AND PUB_YEAR:2013": {
+   "hitCount": 186478,
+   "retrieved": "2026-12-10T17:33:47+00:00"
+  },
+  "(\"brain\" OR \"neuron\" OR \"neurons\" OR \"neural\" OR \"cortex\" OR \"cortical\") AND OPEN_ACCESS:y AND PUB_YEAR:2014": {
+   "hitCount": 56721,
+   "retrieved": "2026-12-10T17:34:42+00:00"
+  },
+  "OPEN_ACCESS:y AND PUB_YEAR:2014": {
+   "hitCount": 223834,
+   "retrieved": "2026-12-10T17:35:14+00:00"
+  },
+  "(\"brain\" OR \"neuron\" OR \"neurons\" OR \"neural\" OR \"cortex\" OR \"cortical\") AND OPEN_ACCESS:y AND PUB_YEAR:2015": {
+   "hitCount": 63490,
+   "retrieved": "2026-12-10T17:36:23+00:00"
+  },
+  "OPEN_ACCESS:y AND PUB_YEAR:2015": {
+   "hitCount": 252202,
+   "retrieved": "2026-12-10T17:36:27+00:00"
+  },
+  "(\"brain\" OR \"neuron\" OR \"neurons\" OR \"neural\" OR \"cortex\" OR \"cortical\") AND OPEN_ACCESS:y AND PUB_YEAR:2016": {
+   "hitCount": 70302,
+   "retrieved": "2026-12-10T17:36:29+00:00"
+  },
+  "OPEN_ACCESS:y AND PUB_YEAR:2016": {
+   "hitCount": 276049,
+   "retrieved": "2026-12-10T17:36:32+00:00"
+  },
+  "(\"brain\" OR \"neuron\" OR \"neurons\" OR \"neural\" OR \"cortex\" OR \"cortical\") AND OPEN_ACCESS:y AND PUB_YEAR:2017": {
+   "hitCount": 80610,
+   "retrieved": "2026-12-10T17:36:45+00:00"
+  },
+  "OPEN_ACCESS:y AND PUB_YEAR:2017": {
+   "hitCount": 315100,
+   "retrieved": "2026-12-10T17:37:09+00:00"
+  },
+  "(\"brain\" OR \"neuron\" OR \"neurons\" OR \"neural\" OR \"cortex\" OR \"cortical\") AND OPEN_ACCESS:y AND PUB_YEAR:2018": {
+   "hitCount": 91461,
+   "retrieved": "2026-12-10T17:37:10+00:00"
+  },
+  "OPEN_ACCESS:y AND PUB_YEAR:2018": {
+   "hitCount": 355934,
+   "retrieved": "2026-12-10T17:37:10+00:00"
+  },
+  "(\"brain\" OR \"neuron\" OR \"neurons\" OR \"neural\" OR \"cortex\" OR \"cortical\") AND OPEN_ACCESS:y AND PUB_YEAR:2019": {
+   "hitCount": 106110,
+   "retrieved": "2026-12-10T17:37:22+00:00"
+  },
+  "OPEN_ACCESS:y AND PUB_YEAR:2019": {
+   "hitCount": 415095,
+   "retrieved": "2026-12-10T17:37:32+00:00"
+  },
+  "(\"brain\" OR \"neuron\" OR \"neurons\" OR \"neural\" OR \"cortex\" OR \"cortical\") AND OPEN_ACCESS:y AND PUB_YEAR:2020": {
+   "hitCount": 149360,
+   "retrieved": "2026-12-10T17:37:55+00:00"
+  },
+  "OPEN_ACCESS:y AND PUB_YEAR:2020": {
+   "hitCount": 598175,
+   "retrieved": "2026-12-10T17:38:17+00:00"
+  },
+  "(\"brain\" OR \"neuron\" OR \"neurons\" OR \"neural\" OR \"cortex\" OR \"cortical\") AND OPEN_ACCESS:y AND PUB_YEAR:2021": {
+   "hitCount": 195572,
+   "retrieved": "2026-12-10T17:38:43+00:00"
+  },
+  "OPEN_ACCESS:y AND PUB_YEAR:2021": {
+   "hitCount": 751384,
+   "retrieved": "2026-12-10T17:38:44+00:00"
+  },
+  "(\"brain\" OR \"neuron\" OR \"neurons\" OR \"neural\" OR \"cortex\" OR \"cortical\") AND OPEN_ACCESS:y AND PUB_YEAR:2022": {
+   "hitCount": 225673,
+   "retrieved": "2026-12-10T17:39:14+00:00"
+  },
+  "OPEN_ACCESS:y AND PUB_YEAR:2022": {
+   "hitCount": 850621,
+   "retrieved": "2026-12-10T17:39:16+00:00"
+  },
+  "(\"brain\" OR \"neuron\" OR \"neurons\" OR \"neural\" OR \"cortex\" OR \"cortical\") AND OPEN_ACCESS:y AND PUB_YEAR:2023": {
+   "hitCount": 210025,
+   "retrieved": "2026-12-10T17:39:16+00:00"
+  },
+  "OPEN_ACCESS:y AND PUB_YEAR:2023": {
+   "hitCount": 774837,
+   "retrieved": "2026-12-10T17:39:19+00:00"
+  },
+  "(\"brain\" OR \"neuron\" OR \"neurons\" OR \"neural\" OR \"cortex\" OR \"cortical\") AND OPEN_ACCESS:y AND PUB_YEAR:2024": {
+   "hitCount": 221932,
+   "retrieved": "2026-12-10T17:39:22+00:00"
+  },
+  "OPEN_ACCESS:y AND PUB_YEAR:2024": {
+   "hitCount": 774524,
+   "retrieved": "2026-12-10T17:39:55+00:00"
+  },
+  "(\"brain\" OR \"neuron\" OR \"neurons\" OR \"neural\" OR \"cortex\" OR \"cortical\") AND OPEN_ACCESS:y AND PUB_YEAR:2025": {
+   "hitCount": 270224,
+   "retrieved": "2026-12-10T17:40:11+00:00"
+  },
+  "OPEN_ACCESS:y AND PUB_YEAR:2025": {
+   "hitCount": 922265,
+   "retrieved": "2026-12-10T17:40:26+00:00"
+  }
+ }
+}
