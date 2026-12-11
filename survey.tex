@@ -64,7 +64,7 @@ $^{3}$Center for Medical Data Usability and Translation (ZMDT), University of Bo
 
 % ---------------------------------------------------------------- counted ---
 \section*{Introduction}
-Open neuroscience archives such as OpenNeuro\cite{markiewicz2021} and DANDI\cite{magland2024} have grown rapidly, and so has the number of papers that mention them, even relative to the growing number of publications per year (Fig.~1).
+Open neuroscience archives such as OpenNeuro\cite{markiewicz2021}, DANDI\cite{magland2024} and NEMAR\cite{delorme2022} have grown rapidly, and so has the number of papers that mention them, even relative to the growing number of publications per year (Fig.~1).
 As archives grow, finding suitable datasets increasingly depends on indexing and search methods.
 Large language models (LLMs) enable semantic search, which matches queries to datasets by meaning, not only by lexical overlap\cite{bast2016}.
 Several semantic search engines now exist for open neuroscience data, covering different archives with different capabilities.
@@ -90,7 +90,7 @@ Method, code and data at \url{github.com/open-neurodata-search/ohbm-abstract}.}
 \section*{Methods}
 We identified five public engines that accept free-text queries as input and process them with an LLM.
 Keyword-only or filter-only search (e.g.\ EEGDash, Neurobagel) was excluded.
-Four keep an index of their own: BIDS-Eye, DANDI semantic search\cite{magland2024}, NEMAR search\cite{delorme2022} and Scigantic.
+Four keep an index of their own: BIDS-Eye, DANDI semantic search\cite{magland2024}, NEMAR search and Scigantic.
 The fifth, the OSA NEMAR assistant, has none and searches through NEMAR search.
 For each we recorded the properties in Fig.~2 from its documentation, public interface and code, read with an LLM and checked independently by an author.
 What Scigantic searches is not public, so we tested it with words found in only one part of a dataset, such as its README or a BIDS sidecar, and checked whether the dataset was returned.
@@ -107,24 +107,24 @@ What Scigantic searches is not public, so we tested it with words found in only 
 
 \section*{Results}
 \textit{Archives.} Two engines index OpenNeuro and two index DANDI (Fig.~2).
-NEMAR search indexes NEMAR, which mirrors about a third of OpenNeuro's datasets.
+NEMAR search indexes NEMAR, which mirrors about a third of OpenNeuro's datasets and holds 463 of its own.
 Only OSA builds on another engine, and only Scigantic indexes several archives directly.
 
 \textit{Indexed.} All four indexes hold dataset-level text: title and description and, except for DANDI semantic search, the README.
 At participant level, BIDS-Eye indexes participants.tsv as structured fields, whereas NEMAR search derives only subject and session counts.
 At file level, BIDS-Eye indexes BIDS sidecars likewise, NEMAR search derives filters from them, and Scigantic searches a sample of file names.
 No engine is known to index the recorded data, though OSA reads it on request.
-The three engines with public code search their own copy of the metadata, refreshed every 30 minutes (NEMAR search) to daily (BIDS-Eye).
+The three indexes with public code refresh their copy of the metadata every 30 minutes (NEMAR search) to daily (BIDS-Eye).
 Scigantic's schedule is not public.
 
 \textit{Search method.} Three of the five engines still use keyword matching.
-LLMs play three roles: they embed text, write database queries (BIDS-Eye) or act as an agent over another engine (OSA).
+LLMs play four roles: they embed text, write database queries or rerank results (BIDS-Eye), or act as an agent over another engine (OSA).
 
 \textit{Access and license.} All five offer an API and three an MCP server, so most can be used by AI assistants as well as by people.
 Three are open source, NEMAR search is source-available under a non-commercial license, and Scigantic's backend is closed.
 
 \section*{Conclusion}
-There is considerable overlap in the archives covered, as well as in indexing, search and access methods.
+There is considerable overlap in the archives covered and in access methods.
 The development and operation of semantic search engines could therefore benefit from open source code and collaborations that unify these efforts.
 At the same time, there is large variation in which parts of a dataset are indexed and which search methods are used.
 This could be better resolved by establishing public, architecture-agnostic benchmarks and training datasets that make architecture choices comparable\cite{thakur2021}.
@@ -142,10 +142,10 @@ Competing interests: P.J. develops BIDS-Eye and Y.O.H. co-leads DANDI.
 Markiewicz CJ, Gorgolewski KJ, Feingold F, et al. The OpenNeuro resource for sharing of neuroscience data. \textit{eLife}. 2021;10:e71774. doi:10.7554/eLife.71774
 \bibitem{magland2024}
 Magland J, Soules J, Baker C, Dichter B. Neurosift: DANDI exploration and NWB visualization in the browser. \textit{J Open Source Softw}. 2024;9(97):6590. doi:10.21105/joss.06590
-\bibitem{bast2016}
-Bast H, Buchhold B, Haussmann E. Semantic search on text and knowledge bases. \textit{Found Trends Inf Retr}. 2016;10(2-3):119-271. doi:10.1561/1500000032
 \bibitem{delorme2022}
 Delorme A, Truong D, Youn C, et al. NEMAR: an open access data, tools and compute resource operating on neuroelectromagnetic data. \textit{Database (Oxford)}. 2022;2022:baac096. doi:10.1093/database/baac096
+\bibitem{bast2016}
+Bast H, Buchhold B, Haussmann E. Semantic search on text and knowledge bases. \textit{Found Trends Inf Retr}. 2016;10(2-3):119-271. doi:10.1561/1500000032
 \bibitem{thakur2021}
 Thakur N, Reimers N, R\"uckl\'e A, Srivastava A, Gurevych I. BEIR: a heterogenous benchmark for zero-shot evaluation of information retrieval models. In: \textit{NeurIPS 2021 Datasets and Benchmarks Track}; 2021. arXiv:2104.08663
 \end{thebibliography}
