@@ -71,7 +71,10 @@ We built a benchmark whose requests come from papers that reused open data, with
 \textit{Benchmark.} We searched Europe PMC for open-access papers that mention OpenNeuro or OpenfMRI, an OpenNeuro DOI or a dataset accession number, and took every hit.
 Code removes everything in a paper that names its dataset, such as accession numbers, links and authors.
 Two language models from different vendors then try to identify the dataset from what is left, and every passage they use is removed too, so the question writer cannot tell which dataset was used.
-A third model reads the blanked paper and writes, for each data need, a short request as a searcher would type it.
+A third model reads the blanked paper and writes, for each data need, a short request as a searcher would type it, with the conditions a dataset must meet.
+Each condition must be given in the paper as a reason for choosing the data, or be needed by an analysis step the paper reports; a number counts only if the data was chosen to meet it.
+A fourth model checks every condition against the paper and keeps it, replaces a named instance (a stimulus set, a questionnaire) with its kind, or deletes it.
+Papers whose only dataset is the authors' own, or whose need nearly any dataset of the kind would meet, give no request.
 
 \textit{Labels and scoring.} For a random sample of requests, models compare each request against every dataset's metadata and files, with no search engine picking the candidates; datasets the authors analysed must come out relevant, and the first author checks a sample by hand.
 BIDS-Eye, the engine maintained by the first author, was frozen before any request was written, and requests and labels are committed by digest before any engine is scored.
@@ -82,18 +85,20 @@ Engines are scored on the archives they cover, with recall@100 and nDCG@10, agai
 
 \section*{Results}
 \textit{Pool.} The search returned 4,241 papers, 4,115 with full text.
-Code found an OpenNeuro dataset in 1,836 of them; the others stop after blanking.
-Nearly a third of these (542) named its data only by link or accession number.
+Code found an OpenNeuro dataset in 1,830 of them; the others stop after blanking.
+Nearly a third of these (538) named its data only by link or accession number.
 
-\textit{Blanking.} On 1,773 papers, code made 15,912 replacements (TODO: recompute for all 4,115).
-In a check on 10 papers with every identifying passage marked by hand, code alone blanked TODO\% and code with the attacking models TODO\%.
+\textit{Blanking.} On the 4,115 papers, code made 20,962 replacements.
+On 45 papers, the two models found 236 further passages that gave the dataset away; 91\% of the 419 replacements they caused were names and identifiers.
 
-% Engines: pilot scores (option a) or drop this paragraph (option b)
-\textit{Engines.} TODO.
+\textit{Requests.} Without the condition rules, a reviewing model found in 22\% of 94 requests from 45 papers a detail that narrows which datasets count as relevant (95\% CI 12--34\%, papers resampled).
+With the rules and the checker, 14 of the 16 such details in papers that still gave a request were gone; 8 of 29 papers gave no request, 3 of them because the authors used only their own data.
+Two checker runs on the same input agreed on 95\% of 154 verdicts ($\kappa = 0.83$).
 
 \section*{Conclusion}
-% What the benchmark gives that the existing sets do not.
-TODO.
+Papers that reused open data give dataset requests that come from real needs, with the dataset the authors used as a known relevant answer that the request writer cannot see.
+Stating each condition with the passage that justifies it makes the requests checkable, and a model checker removes most detail the paper does not support.
+All judgements so far are by language models; domain experts will check a sample of conditions before engines are scored.
 % ------------------------------------------------------------ not counted ---
 
 %TC:ignore
