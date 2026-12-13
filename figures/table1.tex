@@ -1,6 +1,6 @@
 % Fig. 1 of the survey abstract: the engines, as a table.
 % Built to figures/fig2-engines.png (1000 px wide) by `make engines`; OHBM takes figures as images.
-% Every cell comes from a public source listed in figures/table1-sources.md (read 2026-12-10).
+% Every cell comes from a public source listed in figures/table1-sources.md (read 2026-12-10; Models column 2026-12-13).
 % "?" = no public source; to be filled in by the engine's developers.
 %
 % Layout as in journal tables (booktabs manual; AMA Manual of Style, which OHBM
@@ -20,53 +20,58 @@
 \newcommand{\key}[1]{\textbf{#1}}   % legend keys
 \newcommand{\rowgap}{\addlinespace[5pt]}
 \newlength{\tablewidth}
-\setlength{\tablewidth}{\dimexpr 15.0cm+10\tabcolsep\relax}   % the six columns and the gaps between them
-\newcommand{\note}[1]{\multicolumn{6}{@{}p{\tablewidth}@{}}{\footnotesize\raggedright #1} \\}
+\setlength{\tablewidth}{\dimexpr 17.0cm+12\tabcolsep\relax}   % the seven columns and the gaps between them
+\newcommand{\note}[1]{\multicolumn{7}{@{}p{\tablewidth}@{}}{\footnotesize\raggedright #1} \\}
 \renewcommand{\arraystretch}{1.15}
 \setlength{\heavyrulewidth}{0.9pt}
 \setlength{\lightrulewidth}{0.5pt}
 
 \begin{document}
 \small
-\begin{tabular}{@{}P{2.9cm}P{3.0cm}P{1.9cm}P{3.1cm}P{2.0cm}P{2.1cm}@{}}
+\begin{tabular}{@{}P{2.9cm}P{2.2cm}P{1.9cm}P{3.0cm}P{3.0cm}P{2.0cm}P{2.0cm}@{}}
 \toprule
-\textbf{Engine} & \textbf{Archives} & \textbf{Indexed} & \textbf{Search method} & \textbf{Access} & \textbf{License} \\
+\textbf{Engine} & \textbf{Archives} & \textbf{Indexed} & \textbf{Search method} & \textbf{Models} & \textbf{Access} & \textbf{License} \\
 \midrule
 \textbf{BIDS-Eye}\newline\url{bidseye.xyz}
  & OpenNeuro
  & M, R, S, P, L
  & keyword, LLM filters, rerank
+ & Gemini 2.5 Flash (filters), Gemini 3.5 Flash-Lite (rerank)
  & Web, API
  & Apache-2.0 \\ \rowgap
 \textbf{DANDI semantic}\newline\url{neurosift.app}
  & DANDI
  & M
  & embedding
+ & OpenAI text-embedding-3-large
  & Web, API, MCP\fn{a}
  & Apache-2.0 \\ \rowgap
 \textbf{NEMAR search}\newline\url{nemar.org}
  & NEMAR
  & M, R; S, P as facets
  & keyword, embedding, rerank; facets
+ & bge-small-en-v1.5 (embedding), bge-reranker-base (rerank)
  & Web, API, CLI, MCP
  & \mbox{CC BY-NC-ND} \\ \rowgap
 \textbf{OSA (NEMAR)}\newline\url{demo.osc.earth/nemar}
  & NEMAR
  & see NEMAR search
  & agent over NEMAR search; reads D
+ & Claude Haiku (search), Claude Sonnet (analysis)
  & Web, API, CLI
  & MIT \\ \rowgap
 \textbf{Scigantic}\newline\url{scigantic.com}
  & OpenNeuro, DANDI, SPARC, others
  & M, R, N\fn{b}
  & keyword, embedding?
+ & ?
  & Web, API, MCP
  & Closed; MCP client MIT-0 \\
 \bottomrule
 \addlinespace[4pt]
 % Legend as an aligned list: key, then meaning. The Search method terms are in the
 % order used in that column: keyword, embedding, LLM filters, rerank, facets, agent.
-\multicolumn{6}{@{}l@{}}{\footnotesize\renewcommand{\arraystretch}{1.2}%
+\multicolumn{7}{@{}l@{}}{\footnotesize\renewcommand{\arraystretch}{1.2}%
 \begin{tabular}[t]{@{}l@{\hspace{5pt}}l@{\hspace{14pt}}l@{\hspace{5pt}}l@{}}
 \multicolumn{4}{@{}l}{\textbf{Indexed}} \\
 \key{M} & dataset metadata (e.g. & \key{P} & participant tables \\

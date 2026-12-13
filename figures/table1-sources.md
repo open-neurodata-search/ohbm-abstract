@@ -12,6 +12,11 @@ Code: github.com/paul188/BIDS-Eye, origin/main 4372468 (2026-12-10); BIDS-SQL.
   Imaging files are empty stubs: no file headers or data.
 - Search method: an LLM writes SQL (`search_pipeline/compile/text_to_sql.py`); the SQL also uses Postgres full-text search (`search_tsv`); an LLM reranks the top candidates (`rerank/rerank.py`; on in production, live query returned `"reranked": 4`).
   Embeddings (BioLORD-2023-C, SapBERT) only map query terms to vocabularies (`vocabulary/lookup/retriever.py`); they do not rank datasets.
+- Models (read 2026-12-13, same commit): `backend/llm/llm_config.yaml`.
+  Query plan and SQL (profiles `initial_plan`, `sql`): gemini-2.5-flash, then gemini-2.5-pro, gemini-2.5-flash-lite and claude-haiku-4-5 as fallbacks.
+  Rerank (profile `rerank`): gemini-3.5-flash-lite, then gemini-2.5-flash-lite as fallback.
+  The table names the first model of each profile.
+  The environment variables `LLM_CONFIG_PATH` and `RERANK_MODEL` can replace them on the server; P.J. (developer) should confirm production uses the file's values.
 - Access: web app; its JSON API (`POST /api/query`, `GET /api/query/{id}`, `backend/main.py` L23-24) is undocumented and open to signed-out users only while `GUEST_SEARCH` is on (on in production, rate-limited).
   No MCP, no CLI.
 - Updates: crawler every 24 h in production (`docker-compose-prod.yml` L110; code default 1 h), started by hand (`crawl` profile).
@@ -30,6 +35,7 @@ Code: github.com/nemarOrg/nemar-cli, main (last push 2026-12-10).
 - Search method: FTS5 match (`search-query.ts` L97); embeddings @cf/baai/bge-small-en-v1.5 (`dataset-search.ts` L34); reciprocal rank fusion, k = 60 (L885); rerank with @cf/baai/bge-reranker-base (`search-rerank.ts` L61), falls back to the fused list if slow; facet filters on /discover.
 - Access: web (/discover); REST `GET /datasets/search` (`backend/src/routes/datasets/catalog.ts`); CLI `nemar dataset search` (`src/commands/dataset.ts`); MCP at mcp.nemar.org (`backend/src/mcp/tools/search-datasets.ts`).
   The Python package nemar-py downloads data but cannot search.
+- Models (checked again 2026-12-13, main 1f82eaa): embedding `@cf/baai/bge-small-en-v1.5` (`backend/src/services/dataset-search.ts` L34), reranker `@cf/baai/bge-reranker-base` (`backend/src/services/search-rerank.ts` L61), both on Cloudflare Workers AI.
 - Updates: OpenNeuro auto-import every 30 min (`backend/wrangler-sccn.toml` L131, L143; `auto-import.ts` L36), discovered through the OpenNeuro GraphQL API.
 - License: CC BY-NC-ND 4.0 (LICENSE, "Copyright (c) 2026 NEMAR Team"); the search backend is in this repository (`backend/`, Cloudflare Worker).
 
@@ -41,6 +47,9 @@ Code: github.com/OpenScience-Collective/osa (last push 2026-12-07).
 - Search method: Claude agent (Haiku for search, Sonnet for analysis; on Amazon Bedrock, `docs/adr/0018-claude-on-amazon-bedrock.md`) calls NEMAR search, then describe_dataset, list_recordings, get_events, render_overview, read_window (config L290-321); `execute_code` runs Python in the user's browser and reads signals from NEMAR's Zarr copies (L513-548).
 - Access: web; REST `POST /{community}/ask`, `/chat` (`src/api/routers/community.py`); CLI `osa ask -a nemar`.
   No MCP server of its own (MCP client only).
+- Models (read 2026-12-13, main 9e389fe): `src/assistants/nemar/config.yaml` L14-22 sets `default_model: haiku`, `quick_model: haiku` (questions and search) and `analysis_model: sonnet` (turns that run code, plot or analyze).
+  These are model classes, not versions: OSA moves each class to the newest Claude model of its kind (comment L11-13; "Claude Haiku 5.5 today", L3).
+  The table therefore gives no version number.
 - License: MIT.
 
 ## DANDI semantic search (Neurosift)
@@ -54,6 +63,7 @@ Code: github.com/flatironinstitute/neurosift, main (last push 2026-12-05).
   Its `dandi_semantic_search` tool returned HTTP 500 on five of five requests on 2026-12-10, while its keyword tool `dandi_search` answered.
   Every answer as received, and the count of the index file, are in `data/probes/dandi_mcp.json`, written by `scripts/probe_dandi_mcp.py`.
   The script sends the requests the MCP server sends for a tool call, without the MCP protocol around them.
+- Models: OpenAI text-embedding-3-large, as in the code above; confirmed by Ben Dichter (co-developer) by email, 2026-12-13, who also confirmed the row as correct.
 - Updates: base data every 6 h, embeddings daily (deploy README L151).
 - Operator: code at Flatiron; endpoint on a CatalystNeuro domain.
   Who runs it: ?
@@ -69,5 +79,6 @@ Code: github.com/flatironinstitute/neurosift, main (last push 2026-12-05).
   So: README searched, file names in part, sidecars not.
 - Search method: /how-it-works: "by keyword and by meaning".
   No public statement of embeddings, model, reranking or LLM in search.
+  Models: "?" in the table.
 - Access: web (/explore); REST (/developers, no authentication for public data); MCP `https://api.scigantic.com/mcp` (/llms.txt), also `pip install scigantic-mcp`.
 - License: search backend not public; github.com/Scigantic/scigantic-mcp MIT-0 (thin HTTP client); scigantic-cards MIT-0, scigantic-headers MIT.
