@@ -83,7 +83,6 @@ To our knowledge, this has not been done before in neuroscience.
 (a) Datasets added per year, from the OpenNeuro and DANDI APIs.
 NEMAR is left out because its API dates every dataset to its 2026 import.
 (b) Papers in Europe PMC mentioning the archive, per 10,000 open-access papers containing ``brain'' (log scale).
-The trend is similar relative to all open-access papers.
 A mention can be a deposit, a reuse or an acknowledgement.
 LLM-assisted estimate.
 Method, code and data at \url{github.com/open-neurodata-search/ohbm-abstract}.}
@@ -118,10 +117,10 @@ At participant level, BIDS-Eye indexes participants.tsv as structured fields, wh
 At file level, BIDS-Eye indexes BIDS sidecars likewise, NEMAR search derives filters from them, and Scigantic searches a sample of file names.
 No engine is known to index the recorded data, though OSA reads it on request.
 The three indexes with public code refresh their copy of the metadata every 30 minutes (NEMAR search) to daily (BIDS-Eye).
-Scigantic's schedule is not public.
 
 \textit{Search method.} Three engines still use keyword matching.
 Language models play four roles: they embed text, rerank results, write database queries (BIDS-Eye) or act as an agent over another engine (OSA).
+No two engines share a known model, and only NEMAR search uses open-weight models.
 
 \textit{Access and license.} All five offer an API and three an MCP server, so most can be used by AI assistants as well as people.
 Three are open source, NEMAR search is source-available under a non-commercial license, and Scigantic's backend is closed.

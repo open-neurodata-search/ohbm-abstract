@@ -36,6 +36,8 @@ Code: github.com/nemarOrg/nemar-cli, main (last push 2026-12-10).
 - Access: web (/discover); REST `GET /datasets/search` (`backend/src/routes/datasets/catalog.ts`); CLI `nemar dataset search` (`src/commands/dataset.ts`); MCP at mcp.nemar.org (`backend/src/mcp/tools/search-datasets.ts`).
   The Python package nemar-py downloads data but cannot search.
 - Models (checked again 2026-12-13, main 1f82eaa): embedding `@cf/baai/bge-small-en-v1.5` (`backend/src/services/dataset-search.ts` L34), reranker `@cf/baai/bge-reranker-base` (`backend/src/services/search-rerank.ts` L61), both on Cloudflare Workers AI.
+  Both are open-weight: weights and MIT license at huggingface.co/BAAI/bge-small-en-v1.5 and huggingface.co/BAAI/bge-reranker-base (read 2026-12-13).
+  The models of BIDS-Eye, DANDI semantic search and OSA are reached through their providers' APIs only (Google, OpenAI, Anthropic).
 - Updates: OpenNeuro auto-import every 30 min (`backend/wrangler-sccn.toml` L131, L143; `auto-import.ts` L36), discovered through the OpenNeuro GraphQL API.
 - License: CC BY-NC-ND 4.0 (LICENSE, "Copyright (c) 2026 NEMAR Team"); the search backend is in this repository (`backend/`, Cloudflare Worker).
 
