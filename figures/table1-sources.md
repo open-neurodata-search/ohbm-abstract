@@ -16,7 +16,7 @@ Code: github.com/paul188/BIDS-Eye, origin/main 4372468 (2026-12-10); BIDS-SQL.
   Query plan and SQL (profiles `initial_plan`, `sql`): gemini-2.5-flash, then gemini-2.5-pro, gemini-2.5-flash-lite and claude-haiku-4-5 as fallbacks.
   Rerank (profile `rerank`): gemini-3.5-flash-lite, then gemini-2.5-flash-lite as fallback.
   The table names the first model of each profile.
-  The environment variables `LLM_CONFIG_PATH` and `RERANK_MODEL` can replace them on the server; P.J. (developer) should confirm production uses the file's values.
+  Production uses the file's values (confirmed by P.J., developer, 2026-12-13).
 - Access: web app; its JSON API (`POST /api/query`, `GET /api/query/{id}`, `backend/main.py` L23-24) is undocumented and open to signed-out users only while `GUEST_SEARCH` is on (on in production, rate-limited).
   No MCP, no CLI.
 - Updates: crawler every 24 h in production (`docker-compose-prod.yml` L110; code default 1 h), started by hand (`crawl` profile).
