@@ -65,6 +65,8 @@ Code: github.com/flatironinstitute/neurosift, main (last push 2026-12-05).
   Its `dandi_semantic_search` tool returned HTTP 500 on five of five requests on 2026-12-10, while its keyword tool `dandi_search` answered.
   Every answer as received, and the count of the index file, are in `data/probes/dandi_mcp.json`, written by `scripts/probe_dandi_mcp.py`.
   The script sends the requests the MCP server sends for a tool call, without the MCP protocol around them.
+  Run again on 2026-12-13 (16:08 UTC) with the same result: HTTP 500 on five of five semantic requests, the keyword tool answered, the index still held 329 dandisets; the open endpoint above answered a query with 20 dandisets.
+  The recorded file is the run of 2026-12-10.
 - Models: OpenAI text-embedding-3-large, as in the code above; confirmed by Ben Dichter (co-developer) by email, 2026-12-13, who also confirmed the row as correct.
 - Updates: base data every 6 h, embeddings daily (deploy README L151).
 - Operator: code at Flatiron; endpoint on a CatalystNeuro domain.
