@@ -1,0 +1,2009 @@
+[
+ {
+  "n": 0,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "41219202",
+  "pmcid": "PMC12606217",
+  "type": "research-article; journal article",
+  "title": "A software platform for real-time and adaptive neuroscience experiments."
+ },
+ {
+  "n": 1,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32307927",
+  "pmcid": "PMC7303387",
+  "type": "research support, u.s. gov't, p.h.s.; research-article; journal article",
+  "title": "Optimizing data processing to improve the reproducibility of single-subject functional magnetic resonance imaging."
+ },
+ {
+  "n": 2,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "39786364",
+  "pmcid": "PMC11717365",
+  "type": "research-article; journal article",
+  "title": "High-resolution awake mouse fMRI at 14 tesla."
+ },
+ {
+  "n": 3,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40904894",
+  "pmcid": "PMC12401962",
+  "type": "research-article; journal article",
+  "title": "Leveraging neuroinformatics to understand cognitive phenotypes in elite athletes through systems neuroscience."
+ },
+ {
+  "n": 4,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40127932",
+  "pmcid": "PMC11974362",
+  "type": "research-article; journal article",
+  "title": "The Effect of Speech Masking on the Human Subcortical Response to Continuous Speech."
+ },
+ {
+  "n": 5,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32634595",
+  "pmcid": "PMC7573655",
+  "type": "research support, non-u.s. gov't; research-article; research support, u.s. gov't, non-p.h.s.; journal article; research support, n.i.h., extramural",
+  "title": "Neuroharmony: A new tool for harmonizing volumetric MRI data from unseen scanners."
+ },
+ {
+  "n": 6,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40188070",
+  "pmcid": "PMC11972483",
+  "type": "research-article; journal article",
+  "title": "GEM-CRAP: a fusion architecture for focal seizure detection."
+ },
+ {
+  "n": 7,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33215046",
+  "pmcid": "PMC7673297",
+  "type": "research-article; journal article",
+  "title": "The Role of Social Reward and Corticostriatal Connectivity in Substance Use."
+ },
+ {
+  "n": 8,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40593664",
+  "pmcid": "PMC12216178",
+  "type": "research-article; journal article",
+  "title": "Noncanonical short-latency auditory pathway directly activates deep cortical layers."
+ },
+ {
+  "n": 9,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32484832",
+  "pmcid": "PMC7266317",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Personality reflection in the brain's intrinsic functional architecture remains elusive."
+ },
+ {
+  "n": 10,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41498055",
+  "pmcid": "PMC12766028",
+  "type": "research-article; journal article",
+  "title": "Dynamic Brain Network Biomarkers for Depression Prediction: A Multi-Cohort Analysis of Global Neuroimaging Databases."
+ },
+ {
+  "n": 11,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40490479",
+  "pmcid": "PMC12149297",
+  "type": "research-article; journal article",
+  "title": "Evaluating EEG complexity and spectral signatures in Alzheimer's disease and frontotemporal dementia: evidence for rostrocaudal asymmetry."
+ },
+ {
+  "n": 12,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40381377",
+  "pmcid": "PMC12143836",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Assessment of changes in synaptic density in the zQ175DN mouse model of Huntington's disease: a [&lt;sup&gt;18&lt;/sup&gt;F]SynVesT-1 study."
+ },
+ {
+  "n": 13,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32361633",
+  "pmcid": "PMC7199015",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "title": "Brain function and clinical characterization in the Boston adolescent neuroimaging of depression and anxiety study."
+ },
+ {
+  "n": 14,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40048271",
+  "pmcid": "PMC11912477",
+  "type": "research-article; journal article",
+  "title": "Broken time-reversal symmetry in visual motion detection."
+ },
+ {
+  "n": 15,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32655386",
+  "pmcid": "PMC7324903",
+  "type": "research-article; journal article",
+  "title": "Modulation of Intrinsic Brain Connectivity by Implicit Electroencephalographic Neurofeedback."
+ },
+ {
+  "n": 16,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32025659",
+  "pmcid": "PMC6989731",
+  "type": "research-article; journal article",
+  "title": "Exercise alters cerebellar and cortical activity related to working memory in phenotypes of Gulf War Illness."
+ },
+ {
+  "n": 17,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33077750",
+  "pmcid": "PMC7573583",
+  "type": "research support, non-u.s. gov't; research-article; research support, u.s. gov't, non-p.h.s.; journal article; research support, n.i.h., extramural",
+  "title": "Mutations associated with neuropsychiatric conditions delineate functional brain connectivity dimensions contributing to autism and schizophrenia."
+ },
+ {
+  "n": 18,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "39838977",
+  "pmcid": "PMC11744116",
+  "type": "research-article; journal article",
+  "title": "Alterations in local activity and whole-brain functional connectivity in human immunodeficiency virus-associated neurocognitive disorders: a resting-state functional magnetic resonance imaging study."
+ },
+ {
+  "n": 19,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41204701",
+  "pmcid": "PMC12595402",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Can Any Procedure Be Hypnosis? Exploring the Effect of Framing on Hypnotic Depth and Electrophysiological Correlates of Hypnosis in a Balanced Placebo Design."
+ },
+ {
+  "n": 20,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32523031",
+  "pmcid": "PMC7287136",
+  "type": "research support, non-u.s. gov't; dataset; data-paper; journal article",
+  "title": "Simultaneous EEG-fMRI during a neurofeedback task, a brain imaging dataset for multimodal data integration."
+ },
+ {
+  "n": 21,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33177526",
+  "pmcid": "PMC7658985",
+  "type": "dataset; research support, u.s. gov't, non-p.h.s.; data-paper; journal article",
+  "title": "An fMRI dataset in response to \"The Grand Budapest Hotel\", a socially-rich, naturalistic movie."
+ },
+ {
+  "n": 22,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40811438",
+  "pmcid": "PMC12352662",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Transfer of motor learning is associated with patterns of activity in the default mode network."
+ },
+ {
+  "n": 23,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32759026",
+  "pmcid": "PMC7403881",
+  "type": "review-article; review; journal article; research support, n.i.h., extramural",
+  "title": "Improving practices and inferences in developmental cognitive neuroscience."
+ },
+ {
+  "n": 24,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "31875520",
+  "pmcid": "PMC7992390",
+  "type": "meta-analysis; research support, non-u.s. gov't; research-article; systematic review; journal article; research support, n.i.h., extramural",
+  "title": "Meta-analysis and review of functional neuroimaging differences underlying adolescent vulnerability to substance use."
+ },
+ {
+  "n": 25,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "31971322",
+  "pmcid": "PMC7198362",
+  "type": "research-article; journal article; research support, n.i.h., extramural",
+  "title": "Mapping internal brainstem structures using MP2RAGE derived T1 weighted and T1 relaxation images at 3 and 7 T."
+ },
+ {
+  "n": 26,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32051403",
+  "pmcid": "PMC7015913",
+  "type": "research-article; journal article; research support, n.i.h., extramural",
+  "title": "Maturation of the human striatal dopamine system revealed by PET and quantitative MRI."
+ },
+ {
+  "n": 27,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40725699",
+  "pmcid": "PMC12294974",
+  "type": "review-article; review; journal article",
+  "title": "Neural Correlates of Huntington's Disease Based on Electroencephalography (EEG): A Mechanistic Review and Discussion of Excitation and Inhibition (E/I) Imbalance."
+ },
+ {
+  "n": 28,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "39826553",
+  "pmcid": "PMC11840940",
+  "type": "research-article; journal article",
+  "title": "Unifying community whole-brain imaging datasets enables robust neuron identification and reveals determinants of neuron position in C.\u00a0elegans."
+ },
+ {
+  "n": 29,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32541806",
+  "pmcid": "PMC7295758",
+  "type": "research support, non-u.s. gov't; dataset; data-paper; journal article",
+  "title": "Neural and physiological data from participants listening to affective music."
+ },
+ {
+  "n": 30,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32333624",
+  "pmcid": "PMC7375116",
+  "type": "research support, non-u.s. gov't; review-article; review; journal article",
+  "title": "Quality and denoising in real-time functional magnetic resonance imaging neurofeedback: A methods review."
+ },
+ {
+  "n": 31,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "39772682",
+  "pmcid": "PMC11708879",
+  "type": "research-article; research support, u.s. gov't, non-p.h.s.; journal article; research support, n.i.h., extramural",
+  "title": "Photophysics-informed two-photon voltage imaging using FRET-opsin voltage indicators."
+ },
+ {
+  "n": 32,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "39892656",
+  "pmcid": "PMC13229119",
+  "type": "research-article; systematic review; journal article; research support, n.i.h., extramural",
+  "title": "The role of the intraparietal sulcus in numeracy: A review of parietal lesion cases."
+ },
+ {
+  "n": 33,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32121566",
+  "pmcid": "PMC7139494",
+  "type": "research-article; journal article",
+  "title": "A Joint Modelling Approach to Analyze Risky Decisions by Means of Diffusion Tensor Imaging and Behavioural Data."
+ },
+ {
+  "n": 34,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40483283",
+  "pmcid": "PMC12145436",
+  "type": "research-article; journal article",
+  "title": "The spatial layout of antagonistic brain regions is explicable based on geometric principles."
+ },
+ {
+  "n": 35,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41261152",
+  "pmcid": "PMC12630885",
+  "type": "research support, non-u.s. gov't; research-article; dataset; research support, u.s. gov't, non-p.h.s.; journal article; research support, n.i.h., extramural",
+  "title": "Pennsieve: A Collaborative Platform for Translational Neuroscience and Beyond."
+ },
+ {
+  "n": 36,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "39837322",
+  "pmcid": "PMC12067296",
+  "type": "research-article; journal article",
+  "title": "Closed-loop modulation of remote hippocampal representations with neurofeedback."
+ },
+ {
+  "n": 37,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "PPR1128047",
+  "pmcid": null,
+  "type": "preprint",
+  "title": "Predicting functional topography of the human visual cortex from cortical anatomy at scale"
+ },
+ {
+  "n": 38,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40408314",
+  "pmcid": "PMC12101633",
+  "type": "research-article; journal article",
+  "title": "Appropriate data segmentation improves speech encoding models: Analysis and simulation of electrophysiological recordings."
+ },
+ {
+  "n": 39,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40854711",
+  "pmcid": "PMC12463551",
+  "type": "research-article; journal article",
+  "title": "Hippocampal-Prefrontal Communication Subspaces Align with Behavioral and Network Patterns in a Spatial Memory Task."
+ },
+ {
+  "n": 40,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40500314",
+  "pmcid": "PMC12229899",
+  "type": "research-article; journal article",
+  "title": "A flexible hippocampal population code for experience relative to reward."
+ },
+ {
+  "n": 41,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32202497",
+  "pmcid": "PMC7180052",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "title": "Cross-species cortical alignment identifies different types of anatomical reorganization in the primate temporal lobe."
+ },
+ {
+  "n": 42,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "31940340",
+  "pmcid": "PMC6961866",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "BrainIAK tutorials: User-friendly learning materials for advanced fMRI analysis."
+ },
+ {
+  "n": 43,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "39537930",
+  "pmcid": "PMC11735397",
+  "type": "research-article; journal article; research support, n.i.h., extramural",
+  "title": "A combinatorial neural code for long-term motor memory."
+ },
+ {
+  "n": 44,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40920927",
+  "pmcid": "PMC12452947",
+  "type": "research-article; journal article",
+  "title": "Microglia-to-neuron signaling links &lt;i&gt;APOE4&lt;/i&gt; and inflammation to enhanced neuronal lipid metabolism and network activity."
+ },
+ {
+  "n": 45,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40867619",
+  "pmcid": "PMC12385050",
+  "type": "research support, non-u.s. gov't; research-article; research support, u.s. gov't, non-p.h.s.; journal article; research support, n.i.h., extramural",
+  "title": "Novel Neuroactive Steroid Analogs and Voltage-Dependent Blockers of Ca&lt;sub&gt;V&lt;/sub&gt;3.2 Currents, B372 and YX23, Are Effective Anti-Nociceptives with Diminished Sedative Properties in Intact Female Mice."
+ },
+ {
+  "n": 46,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40727022",
+  "pmcid": "PMC12301832",
+  "type": "data-paper; journal article",
+  "title": "EEG data of museum visitors experiencing visual and audiovisual simulations of Edzn\u00e1, an archaeological site in Mexico."
+ },
+ {
+  "n": 47,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40708998",
+  "pmcid": "PMC12287651",
+  "type": "review-article; review; journal article",
+  "title": "Environmental enrichment for laboratory rats and mice: endocrine, physiological, and behavioral benefits of meeting rodents' biological needs."
+ },
+ {
+  "n": 48,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32671149",
+  "pmcid": "PMC7339028",
+  "type": "data-paper; journal article",
+  "title": "The aging brain: A set of functional MRI data acquired at rest and during exposure to tactile or muscle proprioceptive stimulation in healthy young and older volunteers."
+ },
+ {
+  "n": 49,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40364569",
+  "pmcid": "PMC12075772",
+  "type": "research-article; journal article; research support, n.i.h., extramural",
+  "title": "Examining the role of phonological and semantic mechanisms during morphological processing of sentences in 7-year-old children."
+ },
+ {
+  "n": 50,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "39899514",
+  "pmcid": "PMC11790102",
+  "type": "comparative study; research-article; research support, u.s. gov't, non-p.h.s.; journal article",
+  "title": "Comparing P300 flashing paradigms in online typing with language models."
+ },
+ {
+  "n": 51,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32528262",
+  "pmcid": "PMC7264824",
+  "type": "research-article; journal article",
+  "title": "Early Engagement of Parietal Cortex for Subtraction Solving Predicts Longitudinal Gains in Behavioral Fluency in Children."
+ },
+ {
+  "n": 52,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32976486",
+  "pmcid": "PMC7518632",
+  "type": "research support, non-u.s. gov't; research-article; research support, u.s. gov't, non-p.h.s.; journal article; research support, n.i.h., extramural",
+  "title": "Sociodemographic data and APOE-\u03b54 augmentation for MRI-based detection of amnestic mild cognitive impairment using deep learning systems."
+ },
+ {
+  "n": 53,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41238639",
+  "pmcid": "PMC12618875",
+  "type": "retracted publication; research-article; journal article",
+  "title": "A novel approach integrating topological deep learning from EEG Data in Alzheimer's disease."
+ },
+ {
+  "n": 54,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33087725",
+  "pmcid": "PMC7578808",
+  "type": "research support, non-u.s. gov't; dataset; data-paper; journal article",
+  "title": "Simultaneous BOLD-fMRI and constant infusion FDG-PET data of the resting human brain."
+ },
+ {
+  "n": 55,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41360823",
+  "pmcid": "PMC12808263",
+  "type": "dataset; data-paper; journal article",
+  "title": "3M-CPSEED, An EEG-based Dataset for Chinese Pinyin Production in Overt, Mouthed, and Imagined Speech."
+ },
+ {
+  "n": 56,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40266512",
+  "pmcid": "PMC12198319",
+  "type": "research-article; journal article",
+  "title": "Cerebellar and subcortical interplay in cognitive dysmetria: functional network signatures associate with symptom and trait assessments across schizophrenia, bipolar II, and ADHD patients."
+ },
+ {
+  "n": 57,
+  "archive": "DANDI",
+  "year": "2020",
+  "id": "33108272",
+  "pmcid": "PMC7591255",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "VIP interneurons in mouse primary visual cortex selectively enhance responses to weak but specific stimuli."
+ },
+ {
+  "n": 58,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40804922",
+  "pmcid": "PMC12345939",
+  "type": "research-article; journal article",
+  "title": "Disturbances in Resting State Functional Connectivity in Schizophrenia: A Study of Hippocampal Subregions, the Parahippocampal Gyrus and Functional Brain Networks."
+ },
+ {
+  "n": 59,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41023455",
+  "pmcid": "PMC12480506",
+  "type": "research-article; journal article",
+  "title": "Intentional binding effect depends on conscious access to the sensory consequences of action."
+ },
+ {
+  "n": 60,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "39952989",
+  "pmcid": "PMC11828889",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Individual differences in wellbeing are supported by separable sets of co-active self- and visual-attention-related brain networks."
+ },
+ {
+  "n": 61,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40764619",
+  "pmcid": "PMC12325672",
+  "type": "research-article; journal article",
+  "title": "Enhanced beta power emerges from simulated parkinsonian primary motor cortex."
+ },
+ {
+  "n": 62,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33241999",
+  "pmcid": "PMC7746231",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "title": "Tracking prototype and exemplar representations in the brain across learning."
+ },
+ {
+  "n": 63,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40167314",
+  "pmcid": "PMC12163524",
+  "type": "research-article; journal article",
+  "title": "A public benchmark for human performance in the detection of focal cortical dysplasia."
+ },
+ {
+  "n": 64,
+  "archive": "DANDI",
+  "year": "2020",
+  "id": "33170122",
+  "pmcid": "PMC7704107",
+  "type": "meta-analysis; research support, non-u.s. gov't; research-article; journal article",
+  "title": "SpikeInterface, a unified framework for spike sorting."
+ },
+ {
+  "n": 65,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "31956678",
+  "pmcid": "PMC6957861",
+  "type": "data-paper; journal article",
+  "title": "A neuroimaging dataset on orthographic, phonological and semantic word processing in school-aged children."
+ },
+ {
+  "n": 66,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32065076",
+  "pmcid": "PMC7370374",
+  "type": "research support, n.i.h., intramural; research-article; journal article",
+  "title": "Guidelines for the content and format of PET brain data in publications and archives: A consensus paper."
+ },
+ {
+  "n": 67,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40335527",
+  "pmcid": "PMC12058994",
+  "type": "comparative study; research-article; journal article",
+  "title": "EEG-based neurodegenerative disease diagnosis: comparative analysis of conventional methods and deep learning models."
+ },
+ {
+  "n": 68,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41285049",
+  "pmcid": "PMC12715846",
+  "type": "review-article; review; journal article; research support, n.i.h., extramural",
+  "title": "Adaptive neuromodulation dialogues: navigating current challenges and emerging innovations in neuromodulation system development."
+ },
+ {
+  "n": 69,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32401193",
+  "pmcid": "PMC7266617",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "A critical re-evaluation of fMRI signatures of motor sequence learning."
+ },
+ {
+  "n": 70,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "37476352",
+  "pmcid": "PMC10355128",
+  "type": "research-article; journal article",
+  "title": "Spatiotemporal feature extraction and classification of Alzheimer's disease using deep learning 3D-CNN for fMRI data."
+ },
+ {
+  "n": 71,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40601769",
+  "pmcid": "PMC12233953",
+  "type": "research-article; journal article; research support, n.i.h., extramural",
+  "title": "Nucleus accumbens dopamine release reflects Bayesian inference during instrumental learning."
+ },
+ {
+  "n": 72,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40540975",
+  "pmcid": "PMC12221684",
+  "type": "research-article; journal article",
+  "title": "Fetal functional connectivity: Examining the role of prenatal maternal depression symptoms using graph theory."
+ },
+ {
+  "n": 73,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32632154",
+  "pmcid": "PMC7338505",
+  "type": "published erratum; correction",
+  "title": "Author Correction: Neurocognitive Signatures of Naturalistic Reading of Scientific Texts: A Fixation-Related fMRI Study."
+ },
+ {
+  "n": 74,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "41368106",
+  "pmcid": "PMC12684006",
+  "type": "research-article; journal article",
+  "title": "Mapping of blood flow and slow speckle tissue dynamics using laser speckle contrast imaging."
+ },
+ {
+  "n": 75,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32320123",
+  "pmcid": "PMC7426775",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "title": "From a deep learning model back to the brain-Identifying regional predictors and their relation to aging."
+ },
+ {
+  "n": 76,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40898809",
+  "pmcid": "PMC12405806",
+  "type": "research-article; journal article",
+  "title": "Characterizing Hemodynamic Alterations in Glioma: Insights From Resting-State Functional MRI."
+ },
+ {
+  "n": 77,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "41522195",
+  "pmcid": "PMC12781996",
+  "type": "research-article; journal article",
+  "title": "A feedback-driven brain organoid platform enables automated maintenance and high-resolution neural activity monitoring."
+ },
+ {
+  "n": 78,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40234462",
+  "pmcid": "PMC12000374",
+  "type": "dataset; data-paper; journal article",
+  "title": "Submillimeter Ultra-High Field 9.4 T Brain MR Image Collection and Manual Cortical Segmentations."
+ },
+ {
+  "n": 79,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40747785",
+  "pmcid": "PMC12316461",
+  "type": "research-article; journal article",
+  "title": "Separable dorsal raphe dopamine projections mimic the facets of a loneliness-like state."
+ },
+ {
+  "n": 80,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32064344",
+  "pmcid": "PMC6994208",
+  "type": "clinical trial; research support, non-u.s. gov't; research-article; journal article",
+  "title": "The physiological effects of noninvasive brain stimulation fundamentally differ across the human cortex."
+ },
+ {
+  "n": 81,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "41285049",
+  "pmcid": "PMC12715846",
+  "type": "review-article; review; journal article; research support, n.i.h., extramural",
+  "title": "Adaptive neuromodulation dialogues: navigating current challenges and emerging innovations in neuromodulation system development."
+ },
+ {
+  "n": 82,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32793025",
+  "pmcid": "PMC7393268",
+  "type": "research-article; journal article",
+  "title": "Finding Structure in Time: Visualizing and Analyzing Behavioral Time Series."
+ },
+ {
+  "n": 83,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32609778",
+  "pmcid": "PMC7329082",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Emojis influence autobiographical memory retrieval from reading words: An fMRI-based study."
+ },
+ {
+  "n": 84,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40928747",
+  "pmcid": "PMC12421888",
+  "type": "historical article; research support, non-u.s. gov't; research-article; review; journal article",
+  "title": "SPM-30\u00a0years and beyond."
+ },
+ {
+  "n": 85,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32988456",
+  "pmcid": "PMC7524551",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Unexplained repeated pregnancy loss is associated with altered perceptual and brain responses to men's body-odor."
+ },
+ {
+  "n": 86,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33107431",
+  "pmcid": "PMC7591251",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "title": "Distinct hierarchical alterations of intrinsic neural timescales account for different manifestations of psychosis."
+ },
+ {
+  "n": 87,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "41266140",
+  "pmcid": "PMC12658310",
+  "type": "research support, non-u.s. gov't; review-article; review; journal article; research support, n.i.h., extramural",
+  "title": "Open Data In Neurophysiology: Advancements, Solutions &amp; Challenges."
+ },
+ {
+  "n": 88,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40664714",
+  "pmcid": "PMC12264188",
+  "type": "research support, non-u.s. gov't; dataset; data-paper; journal article",
+  "title": "SeizeIT2: Wearable Dataset Of Patients With Focal Epilepsy."
+ },
+ {
+  "n": 89,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40762194",
+  "pmcid": "PMC12501684",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Optimization of deep learning-based denoising for arterial spin labeling: Effects of averaging and training strategies."
+ },
+ {
+  "n": 90,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32759965",
+  "pmcid": "PMC7406507",
+  "type": "research support, non-u.s. gov't; dataset; data-paper; journal article; research support, n.i.h., extramural",
+  "title": "A data resource from concurrent intracranial stimulation and functional MRI of the human brain."
+ },
+ {
+  "n": 91,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40591593",
+  "pmcid": "PMC12260423",
+  "type": "research-article; journal article",
+  "title": "Cerebral blood flow is modulated by astrocytic cAMP elevation independently of IP&lt;sub&gt;3&lt;/sub&gt;R2-mediated Ca&lt;sup&gt;2+&lt;/sup&gt; signaling in mice."
+ },
+ {
+  "n": 92,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33034769",
+  "pmcid": "PMC7547060",
+  "type": "review-article; review; journal article",
+  "title": "Application of deep learning in detecting neurological disorders from magnetic resonance images: a survey on the detection of Alzheimer's disease, Parkinson's disease and schizophrenia."
+ },
+ {
+  "n": 93,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "PPR1039020",
+  "pmcid": null,
+  "type": "preprint",
+  "title": "Population-specific brain charts reveal Chinese-Western differences in neurodevelopmental trajectories"
+ },
+ {
+  "n": 94,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "39762267",
+  "pmcid": "PMC11704325",
+  "type": "dataset; data-paper; journal article",
+  "title": "NEBULA101: an open dataset for the study of language aptitude in behaviour, brain structure and function."
+ },
+ {
+  "n": 95,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41262556",
+  "pmcid": "PMC12624366",
+  "type": "research-article; journal article",
+  "title": "Rapid visual engagement in neural processing of detailed touch interactions."
+ },
+ {
+  "n": 96,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40301357",
+  "pmcid": "PMC12041466",
+  "type": "dataset; data-paper; journal article",
+  "title": "Dataset of long-term multi-site LFP activity with spontaneous chronic seizures in temporal lobe epilepsy rats."
+ },
+ {
+  "n": 97,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "41142913",
+  "pmcid": "PMC12546760",
+  "type": "research-article; journal article",
+  "title": "Combined statistical-biophysical modeling links ion channel genes to physiology of cortical neuron types."
+ },
+ {
+  "n": 98,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "31408106",
+  "pmcid": "PMC7132905",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Enhanced Bottom-Up and Reduced Top-Down fMRI Activity Is Related to Long-Lasting Nonreinforced Behavioral Change."
+ },
+ {
+  "n": 99,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "39414974",
+  "pmcid": "PMC11706777",
+  "type": "research-article; journal article",
+  "title": "Rastermap: a discovery method for neural population recordings."
+ },
+ {
+  "n": 100,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "41138725",
+  "pmcid": "PMC12579867",
+  "type": "research-article; journal article",
+  "title": "Behavioral and circuit principles of temperature gradient navigation."
+ },
+ {
+  "n": 101,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33067452",
+  "pmcid": "PMC7567863",
+  "type": "dataset; data-paper; journal article",
+  "title": "Individual Brain Charting dataset extension, second release of high-resolution fMRI data for cognitive mapping."
+ },
+ {
+  "n": 102,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "41261152",
+  "pmcid": "PMC12630885",
+  "type": "research support, non-u.s. gov't; research-article; dataset; research support, u.s. gov't, non-p.h.s.; journal article; research support, n.i.h., extramural",
+  "title": "Pennsieve: A Collaborative Platform for Translational Neuroscience and Beyond."
+ },
+ {
+  "n": 103,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32528270",
+  "pmcid": "PMC7263312",
+  "type": "research-article; journal article",
+  "title": "Beware (Surprisingly Common) Left-Right Flips in Your MRI Data: An Efficient and Robust Method to Check MRI Dataset Consistency Using AFNI."
+ },
+ {
+  "n": 104,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "39761848",
+  "pmcid": "PMC12281029",
+  "type": "historical article; research-article; journal article; research support, n.i.h., extramural",
+  "title": "From MRIcro to MRIcron: The evolution of neuroimaging visualization tools."
+ },
+ {
+  "n": 105,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "39792001",
+  "pmcid": "PMC11723579",
+  "type": "research-article; journal article",
+  "title": "Mapping patterns of thought onto brain activity during movie-watching."
+ },
+ {
+  "n": 106,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32790683",
+  "pmcid": "PMC7425921",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "How ovarian hormones influence the behavioral activation and inhibition system through the dopamine pathway."
+ },
+ {
+  "n": 107,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33331819",
+  "pmcid": "PMC7771969",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Topographic gradients of intrinsic dynamics across neocortex."
+ },
+ {
+  "n": 108,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41454127",
+  "pmcid": "PMC12847997",
+  "type": "research-article; journal article",
+  "title": "Sequence structure in children's speech reveals non-linear development of relations between word categories."
+ },
+ {
+  "n": 109,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40149834",
+  "pmcid": "PMC11940334",
+  "type": "research-article; journal article",
+  "title": "Altered Hemispheric Asymmetry of Functional Hierarchy in Schizophrenia."
+ },
+ {
+  "n": 110,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40815566",
+  "pmcid": "PMC12365333",
+  "type": "research-article; journal article",
+  "title": "Protocol for detecting neuronal subnetworks from in vivo calcium imaging data using multiple clustering algorithms in MATLAB."
+ },
+ {
+  "n": 111,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41117366",
+  "pmcid": "PMC13064687",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Rebuilding the atrophied brain: 6-month nasal esketamine therapy expands key frontal and hippocampal regions and reduces serum neurofilament levels in patients with major depressive disorder. A proof-of-concept study of the depTesk (DEPression treatment with ESKetamine) study."
+ },
+ {
+  "n": 112,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40617228",
+  "pmcid": "PMC12273589",
+  "type": "research-article; journal article; research support, n.i.h., extramural",
+  "title": "Neural associations between fingerspelling, print, and signs: An ERP priming study with deaf readers."
+ },
+ {
+  "n": 113,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "39847482",
+  "pmcid": "PMC11949077",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "title": "Distinct changes to hippocampal and medial entorhinal circuits emerge across the progression of cognitive deficits in epilepsy."
+ },
+ {
+  "n": 114,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33134440",
+  "pmcid": "PMC7585047",
+  "type": "data-paper; journal article",
+  "title": "A neuroimaging dataset of deductive reasoning in school-aged children."
+ },
+ {
+  "n": 115,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32420867",
+  "pmcid": "PMC7272192",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Retrieval practice facilitates memory updating by enhancing and differentiating medial prefrontal cortex representations."
+ },
+ {
+  "n": 116,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40909356",
+  "pmcid": "PMC12406051",
+  "type": "research-article; journal article",
+  "title": "Searchlight-based trial-wise fMRI decoding in the presence of trial-by-trial correlations."
+ },
+ {
+  "n": 117,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "31706696",
+  "pmcid": "PMC6953431",
+  "type": "brief-report; research support, non-u.s. gov't; journal article; case reports; research support, n.i.h., extramural",
+  "title": "Human Olfaction without Apparent Olfactory Bulbs."
+ },
+ {
+  "n": 118,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41517388",
+  "pmcid": "PMC12786469",
+  "type": "research-article; journal article",
+  "title": "Auditory Discrimination of Parametrically Sonified EEG Signals in Alzheimer's Disease."
+ },
+ {
+  "n": 119,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40896735",
+  "pmcid": "PMC12392782",
+  "type": "research-article; journal article",
+  "title": "The BrainHealth Databank: a systems approach to data-driven mental health care and research."
+ },
+ {
+  "n": 120,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40482638",
+  "pmcid": "PMC12416883",
+  "type": "research-article; journal article",
+  "title": "Neurodevelopmental origins of structural and psychomotor defects in CXCR4-linked primary immunodeficiency."
+ },
+ {
+  "n": 121,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "39898793",
+  "pmcid": "PMC11790250",
+  "type": "research-article; journal article",
+  "title": "An emerging view of neural geometry in motor cortex supports high-performance decoding."
+ },
+ {
+  "n": 122,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "PPR1112574",
+  "pmcid": null,
+  "type": "preprint",
+  "title": "Retrosplenial cortex enables context-dependent goal-directed sensorimotor transformation"
+ },
+ {
+  "n": 123,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32755545",
+  "pmcid": "PMC7406353",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Improving a probabilistic cytoarchitectonic atlas of auditory cortex using a novel method for inter-individual alignment."
+ },
+ {
+  "n": 124,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "PPR1009999",
+  "pmcid": null,
+  "type": "preprint",
+  "title": "Complement receptor  <i>C3ar1</i>  deficiency does not alter brain structure or functional connectivity across early life development"
+ },
+ {
+  "n": 125,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40594683",
+  "pmcid": "PMC12214538",
+  "type": "research-article; journal article",
+  "title": "Independent component analysis of oddball EEG recordings to detect Parkinson's disease."
+ },
+ {
+  "n": 126,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40295959",
+  "pmcid": "PMC12036239",
+  "type": "research-article; journal article",
+  "title": "Neurologic symptoms as a hallmark of glymphatic alteration in recovered patients with COVID-19."
+ },
+ {
+  "n": 127,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32526386",
+  "pmcid": "PMC7898243",
+  "type": "research support, non-u.s. gov't; research-article; research support, u.s. gov't, non-p.h.s.; journal article; research support, n.i.h., extramural",
+  "title": "FastSurfer - A fast and accurate deep learning based neuroimaging pipeline."
+ },
+ {
+  "n": 128,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "39636622",
+  "pmcid": "PMC11827737",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "The Imaging Database for Epilepsy And Surgery (IDEAS)."
+ },
+ {
+  "n": 129,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41008274",
+  "pmcid": "PMC12467907",
+  "type": "research-article; journal article",
+  "title": "The Involvement of Thalamic Nuclei in Schizophrenia Patients with and Without Auditory Verbal Hallucinations: A Brain Morphometry Study."
+ },
+ {
+  "n": 130,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40216776",
+  "pmcid": "PMC11992252",
+  "type": "research-article; journal article",
+  "title": "Brain-wide microstrokes affect the stability of memory circuits in the hippocampus."
+ },
+ {
+  "n": 131,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "39938578",
+  "pmcid": "PMC12019994",
+  "type": "research-article; journal article; research support, n.i.h., extramural",
+  "title": "Impairment in the homeostatic recruitment of layer 5/6 neurons following whisker stimulation in Fmr1 KO mice."
+ },
+ {
+  "n": 132,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41171856",
+  "pmcid": "PMC12578254",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Conditional VAE for personalized neurofeedback in cognitive training."
+ },
+ {
+  "n": 133,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33257568",
+  "pmcid": "PMC7749349",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural; observational study",
+  "title": "Valuation of peers' safe choices is associated with substance-na\u00efvet\u00e9 in adolescents."
+ },
+ {
+  "n": 134,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40479619",
+  "pmcid": "PMC12253936",
+  "type": "research support, n.i.h., intramural; research-article; journal article",
+  "title": "Leveraging technology to probe mechanisms of psychopathology: A proof of concept study of inhibitory control."
+ },
+ {
+  "n": 135,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40511786",
+  "pmcid": "PMC12165691",
+  "type": "research-article; journal article",
+  "title": "Precise spatial tuning of visually driven alpha oscillations in human visual cortex."
+ },
+ {
+  "n": 136,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40879335",
+  "pmcid": "PMC12396814",
+  "type": "research-article; journal article",
+  "title": "Mesolimbic dopamine ramps reflect environmental timescales."
+ },
+ {
+  "n": 137,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40050698",
+  "pmcid": "PMC11885812",
+  "type": "research-article; journal article",
+  "title": "Neural representation of consciously seen and unseen information."
+ },
+ {
+  "n": 138,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40481037",
+  "pmcid": "PMC12144182",
+  "type": "research-article; journal article",
+  "title": "Functional recruitment and connectivity of the cerebellum is associated with the emergence of Theory of Mind in early childhood."
+ },
+ {
+  "n": 139,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "39915693",
+  "pmcid": "PMC11903312",
+  "type": "research-article; journal article",
+  "title": "DeepPrep: an accelerated, scalable and robust pipeline for neuroimaging preprocessing empowered by deep learning."
+ },
+ {
+  "n": 140,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40969689",
+  "pmcid": "PMC12441600",
+  "type": "research-article; journal article",
+  "title": "A novel spatiotemporal model with advanced feature extraction and unified brain network for depression detection using electroencephalogram signals."
+ },
+ {
+  "n": 141,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32127617",
+  "pmcid": "PMC7054266",
+  "type": "research-article; research support, u.s. gov't, non-p.h.s.; journal article; research support, n.i.h., extramural",
+  "title": "Decomposing Simon task BOLD activation using a drift-diffusion model framework."
+ },
+ {
+  "n": 142,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33051448",
+  "pmcid": "PMC7555491",
+  "type": "research support, non-u.s. gov't; dataset; data-paper; journal article",
+  "title": "A naturalistic neuroimaging database for understanding the brain using ecological stimuli."
+ },
+ {
+  "n": 143,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32512402",
+  "pmcid": "PMC7281799",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "title": "Adolescents at clinical high risk for psychosis show qualitatively altered patterns of activation during rule learning."
+ },
+ {
+  "n": 144,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33277621",
+  "pmcid": "PMC7718219",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Individual variability in functional connectivity architecture of the mouse brain."
+ },
+ {
+  "n": 145,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41429857",
+  "pmcid": "PMC12749137",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "EEG classification for neurological disorders using frequency band deciles."
+ },
+ {
+  "n": 146,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41104125",
+  "pmcid": "PMC12521984",
+  "type": "research-article; journal article",
+  "title": "An efficient multifunction fMRI localizer for high-level visual, auditory, and cognitive regions in humans."
+ },
+ {
+  "n": 147,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40101865",
+  "pmcid": "PMC13263068",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "title": "Resting state brain network segregation is associated with walking speed and working memory in older adults."
+ },
+ {
+  "n": 148,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40240330",
+  "pmcid": "PMC12003640",
+  "type": "research-article; journal article",
+  "title": "Thalamic feedback shapes brain responses evoked by cortical stimulation in mice and humans."
+ },
+ {
+  "n": 149,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "31737978",
+  "pmcid": "PMC7268084",
+  "type": "research support, non-u.s. gov't; research-article; multicenter study; journal article",
+  "title": "Integrating machining learning and multimodal neuroimaging to detect schizophrenia at the level of the individual."
+ },
+ {
+  "n": 150,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40500377",
+  "pmcid": "PMC12545197",
+  "type": "research-article; journal article",
+  "title": "Conversational content is organized across multiple timescales in the brain."
+ },
+ {
+  "n": 151,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "31816152",
+  "pmcid": "PMC7267978",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Decoding and mapping task states of the human brain via deep learning."
+ },
+ {
+  "n": 152,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32239749",
+  "pmcid": "PMC7336142",
+  "type": "research support, non-u.s. gov't; research-article; research support, u.s. gov't, non-p.h.s.; journal article; research support, n.i.h., extramural",
+  "title": "Gray matter volume and estimated brain age gap are not linked with sleep-disordered breathing."
+ },
+ {
+  "n": 153,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32528666",
+  "pmcid": "PMC7262573",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Early childhood bilingualism: effects on brain structure and function."
+ },
+ {
+  "n": 154,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33074104",
+  "pmcid": "PMC7584453",
+  "type": "research-article; research support, u.s. gov't, non-p.h.s.; journal article; research support, n.i.h., extramural",
+  "title": "Neural encoding of task-dependent errors during adaptive learning."
+ },
+ {
+  "n": 155,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40896341",
+  "pmcid": "PMC12391924",
+  "type": "research-article; journal article",
+  "title": "Magnetoencephalographic source localization and reconstruction via deep learning."
+ },
+ {
+  "n": 156,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33093200",
+  "pmcid": "PMC7668041",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "title": "High-amplitude cofluctuations in cortical activity drive functional connectivity."
+ },
+ {
+  "n": 157,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32325212",
+  "pmcid": "PMC7958465",
+  "type": "research-article; research support, u.s. gov't, non-p.h.s.; journal article; research support, n.i.h., extramural",
+  "title": "Leveraging shared connectivity to aggregate heterogeneous datasets into a common response space."
+ },
+ {
+  "n": 158,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32954325",
+  "pmcid": "PMC7425336",
+  "type": "research-article; journal article",
+  "title": "Exercise alters brain activation in Gulf War Illness and Myalgic Encephalomyelitis/Chronic Fatigue Syndrome."
+ },
+ {
+  "n": 159,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40870292",
+  "pmcid": "PMC12386147",
+  "type": "research-article; journal article",
+  "title": "Localizing Synergies of Hidden Factors in Complex Systems: Resting Brain Networks and HeLa GeneExpression Profile as Case Studies."
+ },
+ {
+  "n": 160,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33284797",
+  "pmcid": "PMC7721148",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Generalizable brain network markers of major depressive disorder across multiple imaging sites."
+ },
+ {
+  "n": 161,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "41315456",
+  "pmcid": "PMC12663326",
+  "type": "brief-report; journal article",
+  "title": "Making genomic data FAIR through effective Data Portals."
+ },
+ {
+  "n": 162,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "PPR1094208",
+  "pmcid": null,
+  "type": "preprint",
+  "title": "Metabolism-weighted brain connectome reveals synaptic integration and vulnerability to neurodegeneration"
+ },
+ {
+  "n": 163,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41088252",
+  "pmcid": "PMC12522821",
+  "type": "brief-report; journal article",
+  "title": "Enhancing learning skills in children by using assistive technology: a psychophysiological database."
+ },
+ {
+  "n": 164,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40253420",
+  "pmcid": "PMC12009387",
+  "type": "dataset; data-paper; journal article",
+  "title": "A naturalistic fMRI dataset in response to public speaking."
+ },
+ {
+  "n": 165,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40098921",
+  "pmcid": "PMC11911527",
+  "type": "research-article; journal article",
+  "title": "FAIR African brain data: challenges and opportunities."
+ },
+ {
+  "n": 166,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40567687",
+  "pmcid": "PMC12192951",
+  "type": "research-article; journal article",
+  "title": "A novel brain tumor magnetic resonance imaging dataset (Gazi Brains 2020): initial benchmark results and comprehensive analysis."
+ },
+ {
+  "n": 167,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "PPR1210082",
+  "pmcid": null,
+  "type": "preprint",
+  "title": "Examining excitation-inhibition modulation during social processing using functional Magnetic Resonance Spectroscopy"
+ },
+ {
+  "n": 168,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32581662",
+  "pmcid": "PMC7287158",
+  "type": "methods-article; journal article",
+  "title": "MVPA-Light: A Classification and Regression Toolbox for Multi-Dimensional Data."
+ },
+ {
+  "n": 169,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "41261105",
+  "pmcid": "PMC12630918",
+  "type": "research support, non-u.s. gov't; dataset; data-paper; journal article",
+  "title": "Mouse Hippocampal Sharp-Wave Ripple Dataset Curated From Public Neuropixels Datasets."
+ },
+ {
+  "n": 170,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40268934",
+  "pmcid": "PMC12019557",
+  "type": "dataset; data-paper; journal article",
+  "title": "Emo-FilM: A multimodal dataset for affective neuroscience using naturalistic stimuli."
+ },
+ {
+  "n": 171,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41245237",
+  "pmcid": "PMC12611843",
+  "type": "research-article; journal article",
+  "title": "Differences in structural brain morphometry between musicians and non-musicians."
+ },
+ {
+  "n": 172,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41037316",
+  "pmcid": "PMC12490856",
+  "type": "research-article; journal article",
+  "title": "Age-related changes in 'cortical' 1/f dynamics are linked to cardiac activity."
+ },
+ {
+  "n": 173,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40568319",
+  "pmcid": "PMC12192352",
+  "type": "research-article; journal article",
+  "title": "Microendoscopic calcium imaging in motor cortices of macaques during rest and movement."
+ },
+ {
+  "n": 174,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "41206945",
+  "pmcid": "PMC12597029",
+  "type": "research support, non-u.s. gov't; review-article; journal article",
+  "title": "Building on models-a perspective for computational neuroscience."
+ },
+ {
+  "n": 175,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40740546",
+  "pmcid": "PMC12307389",
+  "type": "research-article; journal article",
+  "title": "Breaking barriers: broadening neuroscience education via cloud platforms and course-based undergraduate research."
+ },
+ {
+  "n": 176,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40133457",
+  "pmcid": "PMC11937485",
+  "type": "research-article; journal article",
+  "title": "An ensemble approach using multidimensional convolutional neural networks in wavelet domain for schizophrenia classification from sMRI data."
+ },
+ {
+  "n": 177,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32312995",
+  "pmcid": "PMC7171176",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "title": "Connecting concepts in the brain by mapping cortical representations of semantic relations."
+ },
+ {
+  "n": 178,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40730571",
+  "pmcid": "PMC12307806",
+  "type": "research-article; journal article",
+  "title": "A novel deep learning-based brain age prediction framework for routine clinical MRI scans."
+ },
+ {
+  "n": 179,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40626729",
+  "pmcid": "PMC12333006",
+  "type": "research-article; journal article",
+  "title": "A Chemically Stable Photocaged Noradrenaline."
+ },
+ {
+  "n": 180,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "39955398",
+  "pmcid": "PMC11830037",
+  "type": "research-article; journal article",
+  "title": "Self-supervised identification and elimination of harmful datasets in distributed machine learning for medical image analysis."
+ },
+ {
+  "n": 181,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40762005",
+  "pmcid": "PMC12320893",
+  "type": "research-article; journal article",
+  "title": "Excitation and polarization of isolated neurons by high-frequency sine waves for temporal interference stimulation."
+ },
+ {
+  "n": 182,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41398345",
+  "pmcid": "PMC12706009",
+  "type": "research-article; journal article",
+  "title": "NeuroFusionNet: a hybrid EEG feature fusion framework for accurate and explainable Alzheimer's Disease detection."
+ },
+ {
+  "n": 183,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32195349",
+  "pmcid": "PMC7065875",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "title": "Temporal circuit of macroscale dynamic brain activity supports human consciousness."
+ },
+ {
+  "n": 184,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40730544",
+  "pmcid": "PMC12307678",
+  "type": "research support, non-u.s. gov't; dataset; data-paper; journal article",
+  "title": "Multimodal dataset linking wide-field calcium imaging to behavior changes in operant lever-pull task in mice."
+ },
+ {
+  "n": 185,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40150115",
+  "pmcid": "PMC11941155",
+  "type": "research-article; journal article",
+  "title": "A Comparative Study of Machine Learning and Deep Learning Models for Automatic Parkinson's Disease Detection from Electroencephalogram Signals."
+ },
+ {
+  "n": 186,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40014879",
+  "pmcid": "PMC11920894",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "title": "Parameter-dependent cell-type specific effects of transcranial focused ultrasound stimulation in an awake head-fixed rodent model."
+ },
+ {
+  "n": 187,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "41613623",
+  "pmcid": "PMC12846992",
+  "type": "research-article; journal article",
+  "title": "Early transcriptomic perturbations highlight the spinal cord as a key pathogenic region in spinocerebellar ataxia type 3."
+ },
+ {
+  "n": 188,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40330949",
+  "pmcid": "PMC12051630",
+  "type": "retracted publication; research-article; journal article",
+  "title": "Selective Mapping of Brain COX-1 with [11C]PS13: Pharmacokinetic Evidence from human PET Imaging."
+ },
+ {
+  "n": 189,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "39916731",
+  "pmcid": "PMC11794827",
+  "type": "brief-report; journal article",
+  "title": "Resting-state BOLD temporal variability of the default mode network predicts spontaneous mind wandering, which is negatively associated with mindfulness skills."
+ },
+ {
+  "n": 190,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40181147",
+  "pmcid": "PMC11968916",
+  "type": "research-article; journal article",
+  "title": "A reduction in energy costs induces integrated states of brain dynamics."
+ },
+ {
+  "n": 191,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41074651",
+  "pmcid": "PMC12514455",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural; observational study",
+  "title": "Automated MRI Segmentation of Brainstem Nuclei Critical to Consciousness."
+ },
+ {
+  "n": 192,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41235903",
+  "pmcid": "PMC12617337",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "The Human Claustrum Activates Across Multiple Cognitive Control Tasks."
+ },
+ {
+  "n": 193,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "39980439",
+  "pmcid": "PMC11843030",
+  "type": "research-article; journal article; research support, n.i.h., extramural",
+  "title": "Infraslow Dynamic Patterns in Human Cortical Networks Track a Spectrum of External to Internal Attention."
+ },
+ {
+  "n": 194,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41133518",
+  "pmcid": "PMC12551095",
+  "type": "review-article; review; journal article",
+  "title": "Gut-Brain Axis and Perioperative Gut Microbiome in Postoperative Cognitive Dysfunction: Implications for Neurosurgical Patients."
+ },
+ {
+  "n": 195,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "39516353",
+  "pmcid": "PMC11882736",
+  "type": "research-article; randomized controlled trial; journal article; research support, n.i.h., extramural",
+  "title": "Changes in Negative Emotions Across Five Weeks of HRV Biofeedback Intervention were Mediated by Changes in Resting Heart Rate Variability."
+ },
+ {
+  "n": 196,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "42422343",
+  "pmcid": "PMC13343579",
+  "type": "research-article; journal article",
+  "title": "NeuroConv: Streamlining Neurophysiology Data Conversion to the NWB Standard."
+ },
+ {
+  "n": 197,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40702322",
+  "pmcid": "PMC12321575",
+  "type": "research-article; journal article",
+  "title": "Multimodal cue integration and learning in a neural representation of head direction."
+ },
+ {
+  "n": 198,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "39752175",
+  "pmcid": "PMC11702787",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "title": "Improving the reliability and accuracy of population receptive field measures using a logarithmically warped stimulus."
+ },
+ {
+  "n": 199,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40097833",
+  "pmcid": "PMC7618499",
+  "type": "research support, non-u.s. gov't; research-article; review; journal article; research support, n.i.h., extramural",
+  "title": "Standardized measurements for monitoring and comparing multiphoton microscope systems."
+ },
+ {
+  "n": 200,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32839340",
+  "pmcid": "PMC7486714",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "title": "Brain-wide structural and functional disruption in mice with oligodendrocyte-specific <i>Nf1</i> deletion is rescued by inhibition of nitric oxide synthase."
+ },
+ {
+  "n": 201,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40274699",
+  "pmcid": "PMC12255577",
+  "type": "review-article; review; journal article",
+  "title": "Rethinking MRI as a measurement device through modular and portable pipelines."
+ },
+ {
+  "n": 202,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40474837",
+  "pmcid": "PMC12143879",
+  "type": "research-article; journal article",
+  "title": "Hierarchy between forelimb premotor and primary motor cortices and its manifestation in their firing patterns."
+ },
+ {
+  "n": 203,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "31713656",
+  "pmcid": "PMC6974527",
+  "type": "letter; research support, non-u.s. gov't",
+  "title": "Clinical brain PET research must embrace multi-centre collaboration and data sharing or risk its demise."
+ },
+ {
+  "n": 204,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40152903",
+  "pmcid": "PMC11952751",
+  "type": "research-article; journal article",
+  "title": "Electrophysiology and morphology of human cortical supragranular pyramidal cells in a wide age range."
+ },
+ {
+  "n": 205,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32795441",
+  "pmcid": "PMC7575198",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Pain Control by Co-adaptive Learning in a Brain-Machine Interface."
+ },
+ {
+  "n": 206,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32982711",
+  "pmcid": "PMC7479125",
+  "type": "research-article; journal article",
+  "title": "Disrupted Rich Club Organization of Hemispheric White Matter Networks in Bipolar Disorder."
+ },
+ {
+  "n": 207,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40410173",
+  "pmcid": "PMC12102184",
+  "type": "research-article; journal article",
+  "title": "New information triggers prospective codes to adapt for flexible navigation."
+ },
+ {
+  "n": 208,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "39905023",
+  "pmcid": "PMC11794848",
+  "type": "research-article; journal article",
+  "title": "Dendritic excitations govern back-propagation via a spike-rate accelerometer."
+ },
+ {
+  "n": 209,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "41402353",
+  "pmcid": "PMC12727687",
+  "type": "research-article; dataset; journal article; research support, n.i.h., extramural",
+  "title": "Facilitating analysis of open neurophysiology data on the DANDI Archive using large language model tools."
+ },
+ {
+  "n": 210,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "33390900",
+  "pmcid": "PMC7772206",
+  "type": "editorial",
+  "title": "Editorial: Dynamic Functioning of Resting State Networks in Physiological and Pathological Conditions."
+ },
+ {
+  "n": 211,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40089497",
+  "pmcid": "PMC11910653",
+  "type": "dataset; data-paper; journal article",
+  "title": "B(RAIN)&lt;sup&gt;2&lt;/sup&gt;-BRAIN integrated Resource for Anatomy and Intracranial Neurophysiology."
+ },
+ {
+  "n": 212,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "41266140",
+  "pmcid": "PMC12658310",
+  "type": "research support, non-u.s. gov't; review-article; review; journal article; research support, n.i.h., extramural",
+  "title": "Open Data In Neurophysiology: Advancements, Solutions &amp; Challenges."
+ },
+ {
+  "n": 213,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32534963",
+  "pmcid": "PMC8048089",
+  "type": "research support, non-u.s. gov't; research-article; journal article; research support, n.i.h., extramural",
+  "title": "Accurate and robust whole-head segmentation from magnetic resonance images for individualized head modeling."
+ },
+ {
+  "n": 214,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40493521",
+  "pmcid": "PMC12151342",
+  "type": "research-article; journal article; research support, n.i.h., extramural",
+  "title": "Sensorimotor integration enhances temperature stimulus processing."
+ },
+ {
+  "n": 215,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40467655",
+  "pmcid": "PMC12137808",
+  "type": "research-article; journal article",
+  "title": "Optimal graph representations and neural networks for multichannel time series data in seizure phase classification."
+ },
+ {
+  "n": 216,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "39266711",
+  "pmcid": "PMC11919758",
+  "type": "research-article; journal article",
+  "title": "Molecular and micro-architectural mapping of gray matter alterations in psychosis."
+ },
+ {
+  "n": 217,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40205214",
+  "pmcid": "PMC11981939",
+  "type": "research-article; journal article; research support, n.i.h., extramural",
+  "title": "Functional connectomics spanning multiple areas of mouse visual cortex."
+ },
+ {
+  "n": 218,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40042245",
+  "pmcid": "PMC11882143",
+  "type": "research-article; journal article",
+  "title": "Post-ejaculatory inhibition of female sexual drive via heterogeneous neuronal ensembles in the medial preoptic area."
+ },
+ {
+  "n": 219,
+  "archive": "OpenNeuro",
+  "year": "2025",
+  "id": "40593970",
+  "pmcid": "PMC12218990",
+  "type": "dataset; data-paper; journal article; research support, n.i.h., extramural",
+  "title": "Concurrent single-pulse TMS-fMRI dataset to reveal the causal connectome in healthy and patient populations."
+ },
+ {
+  "n": 220,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32721869",
+  "pmcid": "PMC7393318",
+  "type": "research support, non-u.s. gov't; research-article; journal article",
+  "title": "Common and distinct functional stability abnormalities across three major psychiatric disorders."
+ },
+ {
+  "n": 221,
+  "archive": "DANDI",
+  "year": "2025",
+  "id": "40799396",
+  "pmcid": "PMC12341625",
+  "type": "research-article; journal article",
+  "title": "Collateralization patterns of principal basolateral amygdala neurons delineate distinct output streams."
+ },
+ {
+  "n": 222,
+  "archive": "OpenNeuro",
+  "year": "2020",
+  "id": "32353765",
+  "pmcid": "PMC7191651",
+  "type": "research-article; journal article",
+  "title": "The Neural Representation of Visually Evoked Emotion Is High-Dimensional, Categorical, and Distributed across Transmodal Brain Regions."
+ }
+]

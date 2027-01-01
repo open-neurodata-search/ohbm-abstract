@@ -1,0 +1,8 @@
+data/fulltext/
+data/extracts.txt
+data/naming_cache.json
+data/naming_ids.json
+data/cohort.txt
+data/cohort_key.json
+data/datareuse_dandi.csv
+__pycache__/
