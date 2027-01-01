@@ -1,0 +1,14 @@
+{
+ "counted_on": "2027-01-01",
+ "archives": {
+  "OpenNeuro": "(\"OpenNeuro\" OR \"OpenfMRI\" OR \"openneuro.org\" OR \"www.openneuro.org\" OR \"openfmri.org\" OR \"www.openfmri.org\" OR \"legacy.openfmri.org\" OR \"10.18112\")",
+  "DANDI": "((\"DANDI Archive\" OR \"dandiarchive\" OR \"dandiarchive.org\" OR \"www.dandiarchive.org\" OR \"gui.dandiarchive.org\" OR \"10.48324\" OR \"Distributed Archives for Neurophysiology Data Integration\" OR (\"DANDI\" AND (\"NWB\" OR \"Neurodata Without Borders\" OR \"BRAIN Initiative\" OR \"electrophysiology\" OR \"neurophysiology\" OR \"spike sorting\" OR \"calcium imaging\"))) NOT (\"Dandi et al\" OR \"Dandi and colleagues\"))",
+  "NEMAR": "(\"nemar.org\" OR (\"NEMAR\" AND (\"OpenNeuro\" OR \"neuroelectromagnetic\" OR \"Neuroscience Gateway\" OR \"EEGLAB\")) OR \"NEMAR gateway\")"
+ },
+ "comparison_groups": {
+  "brain": "\"brain\"",
+  "neuro": "(\"brain\" OR \"neuron\" OR \"neurons\" OR \"neural\" OR \"cortex\" OR \"cortical\")",
+  "all": ""
+ },
+ "added_to_each": "OPEN_ACCESS:y AND PUB_YEAR:<year>"
+}

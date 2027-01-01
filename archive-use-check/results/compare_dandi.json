@@ -1,0 +1,81 @@
+{
+ "names DANDI as source 2020-2022": [
+  13,
+  142,
+  0.09154929577464789,
+  [
+   0.054282468943980436,
+   0.15033404650840076
+  ]
+ ],
+ "names DANDI as source 2023-2025": [
+  73,
+  441,
+  0.1655328798185941,
+  [
+   0.13376249676876953,
+   0.20308010068614477
+  ]
+ ],
+ "names DANDI as source 2021": [
+  4,
+  69,
+  0.057971014492753624,
+  [
+   0.022772020303367495,
+   0.13979442524423166
+  ]
+ ],
+ "names DANDI as source 2025": [
+  23,
+  170,
+  0.13529411764705881,
+  [
+   0.09187317681924101,
+   0.19483380240782544
+  ]
+ ],
+ "their 2025 reuse papers": 170,
+ "of these in our name search": 5,
+ "our labels of papers on their list": {
+  "mousehippocampalsharpwaverippledatasetcuratedfromp": "unclear",
+  "combinedstatisticalbiophysicalmodelinglinksionchan": "reuse",
+  "thalamicfeedbackshapesbrainresponsesevokedbycortic": "reuse",
+  "standardizedmeasurementsformonitoringandcomparingm": "reuse",
+  "anemergingviewofneuralgeometryinmotorcortexsupport": "reuse",
+  "unifyingcommunitywholebrainimagingdatasetsenablesr": "both",
+  "rastermapadiscoverymethodforneuralpopulationrecord": "reuse",
+  "hippocampalprefrontalcommunicationsubspacesalignwi": "deposit",
+  "spikeinterfaceaunifiedframeworkforspikesorting": "deposit"
+ },
+ "our DANDI reuse papers": [
+  [
+   "Unifying community whole-brain imaging datasets enables robust neuron identifica",
+   "on their list"
+  ],
+  [
+   "Combined statistical-biophysical modeling links ion channel genes to physiology ",
+   "on their list"
+  ],
+  [
+   "Rastermap: a discovery method for neural population recordings.",
+   "on their list"
+  ],
+  [
+   "An emerging view of neural geometry in motor cortex supports high-performance de",
+   "on their list"
+  ],
+  [
+   "Thalamic feedback shapes brain responses evoked by cortical stimulation in mice ",
+   "on their list"
+  ],
+  [
+   "Standardized measurements for monitoring and comparing multiphoton microscope sy",
+   "on their list"
+  ],
+  [
+   "Facilitating analysis of open neurophysiology data on the DANDI Archive using la",
+   "not on their list"
+  ]
+ ]
+}

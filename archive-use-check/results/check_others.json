@@ -1,0 +1,53 @@
+{
+ "OpenNeuro": {
+  "found": 2087,
+  "missed by term": {
+   "\"www.openneuro.org\"": 2,
+   "\"openneuro.org/datasets\"": 0,
+   "\"SCR_005031\"": 0,
+   "\"www.openfmri.org\"": 11,
+   "\"legacy.openfmri.org\"": 5
+  }
+ },
+ "DANDI": {
+  "found": 195,
+  "missed by term": {
+   "\"dandiset\"": 0,
+   "\"dandisets\"": 0,
+   "\"www.dandiarchive.org\"": 1,
+   "\"api.dandiarchive.org\"": 0,
+   "\"hub.dandiarchive.org\"": 0,
+   "\"SCR_017571\"": 0,
+   "\"Distributed Archives for Neurophysiology Data Integration\"": 2,
+   "\"dandi.000\"": 0,
+   "\"DANDI:000\"": 0
+  },
+  "found, checked in text": {
+   "named": 184,
+   "no text": 11
+  },
+  "missed, checked in text": {
+   "named": 3
+  }
+ },
+ "NEMAR": {
+  "found": 18,
+  "missed by term": {
+   "\"NEMAR\"": 639,
+   "\"www.nemar.org\"": 0,
+   "\"data.nemar.org\"": 0,
+   "\"NeuroElectroMagnetic Data Archive\"": 0,
+   "\"Neuroelectromagnetic data archive and tools resource\"": 0,
+   "\"10.82901\"": 0
+  },
+  "found, checked in text": {
+   "named": 18
+  },
+  "missed, checked in text": {
+   "named": 610,
+   "no text": 26,
+   "not named": 3
+  }
+ },
+ "note": "Run on 1 January 2027 against the first version of recount.py (names, openneuro.org, openfmri.org, dandiarchive.org and the DOI prefixes). Its findings led to the queries now in recount.py."
+}
